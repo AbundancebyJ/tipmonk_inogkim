@@ -7,6 +7,14 @@ Moved here from `blog/` in AbundancebyJ/myVIN (branch `claude/affectionate-hypat
 
 ## Writing a post
 
+**In the browser (Pages CMS):** sign in at https://app.pagescms.org with GitHub, open this repository and branch.
+"글 (한국어)" and "Posts (English)" edit `ko.mdx` / `en.mdx`; when creating a post, change the folder part of the file
+name to the English slug (for the English version, use the same folder as the Korean post). New posts start as
+`draft: true`. Images go to `public/images/` and are referenced as `/images/<file>`. The body is raw MDX, so the
+components below can be typed directly. The config is `.pages.yml`.
+
+**In files:**
+
 Create `content/posts/<slug>/ko.mdx` and, when translated, `content/posts/<slug>/en.mdx` (same slug, so the two are
 linked with hreflang and a "Read in English / 한국어로 읽기" link).
 
@@ -106,6 +114,9 @@ Not connected yet (the domain decision waits for the myVIN Search Console result
 "INVESTMENT STUDY NOTES"), favicon art and header wordmark (`pip install fonttools brotli`; the Fredoka woff2 files come
 from the `@fontsource/fredoka` npm package). `node scripts/render-icons.cjs` then refreshes `app/icon.svg`,
 `app/favicon.ico` and `app/apple-icon.png`. The site tagline lives in `lib/site.ts`.
+
+Fonts: Open Sans (Latin) and Pretendard (Hangul, dynamic subsets from the `pretendard` npm package, so a page downloads
+only the slices it uses). Both are SIL OFL and self-hosted from the build output.
 
 ## Content rules
 

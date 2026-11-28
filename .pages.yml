@@ -1,0 +1,115 @@
+# Pages CMS (https://app.pagescms.org): browser editor for the MDX posts.
+# Sign in with GitHub, pick this repository and branch. Edits are commits to that branch.
+# Each post is a folder content/posts/<slug>/ with ko.mdx and en.mdx (same slug = hreflang pair).
+# Both post collections share the same fields; keep them in sync.
+# The body is edited as raw MDX (code editor), so <DealBox>, <Dart>, <EventStudy> etc. are kept as written.
+
+media:
+  input: public/images
+  output: /images
+  categories: [image]
+
+content:
+  - name: posts-ko
+    label: 글 (한국어)
+    type: collection
+    path: content/posts
+    filename:
+      template: "new-post-{year}{month}{day}/ko.mdx"
+      field: create  # 새 글을 만들 때 폴더 이름(영문 slug)을 바꾸세요: <slug>/ko.mdx
+    format: yaml-frontmatter
+    exclude: [en.mdx]
+    view:
+      layout: tree
+      node:
+        filename: ko.mdx
+        hideDirs: nodes
+      fields: [title, date, category, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: 제목 / Title, type: string, required: true }
+      - { name: description, label: 요약 / Description (검색 결과·목록), type: text, required: true }
+      - { name: date, label: 게시일 / Date, type: date, required: true }
+      - { name: updated, label: 수정일 / Updated, type: date }
+      - name: category
+        label: 카테고리 / Category
+        type: select
+        required: true
+        options:
+          values:
+            - { value: concepts, label: 개념 스터디 / Concepts }
+            - { value: filings, label: 공시 읽기 / Reading Filings }
+            - { value: deals, label: 딜 분석 / Deal Analysis }
+            - { value: event-studies, label: 이벤트 스터디 / Event Studies }
+      - { name: tags, label: 태그 / Tags, type: string, list: true }
+      - { name: draft, label: 초안 (사이트에 안 보임) / Draft, type: boolean, default: true }
+      - name: body
+        label: 본문 / Body (MDX)
+        type: code
+        options:
+          format: mdx
+
+  - name: posts-en
+    label: Posts (English)
+    type: collection
+    path: content/posts
+    filename:
+      template: "same-slug-as-korean/en.mdx"
+      field: create  # use the Korean post's folder name so the two are linked
+    format: yaml-frontmatter
+    exclude: [ko.mdx]
+    view:
+      layout: tree
+      node:
+        filename: en.mdx
+        hideDirs: nodes
+      fields: [title, date, category, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: 제목 / Title, type: string, required: true }
+      - { name: description, label: 요약 / Description (검색 결과·목록), type: text, required: true }
+      - { name: date, label: 게시일 / Date, type: date, required: true }
+      - { name: updated, label: 수정일 / Updated, type: date }
+      - name: category
+        label: 카테고리 / Category
+        type: select
+        required: true
+        options:
+          values:
+            - { value: concepts, label: 개념 스터디 / Concepts }
+            - { value: filings, label: 공시 읽기 / Reading Filings }
+            - { value: deals, label: 딜 분석 / Deal Analysis }
+            - { value: event-studies, label: 이벤트 스터디 / Event Studies }
+      - { name: tags, label: 태그 / Tags, type: string, list: true }
+      - { name: draft, label: 초안 (사이트에 안 보임) / Draft, type: boolean, default: true }
+      - name: body
+        label: 본문 / Body (MDX)
+        type: code
+        options:
+          format: mdx
+
+
+  - name: pages
+    label: 고정 페이지 / Pages
+    type: collection
+    path: content/pages
+    format: yaml-frontmatter
+    subfolders: true
+    view:
+      layout: tree
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: description, label: Description, type: text }
+      - name: body
+        label: Body (MDX)
+        type: code
+        options:
+          format: mdx
