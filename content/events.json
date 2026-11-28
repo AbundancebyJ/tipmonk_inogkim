@@ -1,0 +1,10 @@
+[
+  {
+    "id": "naver-poshmark-2022",
+    "eventDate": "2022-10-04",
+    "window": [-5, 20],
+    "stock": { "source": "krx", "name": "NAVER", "ticker": "035420" },
+    "index": { "source": "krx", "name": "코스피" },
+    "dart": { "from": "2022-09-01", "to": "2023-01-31" }
+  }
+]

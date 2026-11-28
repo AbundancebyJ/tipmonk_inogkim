@@ -1,8 +1,9 @@
 # tipmonk blog
 
 Strategic-investment study notes by 인옥킴 (Inog Kim): concepts, DART/SEC filing walk-throughs, deal analysis and
-event studies. Korean at the site root, English under `/en/`. Next.js static export, deployed as its own Cloudflare
-Pages project from this folder.
+event studies. Korean at the site root, English under `/en/`. Next.js static export for Cloudflare Pages.
+
+Moved here from `blog/` in AbundancebyJ/myVIN (branch `claude/affectionate-hypatia-anv22h`, commit `dbc1f74`).
 
 ## Writing a post
 
@@ -32,7 +33,8 @@ Components you can use inside a post:
 | `<EventStudy id="naver-poshmark-2022" />` | Cumulative abnormal return chart + table from `content/data/<id>.json` |
 | `<Callout>...</Callout>` | A highlighted note |
 
-Event-study data files (`content/data/<id>.json`) are committed, never fetched at build time:
+Event-study data files (`content/data/<id>.json`) are committed, never fetched at build time. They are made by
+`scripts/fetch-event-data.ts` from the list in `content/events.json` (see "Event-study data" below). The file format:
 
 ```json
 {
@@ -46,6 +48,38 @@ Event-study data files (`content/data/<id>.json`) are committed, never fetched a
 
 The model is market-adjusted (stock return − index return); day 0 is the first trading day on or after `eventDate`.
 
+## Event-study data
+
+Add the event to `content/events.json`:
+
+```json
+{
+  "id": "naver-poshmark-2022",
+  "eventDate": "2022-10-04",
+  "window": [-5, 20],
+  "stock": { "source": "krx", "name": "NAVER", "ticker": "035420" },
+  "index": { "source": "krx", "name": "코스피" },
+  "dart": { "from": "2022-09-01", "to": "2023-01-31" }
+}
+```
+
+then run **Actions → Fetch event-study data** (optionally with the event id). It fetches daily closes from
+공공데이터포털 (금융위원회 주식시세정보 / 지수시세정보), the DART filing list when `dart` is set, checks that the
+window is covered, and commits `content/data/<id>.json` to the branch it ran on.
+
+Repository secrets (Settings → Secrets and variables → Actions):
+
+| Secret | Where |
+|---|---|
+| `DATA_GO_KR_KEY` | data.go.kr 일반 인증키 (**Decoding**). 활용신청 both 금융위원회_주식시세정보 and 금융위원회_지수시세정보 |
+| `DART_API_KEY` | opendart.fss.or.kr 인증키 |
+
+Locally: `DATA_GO_KR_KEY=... DART_API_KEY=... npx tsx scripts/fetch-event-data.ts [id ...] [--force]`.
+
+Notes: data.go.kr closes are not adjusted for splits or dividends, so check for a split inside the window. US (or any
+other) prices: save a `Date,Close` CSV from a source whose terms allow publishing derived charts under
+`content/data/raw/`, and use `{ "source": "csv", "name": ..., "ticker": ..., "file": "content/data/raw/x.csv", "terms": "Source and licence" }`.
+
 ## Commands
 
 ```bash
@@ -57,14 +91,21 @@ npm test           # unit tests (event-study math, links, locale paths)
 
 ## Deploy (Cloudflare Pages)
 
-Separate Pages project from the VIN tool, same repository:
+Not connected yet (the domain decision waits for the myVIN Search Console results). When it is:
 
-- Root directory: `blog`
+- Root directory: repository root
 - Build command: `npm run build`, output directory: `out`
 - Environment variables: `NODE_VERSION=22`, `NEXT_PUBLIC_SITE_URL=https://tipmonk.net`
 - Custom domains: `tipmonk.net` and `www.tipmonk.net`
 
 `public/_redirects` sends the old `tipmonk.net/recalls/...` URLs to `https://vin.tipmonk.net/recalls/...`.
+
+## Brand
+
+`python3 scripts/generate-brand.py public/brand <fredoka files dir>` regenerates the badge, logo (slogan
+"INVESTMENT STUDY NOTES"), favicon art and header wordmark (`pip install fonttools brotli`; the Fredoka woff2 files come
+from the `@fontsource/fredoka` npm package). `node scripts/render-icons.cjs` then refreshes `app/icon.svg`,
+`app/favicon.ico` and `app/apple-icon.png`. The site tagline lives in `lib/site.ts`.
 
 ## Content rules
 

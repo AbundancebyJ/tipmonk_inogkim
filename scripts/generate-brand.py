@@ -186,7 +186,7 @@ def text_path(text, font_file, size, cx, baseline, tracking=0.0):
         x += a + tracking * upm
     return pen.getCommands()
 
-def logo(slogan="FREE VIN SAFETY REPORTS"):
+def logo(slogan="INVESTMENT STUDY NOTES"):
     bold = f"{FONT_DIR}/fredoka-latin-700-normal.woff2"
     semi = f"{FONT_DIR}/fredoka-latin-600-normal.woff2"
     word = text_path("tipmonk", bold, 118, 300, 438, tracking=0.01)

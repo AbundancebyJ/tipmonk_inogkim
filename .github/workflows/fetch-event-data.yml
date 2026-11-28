@@ -1,0 +1,51 @@
+# Fetches event-study price data (and DART filing lists) for content/events.json and commits
+# content/data/<id>.json to the branch it was run on. Run it from the Actions tab.
+# Secrets (Settings > Secrets and variables > Actions): DATA_GO_KR_KEY, DART_API_KEY.
+name: Fetch event-study data
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Event ids from content/events.json, space-separated (empty = every event without a data file)"
+        required: false
+        default: ""
+      force:
+        description: "Refetch even if the data file exists"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-event-data-${{ github.ref }}
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          IDS: ${{ inputs.ids }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: npx tsx scripts/fetch-event-data.ts $IDS $FORCE
+      - name: Commit data files
+        run: |
+          git add content/data
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update event-study data (${IDS:-all missing})"
+          git push
+        env:
+          IDS: ${{ inputs.ids }}

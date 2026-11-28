@@ -8,8 +8,8 @@ export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@tip
 export const VIN_URL = "https://vin.tipmonk.net/";
 
 export const TAGLINE: Record<Lang, string> = {
-  ko: "전략투자 스터디 노트",
-  en: "Strategic investment, studied",
+  ko: "투자 스터디 노트 (M&A, Stock Investment)",
+  en: "Investment studying (M&A, RCPS, Stock)",
 };
 
 export const AUTHOR = {
