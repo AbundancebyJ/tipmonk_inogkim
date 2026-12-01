@@ -62,7 +62,7 @@ async function dataGoKr(endpoint: string, params: Record<string, string>) {
     const raw = need("DATA_GO_KR_KEY").trim();
     const serviceKey = raw.includes("%") ? decodeURIComponent(raw) : raw;
     const q = new URLSearchParams({ serviceKey, resultType: "json", numOfRows: "1000", pageNo: String(page), ...params });
-    const json = await getJson(`https://apis.data.go.kr/1160100/service/${endpoint}?${q}`);
+    const json = await getJson(`https://apis.data.go.kr/1160100/${endpoint}?${q}`);
     const batch = dataGoKrItems(json);
     items.push(...batch);
     const total = Number(json.response?.body?.totalCount ?? 0);
@@ -71,7 +71,7 @@ async function dataGoKr(endpoint: string, params: Record<string, string>) {
 }
 
 async function krxStock(ticker: string, from: string, to: string): Promise<PricePoint[]> {
-  const items = await dataGoKr("GetStockSecuritiesInfoService_V2/getStockPriceInfo", {
+  const items = await dataGoKr("GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2", {
     likeSrtnCd: ticker,
     beginBasDt: ymd(from),
     endBasDt: ymd(to),
@@ -80,7 +80,7 @@ async function krxStock(ticker: string, from: string, to: string): Promise<Price
 }
 
 async function krxIndex(name: string, from: string, to: string): Promise<PricePoint[]> {
-  const items = await dataGoKr("GetMarketIndexInfoService_V2/getStockMarketIndex", { idxNm: name, beginBasDt: ymd(from), endBasDt: ymd(to) });
+  const items = await dataGoKr("GetMarketIndexInfoService_V2/GetStockMarketIndex_V2", { idxNm: name, beginBasDt: ymd(from), endBasDt: ymd(to) });
   return closesFromDataGoKr(items, (it) => it.idxNm === name);
 }
 
