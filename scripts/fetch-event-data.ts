@@ -5,7 +5,7 @@
 //   npx tsx scripts/fetch-event-data.ts naver-poshmark-2022 --force                    # one event, overwrite
 //
 // Keys (never commit them; in CI they are GitHub Actions secrets):
-//   DATA_GO_KR_KEY  공공데이터포털 일반 인증키 (Decoding). Needs 활용신청 for both
+//   DATA_GO_KR_KEY  공공데이터포털 일반 인증키 (Decoding or Encoding). Needs 활용신청 for both
 //                   "금융위원회_주식시세정보" and "금융위원회_지수시세정보".
 //   DART_API_KEY    OpenDART 인증키 (only for events with a "dart" block).
 // US or other prices: put a CSV (Date,Close) from a source whose terms allow publication in
@@ -58,7 +58,10 @@ async function getJson(url: string): Promise<any> {
 async function dataGoKr(endpoint: string, params: Record<string, string>) {
   const items: Record<string, string>[] = [];
   for (let page = 1; ; page++) {
-    const q = new URLSearchParams({ serviceKey: need("DATA_GO_KR_KEY"), resultType: "json", numOfRows: "1000", pageNo: String(page), ...params });
+    // Accept the Encoding key too: decode it once so URLSearchParams does not encode it twice.
+    const raw = need("DATA_GO_KR_KEY").trim();
+    const serviceKey = raw.includes("%") ? decodeURIComponent(raw) : raw;
+    const q = new URLSearchParams({ serviceKey, resultType: "json", numOfRows: "1000", pageNo: String(page), ...params });
     const json = await getJson(`https://apis.data.go.kr/1160100/service/${endpoint}?${q}`);
     const batch = dataGoKrItems(json);
     items.push(...batch);
