@@ -41,7 +41,7 @@ jobs:
         run: npx tsx scripts/fetch-event-data.ts $IDS $FORCE
       - name: Commit data files
         run: |
-          git add content/data
+          mkdir -p content/data && git add content/data
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"

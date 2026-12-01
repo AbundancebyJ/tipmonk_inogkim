@@ -80,7 +80,7 @@ async function krxStock(ticker: string, from: string, to: string): Promise<Price
 }
 
 async function krxIndex(name: string, from: string, to: string): Promise<PricePoint[]> {
-  const items = await dataGoKr("GetMarketIndexInfoService_V2/GetStockMarketIndex_V2", { idxNm: name, beginBasDt: ymd(from), endBasDt: ymd(to) });
+  const items = await dataGoKr("GetMarketIndexInfoService_V2/getStockMarketIndex_V2", { idxNm: name, beginBasDt: ymd(from), endBasDt: ymd(to) });
   return closesFromDataGoKr(items, (it) => it.idxNm === name);
 }
 
