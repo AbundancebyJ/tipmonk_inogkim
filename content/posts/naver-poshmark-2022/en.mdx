@@ -1,0 +1,166 @@
+---
+title: "NAVER's Acquisition of Poshmark (2022): Deal Structure and Stock Reaction, Read Through the Filings"
+description: Following NAVER's acquisition of the U.S. resale fashion platform Poshmark through DART and SEC filings, covering the structure (reverse triangular merger, SPC capital increase, payment guarantee), deal terms and amounts, and NAVER's stock reaction measured as abnormal returns against the KOSPI.
+date: 2026-12-02
+category: deals
+tags: [M&A, cross-border, reverse triangular merger, DART, SEC, event study, NAVER, Poshmark]
+draft: true
+---
+
+{/*
+Translation of ko.mdx. Open review items (filing time of the 2022-10-04 DART disclosure, other NAVER-specific news
+in the window) are tracked in the Korean draft's checklist; update both versions when they are resolved.
+*/}
+
+On October 4, 2022, NAVER disclosed that it would acquire Poshmark, Inc., a U.S. platform for secondhand fashion. The announced price was about $1.6 billion (roughly ₩2.3 trillion at the time), close to 10% of NAVER's equity. This post uses the public DART filings and Poshmark's U.S. SEC filings to work through **how the deal was structured**, **how the amount changed**, and **how NAVER's stock moved against the market after the announcement**.
+
+<DealBox
+  title="Deal summary"
+  items={[
+    ["Acquirer", "NAVER (through the U.S. SPC Proton Parent, Inc.)"],
+    ["Target", "Poshmark, Inc. (U.S., online resale fashion platform)"],
+    ["Structure", "Reverse triangular merger: a merger subsidiary merges into Poshmark"],
+    ["Announced amount", "About $1.6 billion (including consideration for Poshmark's roughly $580 million of cash)"],
+    ["Amount at closing", "$1.31 billion (₩1.6673 trillion at the 2023-01-05 exchange rate)"],
+    ["Consideration", "Cash"],
+    ["Price per share", "$17.90 (premium of about 15% to the 2022-10-03 close, 34% to the 30-day VWAP, 48% to the 90-day VWAP)"],
+    ["Termination fee", "Poshmark → NAVER $52,913,000. No reverse termination fee on NAVER's side"],
+    ["Support agreements", "CEO and major VC holders, about 77% of the voting power, committed to vote in favor"],
+    ["Board approval", "2022-10-03"],
+    ["Closing", "2023-01-05"],
+  ]}
+  filings={[
+    { dart: "20221004800002", label: "Decision to acquire shares of another company (2022-10-04)" },
+    { dart: "20221004800011", label: "Subsidiary material event: acquisition of Poshmark shares (2022-10-04)" },
+    { dart: "20221004800009", label: "Subsidiary capital increase decision (2022-10-04)" },
+    { dart: "20221004800008", label: "Decision to guarantee another party's obligations (2022-10-04)" },
+    { dart: "20230106800002", label: "[Correction] Acquisition decision: deal closed (2023-01-06)" },
+    { sec: ["0001825480", "0001193125-22-257206"], label: "Poshmark 8-K: merger agreement signed (2022-10-04)" },
+    { sec: ["0001825480", "0001193125-22-292273"], label: "Poshmark DEFM14A: merger proxy statement (2022-11-25)" },
+    { sec: ["0001825480", "0001193125-23-002016"], label: "Poshmark 8-K: merger completed (2023-01-05)" },
+  ]}
+/>
+
+## 1. Structure: four filings, one transaction
+
+NAVER filed four disclosures that day. Read one at a time they seem unrelated, but together they show a **reverse triangular merger**, the usual structure for buying 100% of a U.S. listed company for cash.
+
+1. NAVER sets up a U.S. acquisition vehicle, **Proton Parent, Inc.** ("Parent"). According to the filing, it was incorporated in September 2022.
+2. Parent in turn holds a wholly owned subsidiary, **Proton Merger Sub, Inc.** ("Merger Sub").
+3. Merger Sub **merges into** Poshmark and disappears; Poshmark is the surviving company. Parent's Merger Sub shares become Poshmark shares, and the existing Poshmark shareholders' shares become **the right to receive the merger consideration in cash**.
+4. Poshmark ends up a wholly owned subsidiary of Parent, which makes it NAVER's second-tier subsidiary.
+
+| Filing | What it says |
+|---|---|
+| <Dart rcp="20221004800002">Decision to acquire shares of another company</Dart> | NAVER subscribes to 10 new shares of Parent. Stated purpose: "strategic investment to enter the U.S. commerce market" |
+| <Dart rcp="20221004800009">Capital increase decision (subsidiary)</Dart> | Parent issues 10 common shares to its shareholder. The proceeds fund the merger consideration |
+| <Dart rcp="20221004800011">Acquisition of shares (subsidiary)</Dart> | Parent acquires control of Poshmark for cash. Shares acquired: 91,272,609 on a fully diluted basis |
+| <Dart rcp="20221004800008">Guarantee of another party's obligations</Dart> | NAVER guarantees Parent's and Merger Sub's obligations under the merger agreement (including paying the consideration). The beneficiary is Poshmark |
+
+A few things worth noting:
+
+- **Why two layers of subsidiaries.** In a reverse triangular merger the target (Poshmark) keeps its legal identity. Contracts, licenses and the entity running the platform don't change, which is why the structure is common when buying a platform business outright. Minority holders are cashed out in the merger itself, so there is no need to squeeze out remaining shares after a tender offer.
+- **Why there is a guarantee filing.** A newly formed SPC has no assets, so the seller (Poshmark) wants the parent company to stand behind the payment. NAVER, itself a party to the merger agreement, guaranteed Parent's and Merger Sub's performance. The guaranteed amount was the full purchase price (about ₩2.3 trillion), 9.76% of NAVER's equity, which made it a disclosable event.
+- **₩2.3 trillion for 10 shares.** Parent issued just 10 shares at about ₩234.4 billion each. In an SPC capital increase the share count is meaningless; the shares are a conduit for the cash.
+- **Closing conditions.** The filing listed approval by Poshmark's stockholders and the U.S. HSR (premerger notification) process as conditions. The expected acquisition date of 2023-04-04 was the date after which the merger agreement could be terminated if the conditions had not been met.
+
+### Deal terms from the U.S. filings
+
+The DART filings don't give the per-share price or the deal-protection terms. Those are in the <Sec cik="0001825480" acc="0001193125-22-257206">merger agreement 8-K</Sec> and the <Sec cik="0001825480" acc="0001193125-22-292273">proxy statement (DEFM14A)</Sec> that Poshmark, the target, filed with the SEC.
+
+| Item | Terms |
+|---|---|
+| Price per share | **$17.90** in cash |
+| Premium | About **15%** to the close on the announcement date (2022-10-03), **34%** to the 30-day volume-weighted average price (VWAP), **48%** to the 90-day VWAP |
+| Company termination fee | **$52,913,000** payable to NAVER if, for example, Poshmark accepts a superior proposal or its board changes its recommendation |
+| Termination fee on NAVER's side | None. The merger agreement also has no financing condition |
+| Voting support | Founder and CEO Manish Chandra and funds affiliated with Mayfield and GGV Capital, holding about **77%** of the voting power, agreed to vote for the merger |
+| Outside date | 2023-04-03 (extendable to 2023-07-03 to obtain regulatory approvals) |
+
+Some observations:
+
+- **The premium depends heavily on the reference date.** Against the last close before the announcement it was only 15%, but against the 90-day average it was 48%. The background section of the DEFM14A shows NAVER first offered $16.50 per share on August 5, then moved to $17.50 (August 25) and $17.80 (September 7), and, after Poshmark countered at $18.00, made a "best and final" offer of $17.90 on September 9. Poshmark's stock rose in the meantime, which shrank the premium to the latest close.
+- **The termination fee runs one way.** The company termination fee rose from 2.75% to 3.5% of equity value during negotiations. There is no reverse fee payable if NAVER fails to close; the absence of a financing condition and NAVER's guarantee of payment (the guarantee filing above) arguably play that role instead.
+- **The stockholder vote was effectively settled.** Poshmark had a dual-class structure in which each Class B share carries ten votes. The parties to the support agreements held most of the Class B stock, so a majority was locked up the moment the agreement was signed. HSR review was about the only open question.
+
+## 2. Amount: from $1.6 billion to $1.31 billion
+
+<Callout>
+The filing states that the announced "US$1.6 billion" **includes consideration for about $580 million of cash held by Poshmark**. That matches Poshmark's cash and cash equivalents at the end of June 2022 ($581 million). Net of that cash, the simple arithmetic puts the value placed on the business itself at about $1.02 billion ($1.6 billion − $0.58 billion). The companies' joint press release gave an enterprise value of **about $1.2 billion**, which deducts only the $436 million of "unrestricted" cash at the same date.
+</Callout>
+
+The $1.6 billion is the **equity value**: the per-share price times the fully diluted share count. NAVER's filing gives 91,272,609 shares on a fully diluted basis; multiplied by $17.90, that is about $1.634 billion.
+
+The <Dart rcp="20230106800002">correction filed after closing (2023-01-06)</Dart> says:
+
+- After **HSR clearance on November 18** and **Poshmark stockholder approval on December 27** (U.S. time), the **deal closed on January 5, 2023**
+- The final acquisition amount was **US$1.31 billion**, or **₩1.6673 trillion** at the 2023-01-05 exchange rate (₩1,274.70 per dollar). The ratio to equity fell from 9.76% to 6.94%
+- The number of Parent shares NAVER acquires was corrected from 10 to 73,072,626
+
+Two things combined to shrink the won amount from ₩2.34 trillion to ₩1.67 trillion: the dollar amount itself fell from $1.6 billion to $1.31 billion, and the won strengthened from ₩1,434.80 to ₩1,274.70 per dollar.
+
+### What the $1.31 billion measures
+
+The DART correction doesn't say why the dollar amount fell, and the "$1.31 billion" figure doesn't appear in the U.S. filings either. But reconciling the numbers in the correction shows that **the two amounts measure different things**.
+
+- The corrected share count of 73,072,626 is not Poshmark shares but the shares NAVER **received from Proton Parent** (the acquisition reported in this filing is of Parent).
+- Dividing the acquisition amount, ₩1,667,307,600,000, by the stated rate of ₩1,274.70 gives exactly **$1.308 billion**, which equals 73,072,626 × $17.90. NAVER appears to have funded Parent with $1.308 billion and set Parent's issue price at $17.90, the same as the per-share deal price.
+
+So the $1.31 billion is not the value of the whole deal but **NAVER's equity contribution to the SPC**. Where did the remaining roughly $330 million (against the ~$1.63 billion equity value) come from? The SEC filings don't say directly, but the merger agreement included in the <Sec cik="0001825480" acc="0001193125-22-292273">DEFM14A</Sec> contains two relevant mechanisms.
+
+1. **Use of the target's cash.** At NAVER's written request, Poshmark would deposit part of the merger consideration with the paying agent from its own cash held in U.S. bank accounts. In effect, the buyer pays part of the price with the cash of the company that becomes its subsidiary at closing.
+2. **Deferred payment of unvested awards.** Unvested stock options and RSUs were not paid out in cash at closing; they were converted into cash awards paid later on the same vesting schedule. Options are paid only the spread over their exercise price, so the actual payout is smaller than the full fully diluted share count times $17.90.
+
+Taking both into account, it is reasonable to infer that the consideration was covered by "NAVER's $1.31 billion contribution + part of Poshmark's own cash + post-closing deferred payments." The individual amounts are not confirmed in any filing, though, so read this part as an interpretation built from reconciling the disclosed numbers.
+
+### The target's numbers (as disclosed)
+
+NAVER's subsidiary filing included Poshmark's summary financials converted into won (₩1,434.80 per dollar). Judging from the revenue and net income figures, the "current year" is fiscal 2021.
+
+| (₩ millions) | 2019 | 2020 | 2021 |
+|---|---|---|---|
+| Revenue | 294,110 | 375,345 | 467,758 |
+| Net income | -68,474 | 27,040 | -141,082 |
+| Total equity | 45,036 | 85,221 | 599,200 |
+
+Converted back to dollars, 2021 revenue was about $326 million and the net loss about $98 million. The filing put adjusted EBITDA for the same year at ₩10.45 billion (about $7.3 million). Dividing the $1.02 billion business value by 2021 revenue gives about 3.1x; using the press release's $1.2 billion enterprise value gives about 3.7x. These are rough ratios of the announced price to a year-old annual revenue figure, not enterprise-value multiples based on trailing-twelve-month results or net debt.
+
+## 3. Market reaction: about -19% against the market over two days
+
+We compared NAVER's stock with the KOSPI around the announcement using the simplest approach, the **market-adjusted model**. Each day's abnormal return is "NAVER return − KOSPI return," and these are summed from five trading days before to twenty trading days after the announcement to get the cumulative abnormal return (CAR). Day 0 is the filing date, October 4, 2022 (October 3 was a market holiday, National Foundation Day).
+
+<EventStudy id="naver-poshmark-2022" />
+
+NAVER closed at ₩193,500 on the last trading day before the announcement (September 30), ₩176,500 on day 0 and ₩164,000 on day +1, and was at ₩174,000 on day +20 (November 2).
+
+| Day | Date | NAVER | KOSPI | Abnormal | Cumulative |
+|---|---|---|---|---|---|
+| -1 | 2022-09-30 | -1.5% | -0.7% | -0.8% | -2.4% |
+| 0 | 2022-10-04 | -8.8% | +2.5% | -11.3% | -13.6% |
+| +1 | 2022-10-05 | -7.1% | +0.3% | -7.3% | -21.0% |
+| +5 | 2022-10-12 | +2.2% | +0.5% | +1.7% | -21.5% |
+| +20 | 2022-11-02 | +2.1% | +0.1% | +2.0% | -19.9% |
+
+Three things stand out:
+
+- **The reaction came in two days.** NAVER fell 8.8% on the announcement day while the KOSPI rose 2.5%, an abnormal return of -11.3% in a single day. Another -7.3% the next day brought the two-day cumulative abnormal return to about -18.6%.
+- **Little of it reversed.** Abnormal returns from day +2 to day +20 sum to about +1%; the market largely held to its first-two-day judgment.
+- **No large move beforehand.** The cumulative abnormal return from day -5 to day -1 was -2.4%; this data shows no clear sign of information leaking before the filing.
+
+These numbers alone can't tell us how the market valued the acquisition, but they suggest that concerns about the price or the path to profitability were priced in heavily right after the announcement.
+
+### Limitations
+
+- **The market-adjusted model assumes a beta of 1.** For a stock more volatile than the market, like NAVER, abnormal returns on days when the market rises can be overstated or understated. Re-estimating with a market model, with beta fitted over an estimation window, could give different numbers.
+- **One stock, one event.** Statistical significance is hard to assess, and any other news about NAVER or the internet sector in the same window is mixed in.
+- **Closing prices.** If the filing came out during trading hours, day 0's return also includes movement before the filing.
+- Prices are closes not adjusted for splits or dividends; NAVER had no stock split in this window.
+
+## Summary
+
+- The structure followed the textbook sequence for a cash acquisition of a U.S. listed company, **SPC formation → cash injected through a capital increase → reverse triangular merger**, with a parent-company guarantee reducing the seller's credit risk.
+- Per the U.S. filings, the terms were $17.90 per share in cash (a 15% premium to the last close, 48% to the 90-day average), a $52.9 million company termination fee and voting support agreements covering 77% of the vote.
+- The amount was $1.6 billion at announcement (fully diluted equity value, including $580 million of cash) and $1.31 billion at closing. The latter is NAVER's equity contribution to the acquisition SPC, measured on a different basis from the value of the whole deal; the filings don't show how the difference was funded.
+- The market responded with returns about 19% below the KOSPI over the two days after the announcement, and that level held twenty trading days later.
+
+<small>Price data: Financial Services Commission stock and index price data (Public Data Portal, Korea). Filings: Financial Supervisory Service DART; U.S. Securities and Exchange Commission EDGAR (Poshmark, CIK 1825480).</small>
