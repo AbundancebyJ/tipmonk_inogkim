@@ -71,7 +71,7 @@ async function dataGoKr(endpoint: string, params: Record<string, string>) {
 }
 
 async function krxStock(ticker: string, from: string, to: string): Promise<PricePoint[]> {
-  const items = await dataGoKr("GetStockSecuritiesInfoService/getStockPriceInfo", {
+  const items = await dataGoKr("GetStockSecuritiesInfoService_V2/getStockPriceInfo", {
     likeSrtnCd: ticker,
     beginBasDt: ymd(from),
     endBasDt: ymd(to),
@@ -80,7 +80,7 @@ async function krxStock(ticker: string, from: string, to: string): Promise<Price
 }
 
 async function krxIndex(name: string, from: string, to: string): Promise<PricePoint[]> {
-  const items = await dataGoKr("GetMarketIndexInfoService/getStockMarketIndex", { idxNm: name, beginBasDt: ymd(from), endBasDt: ymd(to) });
+  const items = await dataGoKr("GetMarketIndexInfoService_V2/getStockMarketIndex", { idxNm: name, beginBasDt: ymd(from), endBasDt: ymd(to) });
   return closesFromDataGoKr(items, (it) => it.idxNm === name);
 }
 
