@@ -143,8 +143,38 @@ async function run(spec: EventSpec) {
   console.log(`${spec.id}: ${stock.length} stock / ${index.length} index closes, day 0 = ${r.eventDate}, CAR ${(r.car * 100).toFixed(2)}%${filings ? `, ${filings.length} DART filings` : ""}`);
 }
 
+// `--probe`: try spellings of the data.go.kr paths and print which ones the portal recognises.
+async function probe() {
+  const raw = need("DATA_GO_KR_KEY").trim();
+  const serviceKey = raw.includes("%") ? decodeURIComponent(raw) : raw;
+  const services = {
+    stock: ["GetStockSecuritiesInfoService_V2", "GetStockSecuritiesInfoService"],
+    index: ["GetMarketIndexInfoService_V2", "GetMarketIndexInfoService"],
+  };
+  const ops = {
+    stock: ["getStockPriceInfo_V2", "GetStockPriceInfo_V2", "getStockPriceInfo"],
+    index: ["GetStockMarketIndex_V2", "getStockMarketIndex_V2", "getStockMarketIndex"],
+  };
+  for (const kind of ["stock", "index"] as const)
+    for (const prefix of ["", "service/"])
+      for (const svc of services[kind])
+        for (const op of ops[kind]) {
+          const q = new URLSearchParams({ serviceKey, resultType: "json", numOfRows: "1", pageNo: "1", beginBasDt: "20221004", endBasDt: "20221006" });
+          const path = `1160100/${prefix}${svc}/${op}`;
+          try {
+            const res = await fetch(`https://apis.data.go.kr/${path}?${q}`);
+            const text = await res.text();
+            const code = text.match(/"resultCode"\s*:\s*"(\d+)"|returnReasonCode"\s*:\s*"(\d+)"|<resultCode>(\d+)|<returnReasonCode>(\d+)/);
+            console.log(`${res.status} code=${code ? code.slice(1).find(Boolean) : "?"}  ${path}`);
+          } catch (e) {
+            console.log(`ERR ${(e as Error).message}  ${path}`);
+          }
+        }
+}
+
 async function main() {
   const args = process.argv.slice(2);
+  if (args.includes("--probe")) return probe();
   const force = args.includes("--force");
   const ids = args.filter((a) => !a.startsWith("--"));
   const specs: EventSpec[] = JSON.parse(readFileSync(path.join(root, "content", "events.json"), "utf8"));
