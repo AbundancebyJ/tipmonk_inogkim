@@ -1,0 +1,292 @@
+#!/usr/bin/env node
+// Import the converted posts (data/posts.json, data/terms.json, data/media/) into an EmDash site.
+//
+//   EMDASH_URL=https://your-site.example EMDASH_TOKEN=ec_pat_... node tools/emdash-migrate/import.mjs
+//   ... node tools/emdash-migrate/import.mjs --apply
+//
+// Without --apply it only reads the site and prints what it would do.
+//
+//   --apply         Make the changes.
+//   --keep-status   Publish entries that were published on the old site, with their original date.
+//                   By default every entry is created as a draft, to be reviewed and published in EmDash.
+//   --only <slug>   Import one post (both languages).
+//
+// The token needs the scopes content:read, content:write, media:write, taxonomies:manage and schema:read,
+// and --keep-status needs a user allowed to publish (content:publish_any).
+// Re-running is safe: existing entries (same slug and locale) and terms (same slug) are left as they are,
+// and uploaded images are remembered in .import-state.json next to this script.
+
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const DATA = path.join(HERE, "data");
+const STATE_FILE = path.join(HERE, ".import-state.json");
+const COLLECTION = "posts";
+const LOCALES = ["ko", "en"];
+
+const args = process.argv.slice(2);
+const APPLY = args.includes("--apply");
+const KEEP_STATUS = args.includes("--keep-status");
+const onlyAt = args.indexOf("--only");
+const ONLY = onlyAt >= 0 ? args[onlyAt + 1] : null;
+
+const BASE = (process.env.EMDASH_URL || "").replace(/\/+$/, "");
+const TOKEN = process.env.EMDASH_TOKEN || "";
+if (!BASE || !TOKEN) {
+  console.error("Set EMDASH_URL (site address) and EMDASH_TOKEN (API token) first.");
+  process.exit(1);
+}
+
+const posts = JSON.parse(readFileSync(path.join(DATA, "posts.json"), "utf8")).filter((p) => !ONLY || p.slug === ONLY);
+const terms = JSON.parse(readFileSync(path.join(DATA, "terms.json"), "utf8"));
+const state = existsSync(STATE_FILE) ? JSON.parse(readFileSync(STATE_FILE, "utf8")) : { media: {} };
+const saveState = () => APPLY && writeFileSync(STATE_FILE, JSON.stringify(state, null, 2) + "\n");
+
+if (ONLY && !posts.length) {
+  console.error(`No post with slug "${ONLY}" in data/posts.json.`);
+  process.exit(1);
+}
+
+// ---------------------------------------------------------------------------
+// REST helpers
+// ---------------------------------------------------------------------------
+
+class ApiError extends Error {
+  constructor(status, code, message) {
+    super(`${status} ${code}: ${message}`);
+    this.status = status;
+    this.code = code;
+  }
+}
+
+async function api(method, route, body) {
+  const headers = { Authorization: `Bearer ${TOKEN}`, Accept: "application/json" };
+  let payload;
+  if (body instanceof FormData) payload = body;
+  else if (body !== undefined) {
+    headers["Content-Type"] = "application/json";
+    payload = JSON.stringify(body);
+  }
+  const res = await fetch(`${BASE}/_emdash/api${route}`, { method, headers, body: payload, redirect: "manual" });
+  if (res.status >= 300 && res.status < 400) {
+    throw new ApiError(res.status, "REDIRECT", `the site redirects to ${res.headers.get("location")}; set EMDASH_URL to the final address`);
+  }
+  const text = await res.text();
+  let json;
+  try {
+    json = text ? JSON.parse(text) : {};
+  } catch {
+    throw new ApiError(res.status, "NOT_JSON", text.slice(0, 200));
+  }
+  if (!res.ok || json.success === false) {
+    throw new ApiError(res.status, json.error?.code ?? "ERROR", json.error?.message ?? text.slice(0, 200));
+  }
+  return json.data ?? json;
+}
+
+async function getOrNull(route) {
+  try {
+    return await api("GET", route);
+  } catch (e) {
+    if (e instanceof ApiError && e.status === 404) return null;
+    throw e;
+  }
+}
+
+const enc = encodeURIComponent;
+const log = (...a) => console.log(...a);
+const plan = (msg) => log(`  ${APPLY ? "" : "[dry run] would "}${msg}`);
+
+// ---------------------------------------------------------------------------
+// Checks
+// ---------------------------------------------------------------------------
+
+async function checkSite() {
+  const col = (await api("GET", `/schema/collections/${COLLECTION}?includeFields=true`)).item;
+  const fields = Object.fromEntries((col.fields ?? []).map((f) => [f.slug, f.type]));
+  const want = { title: "string", excerpt: "text", content: "portableText" };
+  for (const [slug, type] of Object.entries(want)) {
+    if (fields[slug] !== type) {
+      throw new Error(`Collection "${COLLECTION}" needs a ${type} field "${slug}" (found ${fields[slug] ?? "none"}). Use the Blog template's posts collection.`);
+    }
+  }
+  const taxonomies = (await api("GET", "/taxonomies")).taxonomies ?? [];
+  for (const name of Object.keys(terms)) {
+    for (const locale of LOCALES) {
+      if (!taxonomies.some((t) => t.name === name && t.locale === locale)) {
+        throw new Error(`Taxonomy "${name}" has no "${locale}" version. Add locales ["ko", "en"] (default "ko") to the site's i18n config.`);
+      }
+    }
+  }
+  log(`Site ${BASE}: collection "${COLLECTION}" and taxonomies ${Object.keys(terms).join(", ")} found.`);
+}
+
+// ---------------------------------------------------------------------------
+// Terms
+// ---------------------------------------------------------------------------
+
+function flattenTerms(list) {
+  const out = [];
+  const walk = (items) => {
+    for (const t of items ?? []) {
+      out.push(t);
+      walk(t.children);
+    }
+  };
+  walk(list);
+  return out;
+}
+
+async function listTerms(name, locale) {
+  const data = await api("GET", `/taxonomies/${enc(name)}/terms?locale=${enc(locale)}`);
+  return flattenTerms(data.terms ?? data.items ?? []);
+}
+
+/** Returns { [taxonomy]: { [slug]: koTermId } } */
+async function ensureTerms() {
+  const neededSlugs = {};
+  for (const p of posts) {
+    for (const [name, slugs] of Object.entries(p.taxonomies)) {
+      for (const s of slugs) (neededSlugs[name] ??= new Set()).add(s);
+    }
+  }
+
+  const ids = {};
+  for (const [name, defs] of Object.entries(terms)) {
+    ids[name] = {};
+    const existing = Object.fromEntries(await Promise.all(LOCALES.map(async (l) => [l, await listTerms(name, l)])));
+    for (const def of defs.filter((d) => neededSlugs[name]?.has(d.slug))) {
+      let ko = existing.ko.find((t) => t.slug === def.slug);
+      if (ko) log(`  term ${name}/${def.slug} exists`);
+      else if (APPLY) {
+        const created = await api("POST", `/taxonomies/${enc(name)}/terms`, { slug: def.slug, label: def.label.ko, locale: "ko" });
+        ko = created.term ?? created.item ?? created;
+        plan(`create term ${name}/${def.slug} "${def.label.ko}"`);
+      } else plan(`create term ${name}/${def.slug} "${def.label.ko}" (en "${def.label.en}")`);
+
+      if (ko && !existing.en.some((t) => t.slug === def.slug)) {
+        if (APPLY) {
+          try {
+            await api("POST", `/taxonomies/${enc(name)}/terms`, { slug: def.slug, label: def.label.en, locale: "en", translationOf: ko.id });
+            plan(`  add English label "${def.label.en}"`);
+          } catch (e) {
+            log(`  warning: English label for ${name}/${def.slug} not added (${e.message}); set it in the admin.`);
+          }
+        }
+      }
+      if (ko) ids[name][def.slug] = ko.id;
+    }
+  }
+  return ids;
+}
+
+// ---------------------------------------------------------------------------
+// Media
+// ---------------------------------------------------------------------------
+
+async function uploadMedia(m) {
+  if (state.media[m.file]) return state.media[m.file];
+  if (!APPLY) {
+    plan(`upload ${m.file}`);
+    return null;
+  }
+  const bytes = readFileSync(path.join(DATA, "media", m.file));
+  const form = new FormData();
+  form.append("file", new Blob([bytes], { type: "image/png" }), m.file);
+  form.append("alt", m.alt);
+  const data = await api("POST", "/media", form);
+  const item = data.item ?? data;
+  state.media[m.file] = { id: item.id, url: item.url, width: item.width, height: item.height };
+  saveState();
+  plan(`upload ${m.file}`);
+  return state.media[m.file];
+}
+
+/** Replace the converter's media placeholders with the uploaded media references. */
+function withMedia(blocks, uploaded) {
+  return blocks.map((b) => {
+    if (b._type !== "image" || !String(b.asset?._ref).startsWith("media:")) return b;
+    const u = uploaded[b.asset._ref];
+    if (!u) return b;
+    const { asset, ...rest } = b;
+    return { ...rest, asset: { _ref: u.id, url: u.url }, ...(u.width ? { width: u.width, height: u.height } : {}) };
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Entries
+// ---------------------------------------------------------------------------
+
+async function findEntry(slug, locale) {
+  const data = await getOrNull(`/content/${COLLECTION}/${enc(slug)}?locale=${enc(locale)}`);
+  const item = data?.item;
+  return item && item.locale === locale ? item : null;
+}
+
+async function importPost(post, termIds, created) {
+  const label = `${post.slug} (${post.locale})`;
+  const existing = await findEntry(post.slug, post.locale);
+  if (existing) {
+    log(`  ${label} exists (id ${existing.id}), left unchanged`);
+    return existing.id;
+  }
+
+  const uploaded = {};
+  for (const m of post.media) {
+    const u = await uploadMedia(m);
+    if (u) uploaded[m.placeholder] = u;
+  }
+
+  const publish = KEEP_STATUS && post.originalStatus === "published";
+  const body = {
+    slug: post.slug,
+    locale: post.locale,
+    status: publish ? "published" : "draft",
+    data: { ...post.data, content: withMedia(post.data.content, uploaded) },
+  };
+  if (publish && post.publishedAt) body.publishedAt = post.publishedAt;
+  if (post.translationOf) {
+    const sourceId = created[`${post.translationOf.slug}:${post.translationOf.locale}`];
+    if (!sourceId && APPLY) throw new Error(`${label}: the ${post.translationOf.locale} entry it translates was not found`);
+    body.translationOf = sourceId;
+  }
+
+  if (!APPLY) {
+    plan(`create ${label} as ${body.status}${post.translationOf ? `, linked to ${post.translationOf.locale}` : ""}`);
+    return null;
+  }
+  const item = (await api("POST", `/content/${COLLECTION}`, body)).item;
+  plan(`create ${label} as ${body.status} (id ${item.id})`);
+
+  // Terms are shared by every translation of an entry, so they are set once, on the Korean entry.
+  if (!post.translationOf) {
+    for (const [name, slugs] of Object.entries(post.taxonomies)) {
+      const ids = slugs.map((s) => termIds[name]?.[s]).filter(Boolean);
+      if (ids.length) await api("POST", `/content/${COLLECTION}/${enc(item.id)}/terms/${enc(name)}`, { termIds: ids });
+    }
+  }
+  return item.id;
+}
+
+async function main() {
+  log(APPLY ? "Importing." : "Dry run: nothing is changed. Add --apply to import.");
+  await checkSite();
+  log("Terms:");
+  const termIds = await ensureTerms();
+  log("Entries:");
+  const created = {};
+  // Korean first, so English entries can link to them.
+  const ordered = [...posts].sort((a, b) => LOCALES.indexOf(a.locale) - LOCALES.indexOf(b.locale));
+  for (const p of ordered) {
+    const id = await importPost(p, termIds, created);
+    if (id) created[`${p.slug}:${p.locale}`] = id;
+  }
+  log(APPLY ? `Done. Review the entries at ${BASE}/_emdash/admin` : "Dry run finished.");
+}
+
+main().catch((e) => {
+  console.error(`\nStopped: ${e.message}`);
+  process.exit(1);
+});

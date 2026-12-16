@@ -6,3 +6,6 @@ next-env.d.ts
 *.tsbuildinfo
 .env*.local
 .DS_Store
+
+# EmDash import: per-site record of uploaded media
+tools/emdash-migrate/.import-state.json

@@ -1,0 +1,104 @@
+{
+  "category": [
+    {
+      "slug": "concepts",
+      "label": {
+        "ko": "개념 스터디",
+        "en": "Concepts"
+      }
+    },
+    {
+      "slug": "deals",
+      "label": {
+        "ko": "딜 분석",
+        "en": "Deal Analysis"
+      }
+    }
+  ],
+  "tag": [
+    {
+      "slug": "cross-border",
+      "label": {
+        "ko": "크로스보더",
+        "en": "cross-border"
+      }
+    },
+    {
+      "slug": "dart",
+      "label": {
+        "ko": "DART",
+        "en": "DART"
+      }
+    },
+    {
+      "slug": "drag-along",
+      "label": {
+        "ko": "드래그얼롱",
+        "en": "drag-along"
+      }
+    },
+    {
+      "slug": "event-study",
+      "label": {
+        "ko": "이벤트스터디",
+        "en": "event study"
+      }
+    },
+    {
+      "slug": "m-a",
+      "label": {
+        "ko": "M&A",
+        "en": "M&A"
+      }
+    },
+    {
+      "slug": "minority-investment",
+      "label": {
+        "ko": "소수지분투자",
+        "en": "minority investment"
+      }
+    },
+    {
+      "slug": "naver",
+      "label": {
+        "ko": "NAVER",
+        "en": "NAVER"
+      }
+    },
+    {
+      "slug": "poshmark",
+      "label": {
+        "ko": "Poshmark",
+        "en": "Poshmark"
+      }
+    },
+    {
+      "slug": "reverse-triangular-merger",
+      "label": {
+        "ko": "역삼각합병",
+        "en": "reverse triangular merger"
+      }
+    },
+    {
+      "slug": "sec",
+      "label": {
+        "ko": "SEC",
+        "en": "SEC"
+      }
+    },
+    {
+      "slug": "shareholders-agreement",
+      "label": {
+        "ko": "주주간계약",
+        "en": "shareholders agreement"
+      }
+    },
+    {
+      "slug": "tag-along",
+      "label": {
+        "ko": "태그얼롱",
+        "en": "tag-along"
+      }
+    }
+  ]
+}
