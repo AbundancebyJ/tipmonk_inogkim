@@ -413,10 +413,11 @@ async function main() {
 
     // Terms are shared by a translation group in EmDash: take them from the Korean file, with the
     // English file's tags (same order) as the English labels and the source of the slugs.
+    // A Korean-only post gives the English labels in its own `tagsEn` list instead.
     const ko = fm.ko;
     if (!ko) throw new Error(`${slug}: missing ko.mdx`);
     const koTags = (ko.tags ?? []) as string[];
-    const enTags = (fm.en?.tags ?? koTags) as string[];
+    const enTags = (fm.en?.tags ?? ko.tagsEn ?? koTags) as string[];
     if (koTags.length !== enTags.length) throw new Error(`${slug}: ko and en tag lists differ in length`);
     const tagSlugs = koTags.map((t, i) => {
       const s = slugify(enTags[i]) || slugify(t);

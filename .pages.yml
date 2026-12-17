@@ -46,6 +46,7 @@ content:
             - { value: deals, label: 딜 분석 / Deal Analysis }
             - { value: event-studies, label: 이벤트 스터디 / Event Studies }
       - { name: tags, label: 태그 / Tags, type: string, list: true }
+      - { name: tagsEn, label: "영어 태그 / English tags (태그와 같은 순서, 영어판이 없을 때만)", type: string, list: true }
       - { name: draft, label: 초안 (사이트에 안 보임) / Draft, type: boolean, default: true }
       - name: body
         label: 본문 / Body (MDX)
