@@ -73,6 +73,13 @@
       }
     },
     {
+      "slug": "reverse-termination-fee",
+      "label": {
+        "ko": "역해지수수료",
+        "en": "reverse termination fee"
+      }
+    },
+    {
       "slug": "reverse-triangular-merger",
       "label": {
         "ko": "역삼각합병",
@@ -98,6 +105,13 @@
       "label": {
         "ko": "태그얼롱",
         "en": "tag-along"
+      }
+    },
+    {
+      "slug": "termination-fee",
+      "label": {
+        "ko": "해지수수료",
+        "en": "termination fee"
       }
     }
   ]
