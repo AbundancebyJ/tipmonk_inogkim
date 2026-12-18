@@ -16,8 +16,7 @@
 //                   each right after the same paragraph or heading it follows in the MDX file. Nothing else
 //                   in the entry is changed; an image whose place cannot be found is reported and left out.
 //
-// The token needs the scopes content:read, content:write, media:write, taxonomies:manage and schema:read
-// (and media:delete for --fill-images to remove a replaced cover),
+// The token needs the scopes content:read, content:write, media:write, taxonomies:manage and schema:read,
 // and --keep-status needs a user allowed to publish (content:publish_any).
 // Re-running is safe: existing entries (same slug and locale) and terms (same slug) are left as they are
 // (unless --fill-images), and uploaded images are remembered in .import-state.json next to this script.
@@ -77,7 +76,15 @@ async function api(method, route, body) {
     headers["Content-Type"] = "application/json";
     payload = JSON.stringify(body);
   }
-  const res = await fetch(`${BASE}/_emdash/api${route}`, { method, headers, body: payload, redirect: "manual" });
+  let res;
+  // 503 is mostly the Worker going over its CPU limit (error 1102), which is passing: try again.
+  for (let attempt = 1; ; attempt++) {
+    res = await fetch(`${BASE}/_emdash/api${route}`, { method, headers, body: payload, redirect: "manual" });
+    if (res.status !== 503 || attempt === 3) break;
+    await res.arrayBuffer();
+    log(`  (site busy: ${method} ${route.split("?")[0]} answered 503, trying again)`);
+    await new Promise((r) => setTimeout(r, attempt * 5000));
+  }
   if (res.status >= 300 && res.status < 400) {
     throw new ApiError(res.status, "REDIRECT", `the site redirects to ${res.headers.get("location")}; set EMDASH_URL to the final address`);
   }
@@ -204,6 +211,13 @@ async function uploadMedia(m) {
   const form = new FormData();
   const type = /\.jpe?g$/.test(m.file) ? "image/jpeg" : "image/png";
   form.append("file", new Blob([bytes], { type }), m.file);
+  // The converter's small copy is what the site decodes for the blur placeholder; decoding the full
+  // image can exceed the Worker's CPU limit on the free plan.
+  if (m.thumb && m.width && m.height) {
+    form.append("thumbnail", new Blob([Buffer.from(m.thumb.split(",")[1], "base64")], { type: "image/png" }), "thumbnail.png");
+    form.append("width", String(m.width));
+    form.append("height", String(m.height));
+  }
   form.append("alt", m.alt);
   const data = await api("POST", "/media", form);
   const item = data.item ?? data;

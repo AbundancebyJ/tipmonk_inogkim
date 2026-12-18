@@ -372,10 +372,13 @@ function queueImage(job: ImageJob) {
   jobs.push(job);
 }
 
-async function renderImages() {
+type ImageInfo = { width: number; height: number; thumb: string };
+
+async function renderImages(): Promise<Map<string, ImageInfo>> {
+  const info = new Map<string, ImageInfo>();
+  if (!jobs.length) return info;
   // Diagrams and covers have their input hash in the file name: an existing file is already up to date.
   const todo = jobs.filter((j) => j.kind === "chart" || !existsSync(j.out));
-  if (!todo.length) return;
   // Playwright is optional and not a dependency of the blog. require() finds a local install as well as a
   // global one on NODE_PATH, which import() would not.
   let chromium: Node;
@@ -432,9 +435,30 @@ async function renderImages() {
       }
       console.log(`  ${j.kind} ${path.relative(ROOT, j.out)}`);
     }
+
+    // A 32-pixel-wide copy of every image, sent with the upload for EmDash's blur placeholder: decoding
+    // the full image instead takes the site's Worker over the free plan's CPU limit (error 1102).
+    for (const j of jobs) {
+      const type = j.out.endsWith(".jpg") ? "image/jpeg" : "image/png";
+      const src = `data:${type};base64,${readFileSync(j.out).toString("base64")}`;
+      const got = await page.evaluate(async (src: string) => {
+        const img = new Image();
+        img.src = src;
+        await img.decode();
+        const c = document.createElement("canvas");
+        c.width = 32;
+        c.height = Math.max(1, Math.round((img.naturalHeight * 32) / img.naturalWidth));
+        const ctx = c.getContext("2d")!;
+        ctx.imageSmoothingQuality = "high";
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        return { width: img.naturalWidth, height: img.naturalHeight, thumb: c.toDataURL("image/png") };
+      }, src);
+      info.set(path.basename(j.out), got);
+    }
   } finally {
     await browser.close();
   }
+  return info;
 }
 
 /** Remove images in data/media that this run did not produce (old versions of covers and diagrams). */
@@ -544,8 +568,11 @@ async function main() {
     tag: [...tags.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([s, label]) => ({ slug: s, label })),
   };
 
-  await renderImages();
+  const info = await renderImages();
   pruneMedia();
+  for (const p of posts as { media: { file: string }[]; featuredImage: { file: string } }[]) {
+    for (const m of [...p.media, p.featuredImage]) Object.assign(m, info.get(m.file));
+  }
   writeFileSync(path.join(OUT, "posts.json"), JSON.stringify(posts, null, 2) + "\n");
   writeFileSync(path.join(OUT, "terms.json"), JSON.stringify(terms, null, 2) + "\n");
   console.log(`  ${posts.length} entries, ${terms.category.length} categories, ${terms.tag.length} tags -> ${path.relative(ROOT, OUT)}`);
