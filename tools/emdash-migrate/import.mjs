@@ -261,11 +261,36 @@ async function fillImages(post, label) {
   const remoteAlts = new Set(remote.filter((b) => b._type === "image").map((b) => b.alt));
   const local = post.data.content;
   let changed = false;
+
+  // Block keys must be unique within the entry. The local keys are numbered from the MDX file, so an
+  // inserted image gets a key of its own (and one that an earlier run of this script reused is fixed).
+  const keyCount = new Map();
+  for (const r of remote) keyCount.set(r._key, (keyCount.get(r._key) ?? 0) + 1);
+  const freshKey = (file) => {
+    const base = `img-${file.match(/-([0-9a-f]{8})\.png$/)[1]}`;
+    let key = base;
+    for (let n = 2; keyCount.has(key); n++) key = `${base}-${n}`;
+    keyCount.set(key, 1);
+    return key;
+  };
+  const isDiagram = (m) => m && /\.[a-z0-9-]+-[0-9a-f]{8}\.png$/.test(m.file); // charts were imported with the post
+  for (const b of local) {
+    if (b._type !== "image" || !String(b.asset?._ref).startsWith("media:")) continue;
+    const m = post.media.find((x) => x.placeholder === b.asset._ref);
+    if (!isDiagram(m)) continue;
+    const at = remote.findIndex((r) => r._type === "image" && r.alt === b.alt && keyCount.get(r._key) > 1);
+    if (at < 0) continue;
+    keyCount.set(remote[at]._key, keyCount.get(remote[at]._key) - 1);
+    remote[at] = { ...remote[at], _key: freshKey(m.file) };
+    notes.push(`give image ${m.file} a block key of its own`);
+    changed = true;
+  }
+
   for (let i = 0; i < local.length; i++) {
     const b = local[i];
     if (b._type !== "image" || !String(b.asset?._ref).startsWith("media:") || remoteAlts.has(b.alt)) continue;
     const m = post.media.find((x) => x.placeholder === b.asset._ref);
-    if (!m || !/\.[a-z0-9-]+-[0-9a-f]{8}\.png$/.test(m.file)) continue; // charts were imported with the post
+    if (!isDiagram(m)) continue;
     let anchor = null;
     for (let j = i - 1; j >= 0 && anchor === null; j--) anchor = blockText(local[j]) || null;
     const at = anchor === null ? -1 : remote.findIndex((r) => blockText(r) === anchor);
@@ -276,7 +301,7 @@ async function fillImages(post, label) {
     const u = await uploadMedia(m);
     let pos = at + 1;
     while (remote[pos]?._type === "image") pos++;
-    remote.splice(pos, 0, u ? imageBlock(b, { [m.placeholder]: u }) : b);
+    remote.splice(pos, 0, { ...(u ? imageBlock(b, { [m.placeholder]: u }) : b), _key: freshKey(m.file) });
     notes.push(`add image ${m.file} after "${anchor.slice(0, 30)}…"`);
     changed = true;
   }
