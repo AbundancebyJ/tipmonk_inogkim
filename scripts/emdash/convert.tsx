@@ -14,10 +14,17 @@
 //   <DealBox>         -> bold title, two-column table, list of filing links
 //   <Callout>         -> blockquote
 //   <EventStudy>      -> chart image (PNG rendered here) + CAR table + source line
+//   <Diagram>         -> diagram image (PNG of the same SVG the blog draws)
 //   {/* comments */}  -> dropped (review checklists stay in the MDX files)
+//
+// Every post also gets a cover image (scripts/emdash/cover.ts) from its title, category and optional
+// `cover: { figure, label }` front matter; the importer sets it as the entry's featured image.
+// Cover and diagram files carry a hash of their input in the name, so an unchanged image is not
+// rendered again, and files no longer produced are removed from data/media.
 
-import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync, unlinkSync } from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 import matter from "gray-matter";
 import { unified } from "unified";
@@ -28,7 +35,10 @@ import remarkCjkFriendly from "remark-cjk-friendly";
 import { renderToStaticMarkup } from "react-dom/server";
 import { dartUrl, secUrl } from "../../lib/filings";
 import { eventStudy, pct } from "../../lib/eventstudy";
-import { EventStudy } from "../../components/mdx";
+import { EventStudy, Diagram } from "../../components/mdx";
+import { DIAGRAM_CSS, layoutDiagram } from "../../lib/diagram";
+import { SITE_NAME } from "../../lib/site";
+import { coverAlt, coverHtml, type CoverInput } from "./cover";
 
 type Lang = "ko" | "en";
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -69,7 +79,7 @@ class Doc {
   private n = 0;
   blocks: Block[] = [];
   media: { placeholder: string; file: string; alt: string }[] = [];
-  constructor(readonly lang: Lang, readonly where: string) {}
+  constructor(readonly lang: Lang, readonly where: string, readonly slug: string) {}
 
   key() {
     return `k${(this.n++).toString(36)}`;
@@ -294,10 +304,43 @@ class Doc {
         this.blocks.push(this.textBlock([this.text(T.esSource[L] + d.source, ["em"])], []));
         return;
       }
+      case "Diagram": {
+        const id = String(a.id ?? "");
+        if (!/^[a-z0-9-]+$/.test(id)) this.fail(`<Diagram> needs id="..." in lowercase letters, digits and hyphens`, node);
+        if (!a.alt) this.fail(`<Diagram id="${id}"> needs alt="..." describing what it shows`, node);
+        const props = {
+          id,
+          title: a.title as string | undefined,
+          alt: String(a.alt),
+          caption: a.caption as string | undefined,
+          nodes: a.nodes as Parameters<typeof layoutDiagram>[0],
+          edges: (a.edges ?? []) as Parameters<typeof layoutDiagram>[1],
+        };
+        try {
+          layoutDiagram(props.nodes, props.edges, props.title);
+        } catch (e) {
+          this.fail((e as Error).message, node);
+        }
+        const html = renderToStaticMarkup(Diagram(props));
+        const svg = html.slice(html.indexOf("<svg"), html.indexOf("</svg>") + 6);
+        const file = `${this.slug}.${L}.${id}-${hash(svg)}.png`;
+        const placeholder = `media:${file}`;
+        queueImage({ kind: "diagram", out: path.join(OUT, "media", file), svg });
+        this.media.push({ placeholder, file, alt: props.alt });
+        const caption = props.caption ?? props.title;
+        this.blocks.push({ _type: "image", _key: this.key(), asset: { _ref: placeholder }, alt: props.alt, ...(caption ? { caption } : {}) });
+        return;
+      }
       default:
         this.fail(`unsupported component <${node.name}>`, node);
     }
   }
+}
+
+/** Short hash of an image's input, part of its file name. Bump IMAGE_VERSION when the look changes. */
+const IMAGE_VERSION = "1";
+function hash(input: string) {
+  return createHash("sha256").update(IMAGE_VERSION).update(input).digest("hex").slice(0, 8);
 }
 
 /** Read JSX attributes. Expression values ({[...]}) are evaluated: they come from this repository's own posts. */
@@ -313,52 +356,94 @@ function attrs(node: Node, doc: Doc): Record<string, unknown> {
 }
 
 // ---------------------------------------------------------------------------
-// Chart images
+// Images: charts, diagrams and covers, rendered with Playwright
 // ---------------------------------------------------------------------------
 
-const charts: { id: string; lang: Lang; out: string }[] = [];
+type ImageJob =
+  | { kind: "chart"; out: string; id: string; lang: Lang }
+  | { kind: "diagram"; out: string; svg: string }
+  | { kind: "cover"; out: string; cover: CoverInput };
+
+const jobs: ImageJob[] = [];
 function renderChart(id: string, lang: Lang, out: string) {
-  charts.push({ id, lang, out });
+  jobs.push({ kind: "chart", out, id, lang });
+}
+function queueImage(job: ImageJob) {
+  jobs.push(job);
 }
 
-async function renderCharts() {
-  if (!charts.length) return;
+async function renderImages() {
+  // Diagrams and covers have their input hash in the file name: an existing file is already up to date.
+  const todo = jobs.filter((j) => j.kind === "chart" || !existsSync(j.out));
+  if (!todo.length) return;
   // Playwright is optional and not a dependency of the blog. require() finds a local install as well as a
   // global one on NODE_PATH, which import() would not.
   let chromium: Node;
   try {
     ({ chromium } = createRequire(path.join(ROOT, "package.json"))("playwright"));
   } catch {
-    throw new Error("Rendering chart images needs Playwright (npm i -D playwright, then npx playwright install chromium).");
+    throw new Error("Rendering images needs Playwright (npm i -D playwright, then npx playwright install chromium).");
   }
   const font = path.join(ROOT, "node_modules", "pretendard", "dist", "web", "variable", "woff2", "PretendardVariable.woff2");
-  const fontFace = existsSync(font)
-    ? `@font-face{font-family:Pretendard;src:url(data:font/woff2;base64,${readFileSync(font).toString("base64")}) format("woff2");font-weight:45 920}`
-    : "";
+  if (!existsSync(font)) throw new Error("Pretendard font not found: run npm ci first.");
+  const fontFace = `@font-face{font-family:Pretendard;src:url(data:font/woff2;base64,${readFileSync(font).toString("base64")}) format("woff2");font-weight:45 920}`;
   const browser = await chromium.launch();
   try {
     const page = await browser.newPage({ viewport: { width: 1000, height: 600 }, deviceScaleFactor: 2 });
-    for (const c of charts) {
-      const html = renderToStaticMarkup(EventStudy({ id: c.id, lang: c.lang }));
-      const svg = html.slice(html.indexOf("<svg"), html.indexOf("</svg>") + 6);
-      await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>
-        ${fontFace}
-        body{margin:0;background:#fff;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
-        #c{width:960px;padding:16px;background:#fff}
-        svg{width:100%;height:auto;display:block}
-        .es-grid{stroke:#dcd9cf;stroke-width:1}
-        .es-zero{stroke:#c5c1b4;stroke-width:1.5}
-        .es-event{stroke:#4b5261;stroke-width:1.5;stroke-dasharray:4 4}
-        .es-line{fill:none;stroke:#1f56c9;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
-        .es-dot{fill:#1f56c9;stroke:#fff;stroke-width:2}
-        .es-tick{fill:#4b5261;font-size:12px;font-variant-numeric:tabular-nums}
-      </style></head><body><div id="c">${svg}</div></body></html>`);
-      await page.evaluate(() => document.fonts.ready);
-      await page.locator("#c").screenshot({ path: c.out });
-      console.log(`  chart ${path.relative(ROOT, c.out)}`);
+    for (const j of todo) {
+      if (j.kind === "cover") {
+        await page.setViewportSize({ width: 1200, height: 630 });
+        await page.setContent(coverHtml(j.cover, fontFace));
+        await page.evaluate(async () => {
+          await document.fonts.ready;
+          (window as unknown as { fit: () => void }).fit();
+        });
+        await page.locator("#c").screenshot({ path: j.out });
+      } else if (j.kind === "diagram") {
+        await page.setViewportSize({ width: 700, height: 600 });
+        await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>
+          ${fontFace}
+          ${DIAGRAM_CSS}
+          body{margin:0;background:#fff;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+          #c{width:640px;padding:16px 20px;background:#fff}
+          svg{width:100%;height:auto;display:block}
+        </style></head><body><div id="c">${j.svg}</div></body></html>`);
+        await page.evaluate(() => document.fonts.ready);
+        await page.locator("#c").screenshot({ path: j.out });
+      } else {
+        await page.setViewportSize({ width: 1000, height: 600 });
+        const html = renderToStaticMarkup(EventStudy({ id: j.id, lang: j.lang }));
+        const svg = html.slice(html.indexOf("<svg"), html.indexOf("</svg>") + 6);
+        await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>
+          ${fontFace}
+          body{margin:0;background:#fff;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+          #c{width:960px;padding:16px;background:#fff}
+          svg{width:100%;height:auto;display:block}
+          .es-grid{stroke:#dcd9cf;stroke-width:1}
+          .es-zero{stroke:#c5c1b4;stroke-width:1.5}
+          .es-event{stroke:#4b5261;stroke-width:1.5;stroke-dasharray:4 4}
+          .es-line{fill:none;stroke:#1f56c9;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+          .es-dot{fill:#1f56c9;stroke:#fff;stroke-width:2}
+          .es-tick{fill:#4b5261;font-size:12px;font-variant-numeric:tabular-nums}
+        </style></head><body><div id="c">${svg}</div></body></html>`);
+        await page.evaluate(() => document.fonts.ready);
+        await page.locator("#c").screenshot({ path: j.out });
+      }
+      console.log(`  ${j.kind} ${path.relative(ROOT, j.out)}`);
     }
   } finally {
     await browser.close();
+  }
+}
+
+/** Remove images in data/media that this run did not produce (old versions of covers and diagrams). */
+function pruneMedia() {
+  const keep = new Set(jobs.map((j) => path.basename(j.out)));
+  for (const f of readdirSync(path.join(OUT, "media"))) {
+    if (!keep.has(f)) {
+      unlinkSync(path.join(OUT, "media", f));
+      console.log(`  removed old ${f}`);
+    }
   }
 }
 
@@ -391,8 +476,22 @@ async function main() {
       if (!existsSync(file)) continue;
       const { data, content } = matter(readFileSync(file, "utf8"));
       fm[lang] = data;
-      const doc = new Doc(lang, path.relative(ROOT, file));
+      const doc = new Doc(lang, path.relative(ROOT, file), slug);
       doc.flow(parse(content).children);
+
+      const coverFm = (data.cover ?? {}) as { figure?: unknown; label?: unknown };
+      if (typeof coverFm !== "object" || Array.isArray(coverFm)) throw new Error(`${doc.where}: cover must be { figure, label }`);
+      const category = String((lang === "ko" ? data : (fm.ko ?? data)).category ?? data.category);
+      const cover: CoverInput = {
+        lang,
+        kicker: CATEGORY_LABELS[category]?.[lang] ?? category,
+        title: String(data.title),
+        figure: coverFm.figure == null ? undefined : String(coverFm.figure),
+        label: coverFm.label == null ? undefined : String(coverFm.label),
+        brand: SITE_NAME,
+      };
+      const coverFile = `${slug}.${lang}.cover-${hash(JSON.stringify(cover))}.png`;
+      queueImage({ kind: "cover", out: path.join(OUT, "media", coverFile), cover });
 
       const status = data.draft === true ? "draft" : "published";
       const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date);
@@ -408,6 +507,7 @@ async function main() {
         data: { title: data.title, excerpt: data.description, content: doc.blocks },
         taxonomies: { category: [data.category], tag: [] as string[] },
         media: doc.media,
+        featuredImage: { file: coverFile, alt: coverAlt(cover) },
       });
     }
 
@@ -443,7 +543,8 @@ async function main() {
     tag: [...tags.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([s, label]) => ({ slug: s, label })),
   };
 
-  await renderCharts();
+  await renderImages();
+  pruneMedia();
   writeFileSync(path.join(OUT, "posts.json"), JSON.stringify(posts, null, 2) + "\n");
   writeFileSync(path.join(OUT, "terms.json"), JSON.stringify(terms, null, 2) + "\n");
   console.log(`  ${posts.length} entries, ${terms.category.length} categories, ${terms.tag.length} tags -> ${path.relative(ROOT, OUT)}`);

@@ -3,6 +3,7 @@ import { readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { dartUrl, secUrl } from "@/lib/filings";
 import { eventStudy, pct, type PricePoint } from "@/lib/eventstudy";
+import { layoutDiagram, type DiagramEdge, type DiagramNode } from "@/lib/diagram";
 
 type Filing = { dart: string; label: string } | { sec: [string, string]; label: string };
 
@@ -137,4 +138,69 @@ export function EventStudy({ id, lang = "ko" }: { id: string; lang?: "ko" | "en"
   );
 }
 
-export const mdxComponents = { DealBox, Dart, Sec, Callout, EventStudy };
+/**
+ * Boxes on a small grid joined by labelled arrows: who pays whom, deal structure, a short sequence.
+ * Layout is in lib/diagram.ts; the EmDash converter renders this same SVG to a PNG.
+ */
+export function Diagram({
+  id,
+  title,
+  alt,
+  caption,
+  nodes,
+  edges = [],
+}: {
+  id: string;
+  title?: string;
+  alt: string;
+  caption?: string;
+  nodes: DiagramNode[];
+  edges?: DiagramEdge[];
+}) {
+  const d = layoutDiagram(nodes, edges, title);
+  const marker = `dg-arrow-${id}`;
+  return (
+    <figure className="diagram">
+      <svg viewBox={d.viewBox.join(" ")} role="img" aria-label={alt}>
+        <defs>
+          <marker id={marker} viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse">
+            <path d="M0 0L10 5L0 10z" className="dg-head" />
+          </marker>
+        </defs>
+        {d.titleLines.map((l) => (
+          <text key={`t${l.y}`} x={l.x} y={l.y} className="dg-title">
+            {l.text}
+          </text>
+        ))}
+        {d.edges.map((e, i) => (
+          <line key={`e${i}`} x1={e.x1} y1={e.y1} x2={e.x2} y2={e.y2} className={e.dashed ? "dg-edge dg-edge--dashed" : "dg-edge"} markerEnd={`url(#${marker})`} />
+        ))}
+        {d.nodes.map((n) => (
+          <g key={n.id}>
+            <rect x={n.x} y={n.y} width={n.w} height={n.h} rx="12" className={`dg-node${n.tone ? ` dg-node--${n.tone}` : ""}`} />
+            {n.labelLines.map((l) => (
+              <text key={`l${l.y}`} x={l.x} y={l.y} textAnchor="middle" className="dg-label">
+                {l.text}
+              </text>
+            ))}
+            {n.noteLines.map((l) => (
+              <text key={`n${l.y}`} x={l.x} y={l.y} textAnchor="middle" className="dg-note">
+                {l.text}
+              </text>
+            ))}
+          </g>
+        ))}
+        {d.edges.flatMap((e, i) =>
+          e.labelLines.map((l) => (
+            <text key={`el${i}-${l.y}`} x={l.x} y={l.y} textAnchor={e.anchor} className="dg-edge-label">
+              {l.text}
+            </text>
+          )),
+        )}
+      </svg>
+      {caption && <figcaption>{caption}</figcaption>}
+    </figure>
+  );
+}
+
+export const mdxComponents = { DealBox, Dart, Sec, Callout, EventStudy, Diagram };

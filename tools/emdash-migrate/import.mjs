@@ -10,11 +10,16 @@
 //   --keep-status   Publish entries that were published on the old site, with their original date.
 //                   By default every entry is created as a draft, to be reviewed and published in EmDash.
 //   --only <slug>   Import one post (both languages).
+//   --fill-images   For entries that already exist: set the cover as the featured image when the entry has
+//                   none, and add diagram images the entry does not have yet, each right after the same
+//                   paragraph or heading it follows in the MDX file. Nothing else in the entry is changed;
+//                   an image whose place cannot be found is reported and left out.
 //
 // The token needs the scopes content:read, content:write, media:write, taxonomies:manage and schema:read,
 // and --keep-status needs a user allowed to publish (content:publish_any).
-// Re-running is safe: existing entries (same slug and locale) and terms (same slug) are left as they are,
-// and uploaded images are remembered in .import-state.json next to this script.
+// Re-running is safe: existing entries (same slug and locale) and terms (same slug) are left as they are
+// (unless --fill-images), and uploaded images are remembered in .import-state.json next to this script.
+// New entries get the post's cover image (data/media/*.cover-*.png) as their featured image.
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
@@ -29,6 +34,7 @@ const LOCALES = ["ko", "en"];
 const args = process.argv.slice(2);
 const APPLY = args.includes("--apply");
 const KEEP_STATUS = args.includes("--keep-status");
+const FILL_IMAGES = args.includes("--fill-images");
 const onlyAt = args.indexOf("--only");
 const ONLY = onlyAt >= 0 ? args[onlyAt + 1] : null;
 
@@ -206,13 +212,24 @@ async function uploadMedia(m) {
 
 /** Replace the converter's media placeholders with the uploaded media references. */
 function withMedia(blocks, uploaded) {
-  return blocks.map((b) => {
-    if (b._type !== "image" || !String(b.asset?._ref).startsWith("media:")) return b;
-    const u = uploaded[b.asset._ref];
-    if (!u) return b;
-    const { asset, ...rest } = b;
-    return { ...rest, asset: { _ref: u.id, url: u.url }, ...(u.width ? { width: u.width, height: u.height } : {}) };
-  });
+  return blocks.map((b) => imageBlock(b, uploaded));
+}
+
+function imageBlock(b, uploaded) {
+  if (b._type !== "image" || !String(b.asset?._ref).startsWith("media:")) return b;
+  const u = uploaded[b.asset._ref];
+  if (!u) return b;
+  const { asset, ...rest } = b;
+  return { ...rest, asset: { _ref: u.id, url: u.url }, ...(u.width ? { width: u.width, height: u.height } : {}) };
+}
+
+/** Value of an image field (featured_image) for an uploaded file. The site fills in size and storage key. */
+const imageField = (u, alt) => ({ provider: "local", id: u.id, alt });
+
+/** Plain text of a Portable Text block, to match blocks between the MDX file and the stored entry. */
+function blockText(b) {
+  if (b?._type !== "block") return null;
+  return (b.children ?? []).map((c) => c.text ?? "").join("").replace(/\s+/g, " ").trim();
 }
 
 // ---------------------------------------------------------------------------
@@ -225,11 +242,65 @@ async function findEntry(slug, locale) {
   return item && item.locale === locale ? item : null;
 }
 
+/** --fill-images for an entry that exists: featured image if empty, and missing diagram images. */
+async function fillImages(post, label) {
+  const got = await api("GET", `/content/${COLLECTION}/${enc(post.slug)}?locale=${enc(post.locale)}`);
+  const item = got.item;
+  const patch = {};
+  const notes = [];
+
+  if (post.featuredImage && !item.data?.featured_image) {
+    const u = await uploadMedia(post.featuredImage);
+    if (u) patch.featured_image = imageField(u, post.featuredImage.alt);
+    notes.push(`set featured image ${post.featuredImage.file}`);
+  }
+
+  // Diagram images: placed after the block they follow in the MDX file. Images the entry already
+  // has (same alt text) are skipped, so re-running does not add them twice.
+  const remote = [...(item.data?.content ?? [])];
+  const remoteAlts = new Set(remote.filter((b) => b._type === "image").map((b) => b.alt));
+  const local = post.data.content;
+  let changed = false;
+  for (let i = 0; i < local.length; i++) {
+    const b = local[i];
+    if (b._type !== "image" || !String(b.asset?._ref).startsWith("media:") || remoteAlts.has(b.alt)) continue;
+    const m = post.media.find((x) => x.placeholder === b.asset._ref);
+    if (!m || !/\.[a-z0-9-]+-[0-9a-f]{8}\.png$/.test(m.file)) continue; // charts were imported with the post
+    let anchor = null;
+    for (let j = i - 1; j >= 0 && anchor === null; j--) anchor = blockText(local[j]) || null;
+    const at = anchor === null ? -1 : remote.findIndex((r) => blockText(r) === anchor);
+    if (at < 0) {
+      log(`  warning: ${label}: no place found for image "${m.file}" (the paragraph before it was edited?); add it in the admin`);
+      continue;
+    }
+    const u = await uploadMedia(m);
+    let pos = at + 1;
+    while (remote[pos]?._type === "image") pos++;
+    remote.splice(pos, 0, u ? imageBlock(b, { [m.placeholder]: u }) : b);
+    notes.push(`add image ${m.file} after "${anchor.slice(0, 30)}…"`);
+    changed = true;
+  }
+  if (changed) patch.content = remote;
+
+  if (!notes.length) {
+    log(`  ${label} exists (id ${item.id}), images already in place`);
+    return;
+  }
+  for (const n of notes) plan(`${n} on ${label}`);
+  if (!APPLY) return;
+  try {
+    await api("PUT", `/content/${COLLECTION}/${enc(item.id)}?locale=${enc(post.locale)}`, { data: patch, _rev: got._rev });
+  } catch (e) {
+    log(`  warning: ${label} not updated (${e.message}); close it in the admin if it is open there, then run again`);
+  }
+}
+
 async function importPost(post, termIds, created) {
   const label = `${post.slug} (${post.locale})`;
   const existing = await findEntry(post.slug, post.locale);
   if (existing) {
-    log(`  ${label} exists (id ${existing.id}), left unchanged`);
+    if (FILL_IMAGES) await fillImages(post, label);
+    else log(`  ${label} exists (id ${existing.id}), left unchanged`);
     return existing.id;
   }
 
@@ -246,6 +317,10 @@ async function importPost(post, termIds, created) {
     status: publish ? "published" : "draft",
     data: { ...post.data, content: withMedia(post.data.content, uploaded) },
   };
+  if (post.featuredImage) {
+    const u = await uploadMedia(post.featuredImage);
+    if (u) body.data.featured_image = imageField(u, post.featuredImage.alt);
+  }
   if (publish && post.publishedAt) body.publishedAt = post.publishedAt;
   if (post.translationOf) {
     const sourceId = created[`${post.translationOf.slug}:${post.translationOf.locale}`];

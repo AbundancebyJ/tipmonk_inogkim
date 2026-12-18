@@ -4,6 +4,8 @@ description: The difference between tag-along and drag-along rights, how each wo
 date: 2026-11-27
 category: concepts
 tags: [shareholders agreement, tag-along, drag-along, minority investment]
+cover:
+  figure: "Sell alongside vs. make others sell"
 ---
 
 Look at almost any shareholders' agreement (SHA) for an equity investment and you'll find two clauses: the **tag-along right** and the **drag-along right**. The names are easy to mix up, but they protect opposite sides.
@@ -12,6 +14,22 @@ Look at almost any shareholders' agreement (SHA) for an equity investment and yo
 
 - **Tag-along**: when the majority holder sells, **you can sell alongside on the same terms**. It protects minority holders.
 - **Drag-along**: when you sell, **you can require the other holders to sell on the same terms**. It makes a sale possible.
+
+<Diagram
+  id="tag-vs-drag"
+  title="Two 'come along' clauses: who follows whom"
+  alt="When a selling shareholder sells to a buyer, other holders can join on the same terms through a tag-along, and the seller can require them to sell through a drag-along."
+  nodes={[
+    { id: "seller", label: "Selling holder", note: "Majority holder or FI", at: [0, 0] },
+    { id: "buyer", label: "Buyer", at: [0, 1], tone: "accent" },
+    { id: "other", label: "Other holders", note: "Minority holders etc.", at: [1, 0] },
+  ]}
+  edges={[
+    { from: "seller", to: "buyer", label: "Sells shares" },
+    { from: "other", to: "buyer", label: "Tag-along\noption to sell alongside" },
+    { from: "seller", to: "other", label: "Drag-along\nrequire them to sell", dashed: true },
+  ]}
+/>
 
 | | Tag-along | Drag-along |
 |---|---|---|

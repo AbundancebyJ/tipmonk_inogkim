@@ -47,6 +47,12 @@ content:
             - { value: event-studies, label: 이벤트 스터디 / Event Studies }
       - { name: tags, label: 태그 / Tags, type: string, list: true }
       - { name: tagsEn, label: "영어 태그 / English tags (태그와 같은 순서, 영어판이 없을 때만)", type: string, list: true }
+      - name: cover
+        label: 대표 이미지 숫자 / Cover figure (선택)
+        type: object
+        fields:
+          - { name: figure, label: "큰 숫자 / Figure (예: 10억 달러)", type: string }
+          - { name: label, label: "숫자 설명 / Label (한 줄)", type: string }
       - { name: draft, label: 초안 (사이트에 안 보임) / Draft, type: boolean, default: true }
       - name: body
         label: 본문 / Body (MDX)
@@ -90,6 +96,12 @@ content:
             - { value: deals, label: 딜 분석 / Deal Analysis }
             - { value: event-studies, label: 이벤트 스터디 / Event Studies }
       - { name: tags, label: 태그 / Tags, type: string, list: true }
+      - name: cover
+        label: Cover figure (optional)
+        type: object
+        fields:
+          - { name: figure, label: "Figure (e.g. $1.6 billion)", type: string }
+          - { name: label, label: "Label (one line)", type: string }
       - { name: draft, label: 초안 (사이트에 안 보임) / Draft, type: boolean, default: true }
       - name: body
         label: 본문 / Body (MDX)

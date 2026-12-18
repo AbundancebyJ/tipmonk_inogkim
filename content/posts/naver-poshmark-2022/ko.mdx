@@ -4,6 +4,9 @@ description: 네이버가 미국 중고 패션 플랫폼 포시마크를 인수�
 date: 2026-12-02
 category: deals
 tags: [M&A, 크로스보더, 역삼각합병, DART, SEC, 이벤트스터디, NAVER, Poshmark]
+cover:
+  figure: "16억 달러"
+  label: "발표 인수금액 · 주당 $17.90 현금"
 draft: true
 ---
 
@@ -61,6 +64,26 @@ draft: true
 2. Parent는 다시 100% 자회사 **Proton Merger Sub, Inc.**(이하 Merger Sub)를 둡니다.
 3. Merger Sub가 Poshmark에 **흡수합병**되어 사라지고, Poshmark가 존속법인이 됩니다. Parent가 갖고 있던 Merger Sub 주식은 Poshmark 주식으로 바뀌고, 기존 Poshmark 주주의 주식은 **합병대가(현금)를 받을 권리**로 바뀝니다.
 4. 결과적으로 Poshmark는 Parent의 100% 자회사, 즉 네이버의 손자회사가 됩니다.
+
+<Diagram
+  id="reverse-triangular-merger"
+  title="역삼각합병: 네이버가 포시마크를 100% 사는 구조"
+  alt="네이버가 유상증자로 Proton Parent에 인수자금 약 2.3조 원을 넣고, Parent의 100% 자회사 Merger Sub가 Poshmark에 흡수합병되며, Poshmark 주주는 주당 17.90달러를 현금으로 받는 구조도."
+  caption="합병 뒤 Merger Sub는 사라지고, Poshmark는 Parent의 100% 자회사(네이버의 손자회사)로 남습니다."
+  nodes={[
+    { id: "naver", label: "NAVER", note: "인수자", at: [0, 0], tone: "accent" },
+    { id: "parent", label: "Proton Parent", note: "인수용 SPC (미국)", at: [1, 0] },
+    { id: "holders", label: "Poshmark 주주", note: "기존 주주", at: [1, 1] },
+    { id: "sub", label: "Proton Merger Sub", note: "Parent의 100% 자회사", at: [2, 0], tone: "muted" },
+    { id: "poshmark", label: "Poshmark", note: "존속법인", at: [2, 1] },
+  ]}
+  edges={[
+    { from: "naver", to: "parent", label: "유상증자\n약 2.3조 원" },
+    { from: "parent", to: "holders", label: "합병대가\n주당 $17.90 현금" },
+    { from: "parent", to: "sub", label: "100% 소유" },
+    { from: "sub", to: "poshmark", label: "흡수합병\n(Merger Sub 소멸)" },
+  ]}
+/>
 
 | 공시 | 무엇을 알리나 |
 |---|---|

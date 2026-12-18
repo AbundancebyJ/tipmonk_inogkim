@@ -5,6 +5,9 @@ date: 2026-12-02
 category: deals
 tags: [M&A, cross-border, reverse triangular merger, DART, SEC, event study, NAVER, Poshmark]
 draft: true
+cover:
+  figure: "$1.6 billion"
+  label: "Announced price · $17.90 per share in cash"
 ---
 
 {/*
@@ -49,6 +52,26 @@ NAVER filed four disclosures that day. Read one at a time they seem unrelated, b
 2. Parent in turn holds a wholly owned subsidiary, **Proton Merger Sub, Inc.** ("Merger Sub").
 3. Merger Sub **merges into** Poshmark and disappears; Poshmark is the surviving company. Parent's Merger Sub shares become Poshmark shares, and the existing Poshmark shareholders' shares become **the right to receive the merger consideration in cash**.
 4. Poshmark ends up a wholly owned subsidiary of Parent, which makes it NAVER's second-tier subsidiary.
+
+<Diagram
+  id="reverse-triangular-merger"
+  title="Reverse triangular merger: how NAVER bought 100% of Poshmark"
+  alt="NAVER funds Proton Parent with about KRW 2.3 trillion through a share issue; Parent's wholly owned Merger Sub merges into Poshmark; Poshmark shareholders receive $17.90 per share in cash."
+  caption="After the merger, Merger Sub is gone and Poshmark remains as Parent's wholly owned subsidiary (NAVER's second-tier subsidiary)."
+  nodes={[
+    { id: "naver", label: "NAVER", note: "Buyer", at: [0, 0], tone: "accent" },
+    { id: "parent", label: "Proton Parent", note: "U.S. acquisition vehicle", at: [1, 0] },
+    { id: "holders", label: "Poshmark holders", note: "Existing shareholders", at: [1, 1] },
+    { id: "sub", label: "Proton Merger Sub", note: "Owned 100% by Parent", at: [2, 0], tone: "muted" },
+    { id: "poshmark", label: "Poshmark", note: "Surviving company", at: [2, 1] },
+  ]}
+  edges={[
+    { from: "naver", to: "parent", label: "Share issue\nabout KRW 2.3 trillion" },
+    { from: "parent", to: "holders", label: "Merger consideration\n$17.90 per share in cash" },
+    { from: "parent", to: "sub", label: "Owns 100%" },
+    { from: "sub", to: "poshmark", label: "Merges into Poshmark\n(Merger Sub ceases)" },
+  ]}
+/>
 
 | Filing | What it says |
 |---|---|

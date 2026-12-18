@@ -5,6 +5,9 @@ date: 2026-12-17
 category: concepts
 tags: [M&A, SEC, 해지수수료, 역해지수수료, NAVER, Poshmark]
 tagsEn: [M&A, SEC, termination fee, reverse termination fee, NAVER, Poshmark]
+cover:
+  figure: "10억 달러"
+  label: "어도비가 피그마에 낸 역해지수수료"
 draft: true
 ---
 
@@ -27,6 +30,20 @@ draft: true
 
 - **해지수수료(termination fee)**: 대상 회사가 다른 인수자를 택하거나 이사회가 마음을 바꿔 거래가 깨질 때, **대상 회사가 인수자에게** 내는 돈입니다.
 - **역해지수수료(reverse termination fee)**: 인수자가 돈을 못 구하거나 규제 승인을 못 받아 거래를 끝내지 못할 때, **인수자가 대상 회사에** 내는 돈입니다.
+
+<Diagram
+  id="fee-direction"
+  title="거래가 깨지면 누가 누구에게 내나"
+  alt="대상 회사와 인수자 사이의 두 화살표. 대상 회사가 다른 제안으로 갈아타면 인수자에게 해지수수료를 내고, 인수자가 자금·규제 문제로 거래를 끝내지 못하면 대상 회사에 역해지수수료를 낸다."
+  nodes={[
+    { id: "target", label: "대상 회사", note: "예: 포시마크, 피그마", at: [0, 0] },
+    { id: "buyer", label: "인수자", note: "예: 네이버, 어도비", at: [0, 1], tone: "accent" },
+  ]}
+  edges={[
+    { from: "target", to: "buyer", label: "해지수수료\n다른 제안으로 갈아탈 때" },
+    { from: "buyer", to: "target", label: "역해지수수료\n거래를 끝내지 못할 때", dashed: true },
+  ]}
+/>
 
 | 구분 | 해지수수료 | 역해지수수료 |
 |---|---|---|
