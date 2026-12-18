@@ -129,7 +129,7 @@
 # <글 제목> — 영상 구성안 (약 N분)
 
 - 원본 글: content/posts/<slug>/ko.mdx
-- 대표 이미지: tools/emdash-migrate/data/media/<slug>.ko.cover-*.png (썸네일 바탕)
+- 대표 이미지: tools/emdash-migrate/data/media/<slug>.ko.cover-*.jpg (썸네일 바탕)
 - 썸네일 문구 후보: 짧은 문구 2~3개
 
 | 장면 | 시간 | 화면 | 핵심 메시지 |

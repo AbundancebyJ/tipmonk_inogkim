@@ -398,7 +398,8 @@ async function renderImages() {
           await document.fonts.ready;
           (window as unknown as { fit: () => void }).fit();
         });
-        await page.locator("#c").screenshot({ path: j.out });
+        // JPEG: as PNG, the gradient background makes a cover about 1 MB.
+        await page.locator("#c").screenshot({ path: j.out, type: "jpeg", quality: 85 });
       } else if (j.kind === "diagram") {
         await page.setViewportSize({ width: 700, height: 600 });
         await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>
@@ -490,7 +491,7 @@ async function main() {
         label: coverFm.label == null ? undefined : String(coverFm.label),
         brand: SITE_NAME,
       };
-      const coverFile = `${slug}.${lang}.cover-${hash(JSON.stringify(cover))}.png`;
+      const coverFile = `${slug}.${lang}.cover-${hash(JSON.stringify(cover))}.jpg`;
       queueImage({ kind: "cover", out: path.join(OUT, "media", coverFile), cover });
 
       const status = data.draft === true ? "draft" : "published";

@@ -11,15 +11,17 @@
 //                   By default every entry is created as a draft, to be reviewed and published in EmDash.
 //   --only <slug>   Import one post (both languages).
 //   --fill-images   For entries that already exist: set the cover as the featured image when the entry has
-//                   none, and add diagram images the entry does not have yet, each right after the same
-//                   paragraph or heading it follows in the MDX file. Nothing else in the entry is changed;
-//                   an image whose place cannot be found is reported and left out.
+//                   none (or replace a cover this script set before, once the cover has changed; a featured
+//                   image chosen in the admin is kept), and add diagram images the entry does not have yet,
+//                   each right after the same paragraph or heading it follows in the MDX file. Nothing else
+//                   in the entry is changed; an image whose place cannot be found is reported and left out.
 //
-// The token needs the scopes content:read, content:write, media:write, taxonomies:manage and schema:read,
+// The token needs the scopes content:read, content:write, media:write, taxonomies:manage and schema:read
+// (and media:delete for --fill-images to remove a replaced cover),
 // and --keep-status needs a user allowed to publish (content:publish_any).
 // Re-running is safe: existing entries (same slug and locale) and terms (same slug) are left as they are
 // (unless --fill-images), and uploaded images are remembered in .import-state.json next to this script.
-// New entries get the post's cover image (data/media/*.cover-*.png) as their featured image.
+// New entries get the post's cover image (data/media/*.cover-*.jpg) as their featured image.
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
@@ -200,7 +202,8 @@ async function uploadMedia(m) {
   }
   const bytes = readFileSync(path.join(DATA, "media", m.file));
   const form = new FormData();
-  form.append("file", new Blob([bytes], { type: "image/png" }), m.file);
+  const type = /\.jpe?g$/.test(m.file) ? "image/jpeg" : "image/png";
+  form.append("file", new Blob([bytes], { type }), m.file);
   form.append("alt", m.alt);
   const data = await api("POST", "/media", form);
   const item = data.item ?? data;
@@ -242,17 +245,22 @@ async function findEntry(slug, locale) {
   return item && item.locale === locale ? item : null;
 }
 
-/** --fill-images for an entry that exists: featured image if empty, and missing diagram images. */
+/** --fill-images for an entry that exists: cover as featured image, and missing diagram images. */
 async function fillImages(post, label) {
   const got = await api("GET", `/content/${COLLECTION}/${enc(post.slug)}?locale=${enc(post.locale)}`);
   const item = got.item;
   const patch = {};
   const notes = [];
 
-  if (post.featuredImage && !item.data?.featured_image) {
+  // The featured image is set when the entry has none, or replaced when it is an earlier cover made by
+  // the converter for this post (file name <slug>.<lang>.cover-<hash>), which is then removed.
+  const current = item.data?.featured_image;
+  const coverName = new RegExp(`^${post.slug.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\.${post.locale}\\.cover-[0-9a-f]{8}\\.(png|jpg)$`);
+  const oldCover = current?.id && coverName.test(current.filename ?? "") && current.filename !== post.featuredImage?.file ? current : null;
+  if (post.featuredImage && (!current || oldCover)) {
     const u = await uploadMedia(post.featuredImage);
     if (u) patch.featured_image = imageField(u, post.featuredImage.alt);
-    notes.push(`set featured image ${post.featuredImage.file}`);
+    notes.push(oldCover ? `replace cover ${oldCover.filename} (then removed) with ${post.featuredImage.file}` : `set featured image ${post.featuredImage.file}`);
   }
 
   // Diagram images: placed after the block they follow in the MDX file. Images the entry already
@@ -317,6 +325,17 @@ async function fillImages(post, label) {
     await api("PUT", `/content/${COLLECTION}/${enc(item.id)}?locale=${enc(post.locale)}`, { data: patch, _rev: got._rev });
   } catch (e) {
     log(`  warning: ${label} not updated (${e.message}); close it in the admin if it is open there, then run again`);
+    return;
+  }
+  if (oldCover && patch.featured_image) {
+    try {
+      await api("DELETE", `/media/${enc(oldCover.id)}`);
+      for (const [file, m] of Object.entries(state.media)) if (m.id === oldCover.id) delete state.media[file];
+      saveState();
+      log(`  removed old cover ${oldCover.filename} from the media library`);
+    } catch (e) {
+      log(`  warning: old cover ${oldCover.filename} not removed (${e.message}); delete it in the admin's media library`);
+    }
   }
 }
 
