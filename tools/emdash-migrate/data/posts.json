@@ -7119,6 +7119,3153 @@
     }
   },
   {
+    "source": "content/posts/samsung-harman-2016/ko.mdx",
+    "slug": "samsung-harman-2016",
+    "locale": "ko",
+    "translationOf": null,
+    "originalStatus": "draft",
+    "date": "2026-12-18",
+    "publishedAt": null,
+    "data": {
+      "title": "삼성전자의 하만 인수 (2016–17): 80억 달러 현금 인수를 공시로 읽기",
+      "excerpt": "삼성전자가 미국 상장사 하만을 주당 112달러, 약 80억 달러에 현금으로 인수한 거래를 DART·SEC 공시로 따라가며 구조(기존 미국 법인 SEA를 통한 역삼각합병)와 거래 조건, 승인 절차를 정리하고 네이버·포시마크 인수와 비교합니다.",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k0",
+              "text": "2016년 11월 14일, 삼성전자는 미국 뉴욕증권거래소 상장사 하만(Harman International Industries)을 주당 112달러, 약 80억 달러에 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k1",
+              "text": "전액 현금으로",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k2",
+              "text": " 사겠다고 발표했습니다. 원화로 9조 원이 넘는 금액입니다. 큰 거래인데도 발표부터 종결까지 넉 달이 채 걸리지 않았는데, 그 이유가 공시에 꽤 자세히 남아 있습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "text": "한 줄 요약",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "text": "삼성전자는 이미 갖고 있던 미국 판매법인(SEA)에 현금을 넣고, 그 아래 합병용 회사를 하만에 흡수합병시키는 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7",
+              "text": "역삼각합병",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k8",
+              "text": "으로 하만 지분 100%를 샀습니다. 차입 없이 보유 현금으로 치렀고, 최종 대가는 발표 금액과 거의 같은 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k9",
+              "text": "80.2억 달러",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "ka",
+              "text": "였습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kd",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kc",
+              "text": "딜 요약",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "ke",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "kf",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kh",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kg",
+                      "text": "항목",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kj",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ki",
+                      "text": "내용",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kk",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "km",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kl",
+                      "text": "인수자",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "ko",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kn",
+                      "text": "삼성전자 (미국 자회사 Samsung Electronics America, Inc. 경유)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kp",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kr",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kq",
+                      "text": "대상",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kt",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ks",
+                      "text": "Harman International Industries, Inc. (미국, 전장·오디오)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "ku",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kw",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kv",
+                      "text": "구조",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "ky",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kx",
+                      "text": "역삼각합병: SEA의 신설 자회사 Silk Delaware가 하만에 흡수합병",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kz",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k11",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k10",
+                      "text": "주당 인수가격",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k13",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k12",
+                      "text": "$112 현금 (2016-11-11 종가 대비 28%, 30일 VWAP 대비 37% 프리미엄)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k14",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k16",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k15",
+                      "text": "최종 대가",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k18",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k17",
+                      "text": "$8,020,674,594 (보통주 69,917,681주 × $112 + 주식보상 1.9억 달러)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k19",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1a",
+                      "text": "원화 환산",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1c",
+                      "text": "9조 3,393억 원 (1달러 = 1,164.40원, 최초 공시일 기준)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k1e",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1f",
+                      "text": "자금",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1h",
+                      "text": "보유 현금. 자금조달 조건 없음",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k1j",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1k",
+                      "text": "해지수수료",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1m",
+                      "text": "하만 → 삼성 $240,000,000. 삼성 쪽 역해지수수료 없음",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k1o",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1p",
+                      "text": "계약 체결",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1r",
+                      "text": "2016-11-14",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k1t",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1u",
+                      "text": "거래 종결",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1w",
+                      "text": "2017-03-10 (뉴욕 시간)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k1z",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1y",
+              "text": "관련 공시",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k22",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k20",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20161114801205",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k21",
+              "text": "DART · 타법인주식및출자증권취득결정: SEA 증자 참여 (2016-11-14)",
+              "marks": [
+                "k20"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k25",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k23",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20161114801766",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k24",
+              "text": "DART · 종속회사 주요경영사항: 하만 주식 취득 (2016-11-14)",
+              "marks": [
+                "k23"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k28",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k26",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20161114801964",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k27",
+              "text": "DART · 종속회사 유상증자결정: SEA (2016-11-14)",
+              "marks": [
+                "k26"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k2b",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k29",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170313800001",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2a",
+              "text": "DART · [기재정정] 취득결정: 거래 종결 (2017-03-13)",
+              "marks": [
+                "k29"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k2e",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k2c",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170313800007",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2d",
+              "text": "DART · [기재정정] 종속회사 하만 주식 취득 (2017-03-13)",
+              "marks": [
+                "k2c"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k2h",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k2f",
+              "href": "https://www.sec.gov/Archives/edgar/data/800459/000119312516766791/0001193125-16-766791-index.htm",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2g",
+              "text": "SEC · Harman 8-K: 합병계약 체결 (2016-11-14)",
+              "marks": [
+                "k2f"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k2k",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k2i",
+              "href": "https://www.sec.gov/Archives/edgar/data/800459/000119312517014190/0001193125-17-014190-index.htm",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2j",
+              "text": "SEC · Harman DEFM14A: 합병 위임장 설명서 (2017-01-20)",
+              "marks": [
+                "k2i"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k2n",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k2l",
+              "href": "https://www.sec.gov/Archives/edgar/data/800459/000119312517048024/0001193125-17-048024-index.htm",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2m",
+              "text": "SEC · Harman 8-K: 주주총회 결과·CFIUS 승인 (2017-02-17)",
+              "marks": [
+                "k2l"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k2q",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k2o",
+              "href": "https://www.sec.gov/Archives/edgar/data/800459/000119312517078968/0001193125-17-078968-index.htm",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2p",
+              "text": "SEC · Harman 8-K: 합병 완료 (2017-03-10)",
+              "marks": [
+                "k2o"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k2s",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2r",
+              "text": "1. 구조: 새 SPC 대신 기존 미국 법인을 통로로 썼다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k2w",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2t",
+              "text": "삼성전자는 새 인수용 회사를 세우지 않고, 원래 있던 미국 판매법인 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k2u",
+              "text": "SEA(Samsung Electronics America)",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k2v",
+              "text": "를 인수 주체로 썼습니다. 같은 날 나온 DART 공시 세 건이 각 단계를 나눠 설명합니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k36",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k30",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20161114801205",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k33",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20161114801964",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2x",
+              "text": "삼성전자가 100% 자회사 SEA의 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k2y",
+              "text": "주주배정 유상증자",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k2z",
+              "text": "에 참여해 인수 자금을 넣습니다(",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k31",
+              "text": "타법인주식및출자증권취득결정",
+              "marks": [
+                "k30"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k32",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k34",
+              "text": "종속회사 유상증자결정",
+              "marks": [
+                "k33"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k35",
+              "text": "). 취득목적은 \"해외종속회사의 합병대가 지급재원 확보\"입니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k3a",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k37",
+              "text": "SEA는 100% 신설 자회사 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k38",
+              "text": "Silk Delaware, Inc.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k39",
+              "text": "(합병용 회사)를 둡니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k3e",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3b",
+              "text": "Silk Delaware가 하만에 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k3c",
+              "text": "흡수합병",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k3d",
+              "text": "돼 사라지고, 하만이 존속법인이 됩니다. SEA가 가진 Silk 주식은 하만 주식 1,000주로 바뀌고, 기존 하만 주주의 주식은 주당 112달러를 받을 권리로 바뀝니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k3g",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3f",
+              "text": "결과적으로 하만은 SEA의 100% 자회사, 즉 삼성전자의 손자회사가 됩니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k3k",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3h",
+              "text": "이렇게 인수자가 아닌 대상 회사가 살아남는 합병을 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k3i",
+              "text": "역삼각합병",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k3j",
+              "text": "이라고 합니다. 하만의 법인격, 완성차 업체와 맺은 공급 계약, 인허가가 그대로 유지된다는 점이 장점입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "image",
+          "_key": "k3l",
+          "asset": {
+            "_ref": "media:samsung-harman-2016.ko.samsung-harman-structure-78190f2a.png"
+          },
+          "alt": "삼성전자가 미국 자회사 SEA에 증자로 약 80억 달러를 넣고, SEA의 100% 자회사 Silk Delaware가 하만에 흡수합병되며, 하만 주주는 주당 112달러를 현금으로 받는 구조도.",
+          "caption": "합병 뒤 Silk Delaware는 사라지고, 하만은 SEA의 100% 자회사(삼성전자의 손자회사)로 남습니다."
+        },
+        {
+          "_type": "block",
+          "_key": "k3n",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3m",
+              "text": "공시를 읽을 때 눈여겨볼 점은 두 가지입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3q",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3o",
+              "text": "주식 없는 증자.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k3p",
+              "text": " SEA는 뉴욕주 법인이라 이번 증자에서 새 주식을 찍지 않았습니다. 정정공시는 \"SEA 설립 준거법에 따라 주식 발행 없이\" 진행됐다고 적었습니다. 네이버가 신설 SPC에 2.3조 원을 넣고 주식 10주를 받은 것과 같은 취지입니다. 인수용 회사의 주식 수는 의미가 없고, 현금을 옮기는 통로라는 뜻이죠.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k3v",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3r",
+              "text": "나눠서 넣은 돈.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k3s",
+              "text": " 정정공시에는 SEA 증자 대금을 2016년 12월 말 30억 달러, 2017년 1월 말 30억 달러, 2월 말 20.2억 달러로 나눠 넣을 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k3t",
+              "text": "예정",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k3u",
+              "text": "이라고 적혀 있습니다. 실제 납입일과 금액은 따로 공시되지 않았습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k3x",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3w",
+              "text": "2. 조건: 주당 112달러, 해지수수료는 하만만 진다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k45",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k3z",
+              "href": "https://www.sec.gov/Archives/edgar/data/800459/000119312516766791/0001193125-16-766791-index.htm",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k42",
+              "href": "https://www.sec.gov/Archives/edgar/data/800459/000119312517014190/0001193125-17-014190-index.htm",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3y",
+              "text": "거래 조건의 핵심은 주당 112달러 현금, 하만만 지는 2.4억 달러 해지수수료, 자금조달 조건 없음입니다. 주당 가격과 보호 장치는 하만이 SEC에 낸 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k40",
+              "text": "합병계약 8-K",
+              "marks": [
+                "k3z"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k41",
+              "text": "와 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k43",
+              "text": "위임장 설명서(DEFM14A)",
+              "marks": [
+                "k42"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k44",
+              "text": "에 나옵니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k46",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k47",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k49",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k48",
+                      "text": "항목",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4a",
+                      "text": "내용",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4c",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4d",
+                      "text": "주당 인수가격",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4f",
+                      "text": "현금 ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k4g",
+                      "text": "$112",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4i",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4k",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4j",
+                      "text": "프리미엄",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4p",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4l",
+                      "text": "발표 직전 거래일(2016-11-11) 종가 $87.65 대비 약 ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k4m",
+                      "text": "28%",
+                      "marks": [
+                        "strong"
+                      ]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k4n",
+                      "text": ", 30일 거래량가중평균가(VWAP) 대비 ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k4o",
+                      "text": "37%",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4q",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4r",
+                      "text": "회사 해지수수료",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4w",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4t",
+                      "text": "하만이 더 나은 제안을 택하거나 이사회가 찬성 권고를 바꾸는 경우 삼성에 ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k4u",
+                      "text": "$240,000,000",
+                      "marks": [
+                        "strong"
+                      ]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k4v",
+                      "text": " (지분가치의 약 3%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4x",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4y",
+                      "text": "삼성 쪽 해지수수료",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k51",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k50",
+                      "text": "없음. 자금조달 조건도 없음",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k52",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k54",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k53",
+                      "text": "규제 조치 약속",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k58",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k55",
+                      "text": "승인을 위해 사업 매각 등을 받아들이되, 2016-09-30까지 12개월 매출 기준 ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k56",
+                      "text": "4.5억 달러",
+                      "marks": [
+                        "strong"
+                      ]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k57",
+                      "text": "를 넘는 손실이 나는 조치까지는 의무가 아님",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k59",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5a",
+                      "text": "계약 해제 기한",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5c",
+                      "text": "2017-08-14 (규제 승인만 남으면 90일 자동 연장)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5h",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5e",
+              "text": "여기서 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k5f",
+              "text": "해지수수료",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k5g",
+              "text": "는 대상 회사가 다른 인수자를 택해 거래가 깨질 때 인수자에게 물어 주는 돈입니다. 반대로 인수자가 내는 역해지수수료는 이 계약에 없었습니다. 그 대신 인수용 회사만이 아니라 삼성전자 본사가 직접 계약 당사자로 들어갔고, 하만은 법원에 계약 이행을 청구할 수 있었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5k",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5i",
+              "text": "자금조달 조건(financing condition)",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k5j",
+              "text": "이 없다는 것은 인수자가 돈을 구하지 못해도 거래에서 빠질 수 없다는 뜻입니다. 삼성전자는 합병계약에서 서명 시점과 종결 시점 모두 대가 전액을 낼 자금이 있다고 진술했습니다. 규제 조치 상한 4.5억 달러는 경쟁당국이 일부 사업 매각을 요구해도 그 정도까지는 받아들이겠다는 약속으로, 협상 막바지인 11월 4일 양측 자문단 회의에서 강화하기로 합의한 조항입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5m",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5l",
+              "text": "가격은 어떻게 정해졌을까요. DEFM14A의 협상 경위를 시간순으로 보면 이렇습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k5n",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k5o",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5p",
+                      "text": "날짜",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5r",
+                      "text": "내용",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5t",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5u",
+                      "text": "2016-08-24",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5w",
+                      "text": "삼성 손영권 사장이 하만 CEO에게 전화해 인수 가능성을 처음 언급",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5y",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k60",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5z",
+                      "text": "2016-10-04",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k64",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k61",
+                      "text": "삼성, 주당 ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k62",
+                      "text": "$106",
+                      "marks": [
+                        "strong"
+                      ]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k63",
+                      "text": " 현금 제안(배타적 협상 조건부)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k65",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k67",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k66",
+                      "text": "2016-10-10",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k68",
+                      "text": "삼성, ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k69",
+                      "text": "$109",
+                      "marks": [
+                        "strong"
+                      ]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k6a",
+                      "text": "로 올리며 \"더 올릴 수 없다\"고 전달",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6c",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6d",
+                      "text": "2016-10-11",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6f",
+                      "text": "하만 이사회는 최소 $112를 요구. 삼성이 $111을 거쳐 ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k6g",
+                      "text": "$112",
+                      "marks": [
+                        "strong"
+                      ]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k6h",
+                      "text": "에 동의",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6j",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6k",
+                      "text": "2016-10-12",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6m",
+                      "text": "$112 조건의 수정 의향서와 경쟁 제안 탐색 금지(no-shop) 합의",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6o",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6p",
+                      "text": "2016-11-14",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6r",
+                      "text": "합병계약 서명, 발표",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6u",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6t",
+              "text": "같은 문서에는 2015년 12월 다른 회사(\"Company A\")가 주당 115달러 상당의 주식 위주 합병을 제안했다가 진전되지 않은 일도 나옵니다. 하만 이사회가 현금 112달러를 받아들인 배경 중 하나로 읽을 수 있습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6w",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6v",
+              "text": "3. 승인과 종결: 넉 달 만에 끝난 각국 심사",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6y",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6x",
+              "text": "하만 인수는 발표부터 종결까지 약 4개월 걸렸습니다. 미국 경쟁당국, 외국인투자위원회, 주주총회를 차례로 통과했습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k6z",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k70",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k72",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k71",
+                      "text": "날짜",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k74",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k73",
+                      "text": "단계",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k75",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k77",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k76",
+                      "text": "2016-12-19",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k79",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k78",
+                      "text": "미국 HSR(기업결합 사전신고) 대기기간 조기 종료",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k7a",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k7c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7b",
+                      "text": "2017-01-11",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7d",
+                      "text": "CFIUS(미국 외국인투자위원회) 신고 접수",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k7f",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k7h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7g",
+                      "text": "2017-02-09",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7i",
+                      "text": "CFIUS 승인",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k7k",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k7m",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7l",
+                      "text": "2017-02-17",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7n",
+                      "text": "하만 주주총회: 합병 승인",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k7p",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k7r",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7q",
+                      "text": "2017-03-10",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7t",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7s",
+                      "text": "거래 종결 (뉴욕 시간 오전 10시, 한국 시간 3월 11일 0시)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k7w",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7u",
+              "text": "CFIUS",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7v",
+              "text": "는 외국 기업의 미국 기업 인수가 안보에 문제가 없는지 보는 미국 정부 위원회입니다. 합병계약은 CFIUS 심사가 끝나는 것을 거래 종결 조건으로 두었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k80",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7x",
+              "text": "주주총회 결과도 볼 만합니다. 합병 안건은 발행주식 69,883,605주 중 46,921,832주(약 67%)가 찬성해 통과했습니다. 그런데 같은 날 경영진이 합병으로 받는 보상을 묻는 권고 투표는 반대 3,515만 주로 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7y",
+              "text": "부결",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7z",
+              "text": "됐습니다. 구속력이 없는 투표라 거래에는 영향이 없었지만, 주주들이 가격과 경영진 보상을 따로 판단했다는 점을 보여 줍니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k82",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k81",
+              "text": "4. 금액: 발표와 종결이 거의 같았다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k89",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k86",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170313800007",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k83",
+              "text": "최종 대가는 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k84",
+              "text": "80.2억 달러",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k85",
+              "text": "로, 발표 때의 \"약 80억 달러\"와 거의 같았습니다. 거래 종결 뒤 삼성전자가 낸 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k87",
+              "text": "정정공시",
+              "marks": [
+                "k86"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k88",
+              "text": "가 숫자를 정확히 풀어 줍니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k8a",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k8b",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k8d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8c",
+                      "text": "구성",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8e",
+                      "text": "금액",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k8g",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k8i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8h",
+                      "text": "보통주 69,917,681주 × $112",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8k",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8j",
+                      "text": "$7,830,780,272",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k8l",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k8n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8m",
+                      "text": "스톡옵션·주가연계보상(SAR)·RSU 보유자 지급분",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8p",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8o",
+                      "text": "$189,894,322",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k8q",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k8s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8r",
+                      "text": "합계",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8t",
+                      "text": "$8,020,674,594",
+                      "marks": [
+                        "strong"
+                      ]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k8u",
+                      "text": " (원화 9조 3,393억 원)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k8x",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8w",
+              "text": "원화 금액은 최초 공시일 환율(1달러 = 1,164.40원)로 계산한 것이고, 삼성전자 자기자본 대비 5.22%입니다. 하만의 8-K도 총 대가를 \"약 80.2억 달러, 보유 현금으로 지급\"이라고 적었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k8z",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8y",
+              "text": "주식보상 1.9억 달러는 하만 임직원이 가진 스톡옵션과 주식 보상에 대한 몫입니다. 합병계약은 스톡옵션·SAR은 가득 여부와 관계없이, 시간 기준 RSU는 전부 가득시켜 종결 때 현금으로 정산하도록 했습니다. 스톡옵션은 112달러에서 행사가격을 뺀 차액만 받습니다. 그래서 최초 공시 때는 \"약 2.2억 달러\"로 잡았던 금액이 최종적으로는 1.9억 달러가 됐습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k91",
+          "style": "h3",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k90",
+              "text": "무엇을 샀나: 하만의 숫자",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k93",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k92",
+              "text": "삼성전자는 종속회사 공시에 하만의 요약 재무를 원화로 환산해 실었습니다(2016년 6월 말 회계연도 기준, 1달러 = 1,164.40원).",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k94",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k95",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k97",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k96",
+                      "text": "구분 (백만 원)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k99",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k98",
+                      "text": "2014 회계연도",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k9b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9a",
+                      "text": "2015 회계연도",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k9d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9c",
+                      "text": "2016 회계연도",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k9e",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k9g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9f",
+                      "text": "매출액",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k9i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9h",
+                      "text": "6,227,774",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k9k",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9j",
+                      "text": "7,167,228",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k9m",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9l",
+                      "text": "8,047,956",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k9n",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k9p",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9o",
+                      "text": "당기순이익",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k9r",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9q",
+                      "text": "273,144",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k9t",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9s",
+                      "text": "399,376",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k9v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9u",
+                      "text": "422,038",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k9w",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k9y",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9x",
+                      "text": "자본총계",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "ka0",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k9z",
+                      "text": "2,087,794",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "ka2",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ka1",
+                      "text": "2,786,207",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "ka4",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ka3",
+                      "text": "2,855,660",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "ka6",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka5",
+              "text": "달러로 되돌리면 2016 회계연도 매출은 약 69억 달러, 순이익은 약 3.6억 달러입니다. 발표 보도자료에 따르면 2016년 9월까지 12개월 매출 70억 달러 중 약 65%가 자동차 관련이었고, 자동차 부문 수주잔고는 약 240억 달러였습니다. 삼성전자가 보도자료에서 하만을 \"자동차 플랫폼을 키울 튼튼한 기반\"이라고 부른 근거가 이 숫자들입니다. 지분가치 80억 달러를 연매출로 나누면 약 1.2배인데, 순부채를 반영하지 않은 거친 비율이라는 점은 감안해야 합니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "ka8",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka7",
+              "text": "네이버·포시마크 거래에서는 발표 16억 달러, 종결 13.1억 달러로 숫자가 크게 달랐습니다. 13.1억 달러가 거래 전체가 아니라 네이버가 인수용 회사에 넣은 출자금이었기 때문입니다. 하만 거래는 삼성전자가 대가 전액을 SEA에 넣는 구조여서, 출자금과 거래 대가가 같았습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kaa",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka9",
+              "text": "두 거래를 나란히 놓으면 이렇습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "kab",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "kac",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kae",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kad",
+                      "text": "항목",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kag",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kaf",
+                      "text": "삼성전자·하만",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kai",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kah",
+                      "text": "네이버·포시마크",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kaj",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kal",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kak",
+                      "text": "인수용 회사",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kan",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kam",
+                      "text": "기존 미국 법인(SEA) + 신설 합병용 회사",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kap",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kao",
+                      "text": "신설 SPC(Proton Parent) + 신설 합병용 회사",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kaq",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kas",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kar",
+                      "text": "주당 가격·프리미엄",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kau",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kat",
+                      "text": "$112, 직전 종가 대비 28%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kaw",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kav",
+                      "text": "$17.90, 직전 종가 대비 약 15%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kax",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kaz",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kay",
+                      "text": "대상 회사 해지수수료",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kb1",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kb0",
+                      "text": "2.4억 달러 (약 3%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kb3",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kb2",
+                      "text": "약 5,291만 달러 (3.5%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kb4",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kb6",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kb5",
+                      "text": "인수자 쪽 해지수수료",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kb8",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kb7",
+                      "text": "없음",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kba",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kb9",
+                      "text": "없음",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kbb",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kbd",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kbc",
+                      "text": "이행 보장",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kbf",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kbe",
+                      "text": "삼성전자 본사가 계약 당사자",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kbh",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kbg",
+                      "text": "네이버 본사가 계약 당사자, 채무보증 공시",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kbi",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kbk",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kbj",
+                      "text": "주요 승인",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kbm",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kbl",
+                      "text": "HSR, CFIUS, 각국 경쟁당국, 주주총회",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kbo",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kbn",
+                      "text": "HSR, 주주총회",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kbp",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kbr",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kbq",
+                      "text": "발표 → 종결",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kbt",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kbs",
+                      "text": "약 4개월",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kbv",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kbu",
+                      "text": "약 3개월",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kbx",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kbw",
+              "text": "정리",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kc1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kby",
+              "text": "삼성전자는 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "kbz",
+              "text": "기존 미국 법인 SEA에 증자 → 합병용 회사가 하만에 흡수합병",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "kc0",
+              "text": "하는 역삼각합병으로 하만 지분 100%를 샀습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "kc3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kc2",
+              "text": "조건은 주당 112달러 현금(직전 종가 대비 28% 프리미엄), 하만만 지는 2.4억 달러 해지수수료, 자금조달 조건 없음이었고, CFIUS 승인까지 약 4개월 만에 끝났습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "kc5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kc4",
+              "text": "최종 대가 80.2억 달러는 보통주 대가 78.3억 달러와 주식보상 1.9억 달러의 합으로, 발표 금액과 거의 같았습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "kc7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kc6",
+              "text": "공시: 금융감독원 전자공시시스템(DART, 삼성전자), 미국 증권거래위원회 EDGAR(Harman International Industries, CIK 800459).",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    },
+    "taxonomies": {
+      "category": [
+        "deals"
+      ],
+      "tag": [
+        "m-a",
+        "cross-border",
+        "reverse-triangular-merger",
+        "dart",
+        "sec",
+        "termination-fee",
+        "samsung-electronics",
+        "harman"
+      ]
+    },
+    "media": [
+      {
+        "placeholder": "media:samsung-harman-2016.ko.samsung-harman-structure-78190f2a.png",
+        "file": "samsung-harman-2016.ko.samsung-harman-structure-78190f2a.png",
+        "alt": "삼성전자가 미국 자회사 SEA에 증자로 약 80억 달러를 넣고, SEA의 100% 자회사 Silk Delaware가 하만에 흡수합병되며, 하만 주주는 주당 112달러를 현금으로 받는 구조도.",
+        "width": 1360,
+        "height": 1108,
+        "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAaCAYAAADWm14/AAAFGElEQVR4AcRWa28TRxQ9dx9eP2LHdpLGOMYQKI8EQisqKG0FBbVVX2oRH6r2R7bqZ6CIQEvFo0IBwiOpqibEIQGS+Llee9e77r1j2YBIRCIidbXnzuydO2fOzu7cGa39P18a+AqCALVaDTXbRrFUQrlcget5sO06SuUyqtUams2mKovFEiqVKur1OhrsE7/UXddFo9Fgtq3dSkDL93Fv+gEuXbqM69dv4MqVq5ibm8P5Cxdx7dqfmL7/AIuLT3D19z+U7/LkJG7e+gtTU3dw9+40zp+/iGfPnuPfufmtjc7RSoChGzg8cRSnznyFE598hpNcDmVGcebzb/HxyS9w8NBRZHO78M3XX+KnH3/A2e+/w+lPT+HEh8dx7NgHOHfuLHK5EYwdPMCUW7uVAKcZoFjzUXUCPC/amLr3CLduT2P64T8o1VxU6j7KdmtrzJuMVgLaHGwYBEMnmIaOZLIfQ0MDSKeT6tlgv8QIOHRbbyVAGANmD9iYZgiGacH326oECOxmKzVs+6UEWCYhEdEQj3aQz6YxkkkhM9infAn2J6L6tg8uhEqAaWhIxAz0v4S2V0csTAgbPvq4jFg6iEj6bCuUgPUYJS9MTl7Bz7/8ihs3b3EOqIJz1nqhb+XbUIBlWXj/vSM4c/oURnfvhuNsPclsRtm6AuRNb9+5j4GBAWSzWWQyw7wqBl/hkxiZpXrdeauZUQJ8zoTNpgPXbSqUSmv46PgRTrc19ex5TbRaXk+A4zhYWlrC1J27mJmZwROuVyqVXrvnuZy6GwwHhcICVlZWsPx0mVN8SfHJWDKmdFACgDZCIauHRsPD6mqJ2zXlM3lZBrxfFEsVrBXLWF0r4flKEYlEP7eHeYA1rKwWVdvjhSe8JzTZb0H61Xg/kVnyvBbPFCl/KBRmbl73bDVG75ZpLRSWeFNqQOdB5x4v8lu4ql3XOUH1x5FKJjCSzeDIxDgmDo9jfPwA1w/xf5JXbbmRDMJhS/UhIv50w/A4p5TLNqLRiPK/bJQAArG6jjvLBHv35LF3dCfGDrzLik3VQKSBiCPfAE3ToGk683XeMMWCR3flMD62j2fE7PjbbTCT4tXEaroOIpIqxBIRSjzVRPKk3EyqgejFc8e7vtVYBFEnlohUPyJ6Ecx1TdfVs6YsGyLqBRIRvJb/yjMRcdTmbiJ6rS/Rq74uU09A19Et5YDx8OEjzM7+jQdcLi8/7TZta7mhgPmFRYyNHcT+/fsg+/zw8DuvDSw/reC1hi04lAAhcRwbdq0M22ZwOTG+B3W7ouDUqyoPSFyXW45iFy7+hus3bvJKaXbdqpSc0WC+DdGwIctagpWAIPD572zx2l/F7MwsH8+mVXKZn59HYbHAg7sI/JbqJAlEsMhHtF35PHbmcni8UODt21eQc6KQW+EoQlYET5+tMseygusFCEdisKwo2pxXegKkIoj1RRGPx2EYIX4rFy0/QIzXLpGmBnf40Cl7giDNaXoHp+l4IsFrfUjtFeKvVm20Wi2hAxHxgGEIj8uJyDAM5VeGlIWaAakSCJFwmMkGkc+P8B6QUXtAMpmErmvQGLFoFH19MYVkfwL9ibiC1Lv+ocE0QqEQup8rnUpz4toBOTNKghK/gJOvDNsRoGk6TE6PZiiCaCyOVGoAg4PvIJlMIcTTZZoRmIYFIlKd3mSEL+DP6vNnI2ojErEQZXR9Umq6rmg0sUSkpl1y97rgfULTdQndFDRORIZhMufGIOq8zH8AAAD//3FK9bgAAAAGSURBVAMAl63O0w32Be4AAAAASUVORK5CYII="
+      }
+    ],
+    "featuredImage": {
+      "file": "samsung-harman-2016.ko.cover-cfa11a13.jpg",
+      "alt": "삼성전자의 하만 인수 (2016–17): 80억 달러 현금 인수를 공시로 읽기 — 80.2억 달러: 하만 인수 최종 대가 · 주당 $112 현금",
+      "width": 2400,
+      "height": 1260,
+      "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAYAAAC8XK78AAAEKElEQVR4AYxUf09bVRh+zqUtjpZmCS3tqoO5ZWN0QIvOzpmFaZg64qJs/vwC/un38EvoH0b+8OfUGOeMTjBsECY6QgaTxRjNQtxUKJG10Pbe1+c97QWBdhvhueec97zv8zzvuafXaTt0ShSxrmcl1n3aIp4ektiRFyTec8aivfclSfQNSyJzVpLZc8QrVfS/Ksn+1ySZ5ZhlLHNOEn1niWHRGr9euWLkjNf4rRb1VNcBBPonwtHzdFoF1zbGlYgLEQ/C/SpcRoFQMIRgMMi5cK8Cm8M8T/NYww3GyEsuwwVnlCMP10JwAYel/haTacAWM5VEIKwgk0XnJPU8NUMDXIcoHgo0kUdJXfh7VcNkJpdyKIQcTOCUGlRkEVsXOIxw4jFEUX2SGBTR+AZ0TbIDnSkkYrstHu1IoL0tjGg4yDGK3dEw9qbi6Hw4gWATD1ZrlMsH16JzalTF1bRHA546FZpjB+xQaEfoVigorksP7JZz7XTgWD96uvZj4MkMcpnDGHo6hxO5XnQf7KBwEk9kuvF4bxeCAZ4KBbURcSnEestpuV2rJdQF4ehxaSIoqhAWeqLv0+WSdmyxh0q5hIuXxjE1PYNvRydxaWwS7458ii8vjmL8yo+4PreAr74Zw8TVa1grFqq15BR2rRqecpJbGOMmD4GNsWEa8LgmvApgwddhXasBNVKh0Qoey7LjwadwaiCH0xyfGzyOt958Ay+fGcSLQyfxzImjyLJ7XXcf2mdrPK9M7gq0KZATbEY1hDrCudCcA72ePBoQGvDUKZ2JuuUr0CLD5Ln5m/hp5jo+v/Adfrg8hcXF2/jw/AV88sXXGJ+YxuzcL5i/cRPvvP8xlpaWoTVa67/GjVOgqGpZUNuxd4ITa0RHGtFNAU+CsIV0rLH5hV8RDDbhzl9/48rVn3Fr8U8IjzTAX0OhWIRH8l0PNWNpOQ+PNcJGoBw1QLlVwwfFqwY42fKvCRrQsYZypQyLcnUsldbtusS7sbr6L9bX16CxNY4V5m40pPXK1QB1DWhX2/MLhQJiqTTSR4ftmNqfw8HM8+g4fBKrRRd7DhxH+tjrdlwvlbaXN1zvMGDMpuXtRlL7+pDcewThaBv2dPbg9q0baN7Viki0HYlH0nDdMiKt8Q0xrVf4AWM2uf3YDgO6YcxmohL4mB4bwfefvY0/FiYwPfoe8nd+w8zlD5D/53dcGx/B7ORHmJ06rxT2bthJ7WHMJmctZIe6BuxOnYfD7OZQQL9eaA41oSXcAmMcNAeb+E0voYUX0DFuncrGIafRljEGxpgt2yW+2/zKCvTG5/N5rHCup7N69y40vsxYoVDcUmOM2cHz/4SGBvwkY6oExlRHPx4IBBAORxCJtMLRo6ltGGPszBhzT2GbxMd9DTCn7r/Lj1SRv/0iP7seP1R1kx4g+B8AAAD//y1+6gcAAAAGSURBVAMAKb2tqGV6D+cAAAAASUVORK5CYII="
+    }
+  },
+  {
     "source": "content/posts/tag-along-vs-drag-along/ko.mdx",
     "slug": "tag-along-vs-drag-along",
     "locale": "ko",

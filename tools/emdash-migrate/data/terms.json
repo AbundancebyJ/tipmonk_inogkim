@@ -45,6 +45,13 @@
       }
     },
     {
+      "slug": "harman",
+      "label": {
+        "ko": "Harman",
+        "en": "Harman"
+      }
+    },
+    {
       "slug": "m-a",
       "label": {
         "ko": "M&A",
@@ -84,6 +91,13 @@
       "label": {
         "ko": "역삼각합병",
         "en": "reverse triangular merger"
+      }
+    },
+    {
+      "slug": "samsung-electronics",
+      "label": {
+        "ko": "삼성전자",
+        "en": "Samsung Electronics"
       }
     },
     {
