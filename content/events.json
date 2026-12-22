@@ -6,12 +6,5 @@
     "stock": { "source": "krx", "name": "NAVER", "ticker": "035420" },
     "index": { "source": "krx", "name": "코스피" },
     "dart": { "from": "2022-09-01", "to": "2023-01-31" }
-  },
-  {
-    "id": "samsung-harman-2016",
-    "eventDate": "2016-11-15",
-    "window": [-5, 20],
-    "stock": { "source": "krx", "name": "삼성전자", "ticker": "005930" },
-    "index": { "source": "krx", "name": "코스피" }
   }
 ]
