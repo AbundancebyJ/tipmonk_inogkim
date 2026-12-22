@@ -12997,6 +12997,2151 @@
     }
   },
   {
+    "source": "content/posts/tender-offer-basics/ko.mdx",
+    "slug": "tender-offer-basics",
+    "locale": "ko",
+    "translationOf": null,
+    "originalStatus": "draft",
+    "date": "2026-12-22",
+    "publishedAt": null,
+    "data": {
+      "title": "공개매수의 구조: 가격, 기간, 응모와 안분 배정",
+      "excerpt": "공개매수가 무엇이고 가격·기간·응모·취소·안분 배정이 어떻게 정해지는지, 2023년 하이브와 카카오의 SM엔터테인먼트 공개매수신고서와 결과보고서를 예로 들어 정리하고 신고서를 읽는 순서를 소개합니다.",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k0",
+              "text": "2023년 3월, 같은 회사 주식을 두고 두 번의 공개매수가 한 달 사이에 잇따라 끝났습니다. 하이브는 SM엔터테인먼트 주식을 최대 595만 주 사겠다고 했지만 23만 주만 들어왔고, 카카오는 833만 주를 사겠다고 했는데 1,888만 주가 몰려 응모한 주식의 약 44%만 사 갔습니다. 무엇이 이런 차이를 만들었는지, 공개매수의 규칙과 공시를 따라가 보겠습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "text": "한 줄 요약",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k8",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "text": "공개매수",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k5",
+              "text": "는 정해진 기간 동안 정해진 가격에, 장 밖에서 모든 주주에게 주식을 팔라고 공개적으로 청약하는 방법입니다. 응모가 목표 수량보다 적으면 들어온 만큼 다 사고, 많으면 모든 응모자에게 같은 비율로 나눠 삽니다(",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k6",
+              "text": "안분비례",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7",
+              "text": ").",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "ka",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k9",
+              "text": "1. 공개매수란: 모든 주주에게 같은 조건으로 사겠다는 공개 청약",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kg",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kb",
+              "text": "공개매수는 특정 대주주 한 명과 협상하는 대신, 불특정 다수의 주주에게 같은 가격과 같은 조건을 제시하는 매수 방법입니다. 거래소 시장 밖에서 이뤄지므로 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "kc",
+              "text": "장외거래",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "kd",
+              "text": "로 취급되고, 매수자는 공고일에 금융위원회와 거래소에 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "ke",
+              "text": "공개매수신고서",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "kf",
+              "text": "를 내야 합니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "ki",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kh",
+              "text": "지분을 사는 방법은 크게 세 가지가 있습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "kj",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "kk",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "km",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kl",
+                      "text": "방법",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "ko",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kn",
+                      "text": "누구에게서",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kq",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kp",
+                      "text": "가격",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "ks",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kr",
+                      "text": "공시",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kt",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kv",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ku",
+                      "text": "장내매수",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kx",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kw",
+                      "text": "거래소에서 불특정 매도자",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kz",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ky",
+                      "text": "그때그때 시장가",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k11",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k10",
+                      "text": "5% 이상이면 대량보유 보고",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k12",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k14",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k13",
+                      "text": "주식매매계약",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k16",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k15",
+                      "text": "대주주 등 특정인",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k18",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k17",
+                      "text": "당사자 간 협상",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1a",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k19",
+                      "text": "계약 내용에 따라 공시",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k1b",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1c",
+                      "text": "공개매수",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1e",
+                      "text": "모든 주주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1g",
+                      "text": "모든 응모자에게 같은 가격",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1i",
+                      "text": "공개매수신고서·설명서·결과보고서",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k1n",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1k",
+              "text": "공개매수를 쓰는 목적도 여러 가지입니다. 공개매수신고서 요약정보에는 목적을 고르는 칸이 있는데, 선택지가 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k1l",
+              "text": "경영권 안정, M&A, 지주회사 요건 충족, 상장폐지, 기타",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k1m",
+              "text": "입니다. 회사를 인수하려는 쪽만 쓰는 것이 아니라, 지주회사가 자회사 지분율을 법정 기준 이상으로 올리거나, 대주주가 남은 주식을 사들여 상장을 폐지할 때도 공개매수를 씁니다. 짧은 기간에 많은 주식을 정해진 값에 모을 수 있다는 점이 공통된 이유입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k1t",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1o",
+              "text": "공개매수에는 정해진 역할이 있습니다. 매수자는 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k1p",
+              "text": "공개매수자",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k1q",
+              "text": ", 응모를 받고 대금을 나눠 주는 증권사는 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k1r",
+              "text": "공개매수사무취급자",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k1s",
+              "text": "입니다. 카카오의 SM 공개매수에서는 한국투자증권이 이 일을 맡았습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "image",
+          "_key": "k1u",
+          "asset": {
+            "_ref": "media:tender-offer-basics.ko.tender-offer-flow-b15c63b8.png"
+          },
+          "alt": "공개매수자가 공고일에 금융위원회와 거래소에 신고서를 내고, 매수자금을 사무취급 증권사에 예치한다. 주주는 증권사에 주식을 넣어 응모하고, 결제일에 증권사가 대금을 지급하며 초과 응모분은 안분 후 돌려준다.",
+          "caption": "카카오의 SM 공개매수에서는 한국투자증권이 사무취급자였고, 매수자금 약 1.25조 원이 신고서 제출일에 이미 예치돼 있었습니다."
+        },
+        {
+          "_type": "block",
+          "_key": "k1y",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1v",
+              "text": "어떤 경우에는 공개매수가 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k1w",
+              "text": "의무",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k1x",
+              "text": "입니다. 자본시장법은 6개월 동안 장외에서 10인 이상으로부터 주식을 사서 지분이 5% 이상이 되는 경우 공개매수로만 사도록 정하고 있습니다. 소수 대주주에게서만 비싸게 사고 일반 주주는 빠지는 일을 막으려는 장치입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k20",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1z",
+              "text": "2. 가격: 프리미엄은 공고 전날 주가로 계산한다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k22",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k21",
+              "text": "공개매수 가격은 보통 공고일 전 영업일 종가와 최근 1~3개월 가중평균주가에 프리미엄을 얹어 정하고, 신고서에 그 근거를 적습니다. 두 공개매수신고서의 숫자를 나란히 놓으면 이렇습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k23",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k24",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k26",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k25",
+                      "text": "기준",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k28",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k27",
+                      "text": "하이브 (주당 120,000원)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2a",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k29",
+                      "text": "카카오 (주당 150,000원)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k2b",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2c",
+                      "text": "공고 전 영업일 종가",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2e",
+                      "text": "98,500원 (02-09), +21.8%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2g",
+                      "text": "130,100원 (03-06), +15.30%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k2i",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2k",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2j",
+                      "text": "1개월 가중평균",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2m",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2l",
+                      "text": "87,343원, +37.4%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2n",
+                      "text": "116,425원, +28.84%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k2p",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2r",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2q",
+                      "text": "2개월 가중평균",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2t",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2s",
+                      "text": "84,664원, +41.7%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2u",
+                      "text": "109,644원, +36.81%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k2w",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2y",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2x",
+                      "text": "3개월 가중평균",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k30",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2z",
+                      "text": "81,648원, +47.0%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k32",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k31",
+                      "text": "106,181원, +41.27%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k34",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k33",
+              "text": "같은 회사인데 기준 주가가 한 달 사이에 크게 달라졌습니다. 하이브가 공고하던 2월 9일 종가는 98,500원이었지만, 카카오가 공고하기 전날인 3월 6일 종가는 130,100원이었습니다. 하이브 공개매수가 끝난 직후의 주가가 이미 하이브 가격 120,000원보다 높았던 셈입니다. 시장에서 더 비싸게 팔 수 있다면 주주가 공개매수에 응모할 이유가 없습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k36",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k35",
+              "text": "3. 기간과 응모: 20일 동안 열리고, 응모는 언제든 취소할 수 있다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k38",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k37",
+              "text": "두 공개매수 모두 기간이 20일이었고, 응모한 주주는 기간이 끝나기 전에 위약금 없이 응모를 취소할 수 있었습니다. 카카오 공개매수의 일정을 시간순으로 보면 이렇습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k39",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k3a",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3b",
+                      "text": "날짜",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3d",
+                      "text": "단계",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3f",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3g",
+                      "text": "2023-03-07",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3i",
+                      "text": "공개매수 공고, 공개매수신고서·설명서 제출. 응모 시작",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3k",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3m",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3l",
+                      "text": "2023-03-24",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3n",
+                      "text": "응모·취소 접수 마감 (오후 3시 30분). 종료일 26일이 일요일이라 직전 영업일",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3p",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3r",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3q",
+                      "text": "2023-03-26",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3t",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3s",
+                      "text": "공개매수 기간 종료",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3u",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3w",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3v",
+                      "text": "2023-03-28",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3y",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3x",
+                      "text": "결제일: 주식은 카카오 계좌로, 대금은 응모 주주 계좌로",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3z",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k41",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k40",
+                      "text": "2023-03-28",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k43",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k42",
+                      "text": "공개매수결과보고서 제출",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k45",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k44",
+              "text": "응모 절차에서 알아 둘 점은 다음과 같습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k4a",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k46",
+              "text": "설명서를 받아야 응모할 수 있다.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k47",
+              "text": " 사무취급자에게서 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k48",
+              "text": "공개매수설명서",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k49",
+              "text": "를 받고 확인서에 서명해야 응모할 수 있습니다. 카카오 공개매수는 온라인 응모를 받지 않았습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k4d",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4b",
+              "text": "응모는 취소할 수 있지만, 매수자는 마음대로 물러설 수 없다.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k4c",
+              "text": " 주주는 기간 중 언제든 응모를 전부 또는 일부 취소할 수 있습니다. 반면 공개매수자는 경쟁 공개매수가 나오거나 대상 회사가 합병·파산하는 등 법에서 정한 사유가 있을 때만 철회할 수 있습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k4g",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4e",
+              "text": "조건은 주주에게 유리한 쪽으로만 바꿀 수 있다.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k4f",
+              "text": " 가격을 올리거나 수량을 늘리는 정정은 되지만, 가격 인하, 수량 감소, 기간 단축은 할 수 없습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k4j",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4h",
+              "text": "세금은 장외거래 기준으로 낸다.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k4i",
+              "text": " 공개매수는 장외거래로 보기 때문에, 대금에서 증권거래세(매매가액의 0.35%)가 떼이고 주주에 따라 양도소득세를 직접 신고해야 할 수 있다고 두 신고서 모두 적었습니다. 장내에서 파는 것과 세금이 다를 수 있다는 뜻입니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k4m",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4k",
+              "text": "매수자금은 미리 묶어 둔다.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k4l",
+              "text": " 카카오는 매수대금 약 1조 2,500억 원 전액을 자기자금으로 한국투자증권 계좌에 넣어 두고, 결제일 전날까지 빼지 못하게 했다고 신고서에 적었습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k4o",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4n",
+              "text": "4. 안분 배정: 넘치면 모든 응모자에게 같은 비율로 산다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k4s",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4p",
+              "text": "응모가 목표 수량을 넘으면 공개매수자는 목표 수량만 사고, 모든 응모자에게 같은 비율을 적용합니다. 이것을 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k4q",
+              "text": "안분비례 배정",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k4r",
+              "text": "이라고 합니다. 두 공개매수의 결과보고서를 보면 차이가 분명합니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k4t",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k4u",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4w",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4v",
+                      "text": "항목",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4y",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4x",
+                      "text": "하이브",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k50",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4z",
+                      "text": "카카오",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k51",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k53",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k52",
+                      "text": "목표 수량",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k55",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k54",
+                      "text": "최대 5,951,826주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k57",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k56",
+                      "text": "8,333,641주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k58",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5a",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k59",
+                      "text": "응모 주식",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5b",
+                      "text": "233,817주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5d",
+                      "text": "18,880,227주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5f",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5g",
+                      "text": "매수 주식",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5i",
+                      "text": "233,817주 (전량)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5k",
+                      "text": "8,333,641주 (안분)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5m",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5n",
+                      "text": "목표 대비 응모",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5p",
+                      "text": "약 3.9%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5r",
+                      "text": "약 227%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5t",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5u",
+                      "text": "응모분 중 매수 비율",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5w",
+                      "text": "100%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5y",
+                      "text": "약 44.1%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k61",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k60",
+              "text": "카카오 쪽 숫자로 계산하면 8,333,641 ÷ 18,880,227 ≈ 0.4414입니다. 예를 들어 1,000주를 응모한 주주는 약 441주를 주당 150,000원에 팔고, 나머지 약 559주는 결제일에 돌려받습니다. 돌려받은 주식은 다시 시장에서 팔거나 계속 갖고 있어야 하므로, 공개매수 가격과 그 뒤의 시장가격 차이만큼 위험이 남습니다. 1주 미만의 끝수를 어떻게 처리하는지는 공개매수설명서에서 따로 확인해야 합니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k63",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k62",
+              "text": "그래서 주주에게 응모는 단순한 가격 비교가 아닙니다. 공개매수 가격이 시장가격보다 높아도, 응모가 넘칠 것 같으면 실제로 그 값에 팔 수 있는 주식은 일부뿐입니다. 돌려받은 주식의 값은 공개매수가 끝난 뒤 시장에서 정해집니다. 공개매수 기간 중 주가가 공개매수 가격보다 조금 낮은 수준에서 움직이는 경우가 많은 이유도 이 때문으로 볼 수 있습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k65",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k64",
+              "text": "안분 뒤에도 공개매수자들 사이의 몫은 신고서대로 나뉩니다. 카카오와 카카오엔터테인먼트는 8,333,641주를 4,166,821주와 4,166,820주로 나눠 샀고, 끝수 1주는 카카오가 더 사기로 정해 두었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k67",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k66",
+              "text": "하이브는 반대로 응모가 목표의 4%에 그쳐 들어온 주식을 전부 샀습니다. 하이브는 신고서에 \"응모가 예정 수량보다 적으면 전량 매수한다\"고 적었기 때문에, 응모가 적어도 공개매수 자체는 그대로 끝났습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k69",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k68",
+              "text": "5. 공개매수신고서 읽는 순서",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6b",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6a",
+              "text": "공개매수신고서는 길지만, 다섯 곳만 보면 거래의 뼈대가 나옵니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k6c",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k6d",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6e",
+                      "text": "순서",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6g",
+                      "text": "볼 곳",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6i",
+                      "text": "확인할 것",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6k",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6m",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6l",
+                      "text": "1",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6n",
+                      "text": "요약정보",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6p",
+                      "text": "공개매수자, 목적(경영권 안정·M&A·상장폐지 등), 가격, 수량, 기간",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6r",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6t",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6s",
+                      "text": "2",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6u",
+                      "text": "Ⅳ. 공개매수의 조건",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6w",
+                      "text": "가격 산정 근거, 안분 방법, 결제일, 철회 사유",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6y",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k70",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6z",
+                      "text": "3",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k72",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k71",
+                      "text": "Ⅵ. 필요한 자금과 조성",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k74",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k73",
+                      "text": "자기자금인지 차입금인지, 어디에 예치했는지",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k75",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k77",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k76",
+                      "text": "4",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k79",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k78",
+                      "text": "Ⅲ. 목적 및 장래계획",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7a",
+                      "text": "왜 사는지, 산 뒤 무엇을 할지, 상장폐지 계획이 있는지",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k7c",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k7e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7d",
+                      "text": "5",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7f",
+                      "text": "공개매수결과보고서",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7h",
+                      "text": "응모 주식 수, 실제 매수 수량, 공개매수 후 지분율",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k7o",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7j",
+              "text": "공개매수 도중 가격이나 수량이 바뀌면 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7k",
+              "text": "정정신고서",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7l",
+              "text": "가 나옵니다. DART의 정정 공시는 맨 앞에 정정 전·후를 나란히 놓은 표를 두므로, 본문을 다시 읽기 전에 그 표에서 무엇이 바뀌었는지부터 보면 됩니다. 경쟁자가 따로 공개매수를 내는 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7m",
+              "text": "대항공개매수",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7n",
+              "text": "가 나오면, 앞서 공개매수를 낸 쪽이 철회할 수 있는 사유가 되므로 두 신고서를 함께 읽어야 합니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k7q",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7p",
+              "text": "카카오의 경우 결과보고서상 공개매수 전 4.90%였던 지분이 공개매수 후 39.87%가 됐습니다. 목적란에는 \"M&A\"에 표시가 돼 있었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k7s",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7r",
+              "text": "정리",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k7u",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7t",
+              "text": "공개매수는 모든 주주에게 같은 가격·같은 조건으로 장외에서 주식을 사는 방법이고, 신고서·설명서·결과보고서로 전 과정이 공시됩니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k7w",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7v",
+              "text": "가격은 공고 전 주가에 프리미엄을 얹어 정하지만, 기간 중 시장가격이 그보다 높아지면 응모가 들어오지 않습니다. 하이브의 SM 공개매수는 목표의 약 4%만 채웠습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k7y",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7x",
+              "text": "응모가 넘치면 안분비례로 나눠 삽니다. 카카오의 SM 공개매수는 응모 주식의 약 44%만 사들였고, 나머지는 주주에게 돌아갔습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k8c",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k80",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230210000012",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k83",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230306000349",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k86",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230307000001",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k89",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230328000300",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7z",
+              "text": "공시: 금융감독원 전자공시시스템(DART). ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k81",
+              "text": "하이브 공개매수신고서 (2023-02-10)",
+              "marks": [
+                "k80"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k82",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k84",
+              "text": "하이브 공개매수결과보고서 (2023-03-06)",
+              "marks": [
+                "k83"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k85",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k87",
+              "text": "카카오 공개매수신고서 (2023-03-07)",
+              "marks": [
+                "k86"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k88",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k8a",
+              "text": "카카오 공개매수결과보고서 (2023-03-28)",
+              "marks": [
+                "k89"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k8b",
+              "text": ".",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    },
+    "taxonomies": {
+      "category": [
+        "concepts"
+      ],
+      "tag": [
+        "m-a",
+        "dart",
+        "tender-offer",
+        "pro-rata-allocation",
+        "sm-entertainment"
+      ]
+    },
+    "media": [
+      {
+        "placeholder": "media:tender-offer-basics.ko.tender-offer-flow-b15c63b8.png",
+        "file": "tender-offer-basics.ko.tender-offer-flow-b15c63b8.png",
+        "alt": "공개매수자가 공고일에 금융위원회와 거래소에 신고서를 내고, 매수자금을 사무취급 증권사에 예치한다. 주주는 증권사에 주식을 넣어 응모하고, 결제일에 증권사가 대금을 지급하며 초과 응모분은 안분 후 돌려준다.",
+        "width": 1360,
+        "height": 740,
+        "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAYAAAC8XK78AAAD/klEQVR4AcRVbU9cRRR+5u6dubvLAuXNsqStKQvLQjUNYrRalJLQNMT4wcSXxvgvjPGvaPwJGmNpIU1sQcQY2/jJ6oY2ayvQBVrZN/bt3r1vnpnrEhZbbNMPnexzZu6Zc545OefMrOY/56GBBsWAWq2OUqmEcrlCKNN37V/U0bBtWtP+7u7eXr1eh/Qj92f6qQCqtRquXV/Ed5euYG7uMr7+5lss/7iCGzd/xdLSMjKZDH65cRNffPkVlpZXcH3xB6z89DM8z3umw6WzCqAt2oYLF2bxwUcX8d77H+Lix59ganoGr79xFtMz55FIjGD63BQ+/+xTvPvOLE6ffhmpVBLZ7CZWb99pyYTMius6eDTcFtu9AGqWi3zZRbHsKRRoXSg7KNBcJDwsOihVHGmvkMvlUCwUsb6+jrW1daVrCtOsQ2OaAmOM1AyMvhljpGPwXBf7h8qAT5n04cNxbaTTt7AwfwlXF+aR/uN32FR/z/fRIEfX9SjtPkZTKQwPD2Fi4hWcOfOa0sm9Xeof33PBNA1/3v0LV+avYu7yAr6/toh8vqj0YP7+86ECaGpCIR2JoSRmzs/izcm3MZwcgc55sE1+Mr0Sus7BuVCQ5ZM6icAwkPF4PyYnz+Lc1FsYHx+HMIxgg3iCRSBVAIbQqGYeLNuDz3R4CJFDm5qlTqOoO9o4dD10KDraY9ApMMsyoesaohEDhsHR0R6FIXRIPRjD/qHJD64zHH8hjMF4gGM9GrqiJsIooFNUERMmzFr5Pw0kfQ9CCIMO5zBNC1bDgWnZqFRryBdKqNJcqVQhe6jRaChXFYBaHRD1uonNzS1sbW0jez+LndzOEwUgaSrVKh48/BuC6+C6jm3i2CKuDeLZ2LhPXHk0GrY0be0BpSHheT6VxEUkEoZsQGEIRKNRaNRctH3oz3Ec9aAZQih723YQjkSopIL4Isq3r7cXsVibWmtKQh7owHFsBd93caSzAyPJYYyNjiAxeBLx/v7A9H+kpjGyPYqBgX4KgBF8DMSPEtcQBk++iFOnRtHd3YXmUAG4dMUss4p6bRcPtrMoFnZgmRXkdrZh1sswae04Qc2ajo+bLXoHOBcI0Y2SZeTcgMwoJ52u80e/A00y+X/w2600Vu9kcPfeGr1yGVjWkx3c5JCzvJKy2dKrt7FGj9U94pKlkXtovQStPRAOG3h1YhwvjY3ixIljSNJjo1MTKcenFNJvLCV5jiORGKQsWgGDH0xNqUqgaSFwEaYmaUdnZxeOdHWjp6cPPb19iERjECKirlbT6bCZ0zV0qJc4DxGfoPvPIdcGvQe23QBj6sg9CvXFGCMjA8IIB6BgxD5wboAdcNxjOLDQdU5c4rHQQqEWj38AAAD///0lLM4AAAAGSURBVAMAnh5TwYCwjzIAAAAASUVORK5CYII="
+      }
+    ],
+    "featuredImage": {
+      "file": "tender-offer-basics.ko.cover-a2eff07c.jpg",
+      "alt": "공개매수의 구조: 가격, 기간, 응모와 안분 배정 — 약 44%: 카카오 공개매수 응모 주식 중 실제 매수 비율",
+      "width": 2400,
+      "height": 1260,
+      "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAYAAAC8XK78AAAD0ElEQVR4AZRUTY8UVRQ9t7rp7unuGRi72xk/MrowEh0HhmjUxI0GjEMkyJcbjTFx794f4cbEpQsXxhjDgo040Y2SQAJhAYSExRBYsSABBqZ7uvqj6l3OvdVFN2GYQKVOvXffu+fc8169qqjx5gE1NHd/qs23Vhyttw9qc/Fzbb1zyPHi0hc6t+eIzu09qvPLx4gTGfZ9qfOGZbbLHNt7TOf2HCWOqHFyvmk1qdka6Xst1rO6EaCwS5VtCNbNwNjHGKmmUA1QzmfIY7aBsPmQwHOYFyyPY6RyjLrUEgbssRx1GCvBAJG6AZ9iMg04mTGFQHhBJqv1KRpGBaNIUCmXiQqKhQhmMp+zvhqHWiDPYDEYK0EvvK2ygkw6QvABPqBGYBFYm4OxOpg7MgEWkIh0XwConc15AeMxH9bmYOzaVoQcZU2LIwRlniIwIVBcbZLiSqeacns5zkkwCc3ZGeyaqWGusRPzzRkUJUG/28ZUKUKlVES1UmLONIR8OI/8lMZMi2Pq2inlUspxl1k7su3yZCaAsJUGtffJJI8pwFWUdxTw3VeHsf+j9/D18YP44ftv8c2JFXz2yftY+fgDLLzUwof7FnH80H7sKEaUYjnjk2s1XJOmlGOc5IJSBw1kBZSHCA6+DndtBsxIgkBDvV4P/5+9gH/+O4tffjuJH3/+Fb+f/At//3sGf5xaxb31+7h6bQ1/njqNwaDnnBCGrJVAWRjUBHfCaijr+A7TXAQBL26Hb0+AFTPHSpK9ApAkREgTXLh4BYFCg34fd9bXefgKqNerqE2V0Y1jxDTZaW8iTRIIOcbV0Ws0zUybC2QtLh9WO4JdZiLHaFJ5SEA40RzzfCRJH93NNvr9Hnqbm7i/fg+djQ2OdRB3O+i0H/icmQ8jjmuYDgHTzutYy9qZAXYeu0eT5vARSFa+v0q9gTeWDqBQnsbudw+j/sIrmGm8ip3N15FwtYE7t1Whx/Qngi0NWKGJnHFXwO0doFSuoTrdwK7mAl5eWMIs2/nXFjHbWsDYMJ7pesKACKuMqJNGCoUCatUqhv021i6fxsbdmzi3+hOuX1nFrRvnsXZpFXH7NqYqFZRKJVcwvsEDPkTG2gz9fsKAjYqME03AYONpksL6KQ+ktYbA12JtxD+jtZZnmOxbLDLWtDjHlgbyyck24cmOefiGwyHsk+zzSzDkcbfbRcwvwb6GwWAwSd22/1QDIgIR2Zb8LJMisq3OUw3k4iKZgEjW5uPFYhG1Wp3/gWlE0VhGRDxFRLYt7El8jJkMnudO+cnZlsdxl/8b+7k8D3uc+xAAAP//NKtneAAAAAZJREFUAwC7x8Oo0CuNZwAAAABJRU5ErkJggg=="
+    }
+  },
+  {
     "source": "content/posts/termination-fee-vs-reverse-termination-fee/ko.mdx",
     "slug": "termination-fee-vs-reverse-termination-fee",
     "locale": "ko",

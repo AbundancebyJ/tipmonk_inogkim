@@ -80,6 +80,13 @@
       }
     },
     {
+      "slug": "pro-rata-allocation",
+      "label": {
+        "ko": "안분비례",
+        "en": "pro rata allocation"
+      }
+    },
+    {
       "slug": "reverse-termination-fee",
       "label": {
         "ko": "역해지수수료",
@@ -115,10 +122,24 @@
       }
     },
     {
+      "slug": "sm-entertainment",
+      "label": {
+        "ko": "SM엔터테인먼트",
+        "en": "SM Entertainment"
+      }
+    },
+    {
       "slug": "tag-along",
       "label": {
         "ko": "태그얼롱",
         "en": "tag-along"
+      }
+    },
+    {
+      "slug": "tender-offer",
+      "label": {
+        "ko": "공개매수",
+        "en": "tender offer"
       }
     },
     {
