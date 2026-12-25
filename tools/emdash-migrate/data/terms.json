@@ -17,6 +17,13 @@
   ],
   "tag": [
     {
+      "slug": "control-contest",
+      "label": {
+        "ko": "경영권분쟁",
+        "en": "control contest"
+      }
+    },
+    {
       "slug": "cross-border",
       "label": {
         "ko": "크로스보더",
@@ -49,6 +56,20 @@
       "label": {
         "ko": "Harman",
         "en": "Harman"
+      }
+    },
+    {
+      "slug": "hybe",
+      "label": {
+        "ko": "하이브",
+        "en": "HYBE"
+      }
+    },
+    {
+      "slug": "kakao",
+      "label": {
+        "ko": "카카오",
+        "en": "Kakao"
       }
     },
     {

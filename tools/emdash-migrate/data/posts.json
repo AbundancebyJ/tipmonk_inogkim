@@ -1,5 +1,2442 @@
 [
   {
+    "source": "content/posts/kakao-hybe-sm-2023/ko.mdx",
+    "slug": "kakao-hybe-sm-2023",
+    "locale": "ko",
+    "translationOf": null,
+    "originalStatus": "draft",
+    "date": "2026-12-25",
+    "publishedAt": null,
+    "data": {
+      "title": "카카오와 하이브의 SM엔터테인먼트 공개매수 경쟁 (2023): 공시로 본 7주",
+      "excerpt": "2023년 2~3월 하이브와 카카오가 SM엔터테인먼트 지분을 두고 벌인 경쟁을 DART 공시로 따라갑니다. 신주·전환사채 발행, 최대주주 지분 매각, 두 번의 공개매수, 법원 가처분, 하이브의 공개매수 응모까지 조건과 숫자를 정리합니다.",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k0",
+              "text": "2023년 2월 초, 카카오는 SM엔터테인먼트의 신주와 전환사채를 사기로 계약했습니다. 이틀 뒤 하이브는 최대주주 이수만의 지분을 사들이고 공개매수에 나섰습니다. 7주 뒤 SM의 최대주주는 카카오가 됐고, 하이브는 카카오의 공개매수에 자기 주식을 팔았습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "text": "한 줄 요약",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "text": "하이브는 최대주주 지분 14.8%를 사들인 뒤 주당 12만 원에 공개매수를 했지만, 시장가격이 그보다 높아져 1%도 모으지 못했습니다. 법원이 카카오 대상 신주 발행을 막자, 카카오는 주당 15만 원 공개매수로 지분 약 40%를 확보했습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k7",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6",
+              "text": "두 공개매수 요약",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k8",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k9",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kb",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ka",
+                      "text": "항목",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kd",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kc",
+                      "text": "내용",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "ke",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kg",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kf",
+                      "text": "대상",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "ki",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kh",
+                      "text": "SM엔터테인먼트 (코스닥)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kj",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kl",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kk",
+                      "text": "하이브 공개매수",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kn",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "km",
+                      "text": "주당 120,000원, 최대 5,951,826주(25.0%), 2023-02-10~03-01",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "ko",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kq",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kp",
+                      "text": "하이브 결과",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "ks",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kr",
+                      "text": "233,817주 응모, 전량 매수",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kt",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kv",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ku",
+                      "text": "카카오 공개매수",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kx",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kw",
+                      "text": "주당 150,000원, 8,333,641주(약 35.0%), 2023-03-07~03-26 (카카오·카카오엔터테인먼트 절반씩)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "ky",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k10",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kz",
+                      "text": "카카오 결과",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k12",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k11",
+                      "text": "18,880,227주 응모, 8,333,641주 안분 매수",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k13",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k15",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k14",
+                      "text": "최종 최대주주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k17",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k16",
+                      "text": "카카오 외 4인 9,569,830주 (40.2%), 2023-03-28",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k18",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1a",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k19",
+                      "text": "하이브 최종 지분",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1b",
+                      "text": "2,098,811주 (8.81%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k1e",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1d",
+              "text": "관련 공시",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k1h",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1f",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230207000209",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1g",
+              "text": "DART · SM 유상증자결정: 카카오 대상 신주 (2023-02-07)",
+              "marks": [
+                "k1f"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1k",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1i",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230207000196",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1j",
+              "text": "DART · SM 전환사채권발행결정: 카카오 대상 (2023-02-07)",
+              "marks": [
+                "k1i"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1n",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1l",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230210900275",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1m",
+              "text": "DART · SM 최대주주변경수반 주식양수도계약: 이수만 → 하이브 (2023-02-10)",
+              "marks": [
+                "k1l"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1q",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1o",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230210000012",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1p",
+              "text": "DART · 하이브 공개매수신고서 (2023-02-10)",
+              "marks": [
+                "k1o"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1t",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1r",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230303901043",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1s",
+              "text": "DART · SM 소송등의판결ㆍ결정: 신주·CB 발행금지 가처분 (2023-03-03)",
+              "marks": [
+                "k1r"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1w",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1u",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230307000001",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1v",
+              "text": "DART · 카카오 공개매수신고서 (2023-03-07)",
+              "marks": [
+                "k1u"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1z",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1x",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230328901814",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1y",
+              "text": "DART · SM 최대주주변경: 카카오 외 4인 (2023-03-28)",
+              "marks": [
+                "k1x"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k22",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k20",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403004239",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k21",
+              "text": "DART · 하이브 대량보유상황보고서: 공개매수 청약 매도 (2023-04-03)",
+              "marks": [
+                "k20"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k24",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k23",
+              "text": "1. 발단: 이틀 사이에 나온 두 개의 지분 계약",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k26",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k25",
+              "text": "SM 지분을 사려는 계약은 이틀 간격으로 두 건이 나왔습니다. 하나는 회사가 카카오에 새 주식을 발행하는 계약이었고, 다른 하나는 최대주주가 하이브에 기존 주식을 파는 계약이었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k27",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k28",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2a",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k29",
+                      "text": "항목",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2b",
+                      "text": "카카오 (2월 7일)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2d",
+                      "text": "하이브 (2월 9일)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k2f",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2g",
+                      "text": "상대방",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2i",
+                      "text": "SM 회사",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2k",
+                      "text": "최대주주 이수만",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k2m",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2n",
+                      "text": "방식",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2p",
+                      "text": "제3자배정 유상증자 + 사모 전환사채",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2r",
+                      "text": "기존 주식 매매",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k2t",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2u",
+                      "text": "수량·가격",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2w",
+                      "text": "신주 1,230,000주 × 91,000원 (1,119.3억 원), 전환사채 1,052.2억 원 (전환가 92,300원, 1,140,000주)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2y",
+                      "text": "3,523,420주 × 120,000원 (4,228.1억 원)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k30",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k32",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k31",
+                      "text": "지분",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k34",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k33",
+                      "text": "전환 후 합계 약 9%대 (계산)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k36",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k35",
+                      "text": "14.8%",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k37",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k39",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k38",
+                      "text": "덧붙인 조건",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3a",
+                      "text": "납입일 2023-03-06",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3c",
+                      "text": "남은 868,948주에 같은 가격의 매수청구권(풋옵션)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3i",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3e",
+              "text": "제3자배정 유상증자",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k3f",
+              "text": "는 기존 주주가 아닌 특정인에게 새 주식을 발행하는 것이고, ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k3g",
+              "text": "전환사채",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k3h",
+              "text": "는 나중에 주식으로 바꿀 수 있는 채권입니다. 둘 다 회사가 이사회 결의로 할 수 있어, 최대주주의 동의 없이도 새 주주를 들일 수 있습니다. 최대주주 이수만은 이 발행을 막아 달라는 가처분을 법원에 신청했고, 하이브와의 계약은 그 가처분 결정이 난 뒤 5영업일 안에 종결하도록 짜였습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3k",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3j",
+              "text": "가격 차이도 컸습니다. 카카오가 받기로 한 신주 발행가 91,000원은 규정에 따라 이사회 전날까지의 가중평균주가로 계산한 기준주가 88,510원에 2.8%를 얹은 값이었고, 전환사채의 전환가는 92,300원이었습니다. 하이브는 이틀 뒤 주당 12만 원을 냈으니, 카카오의 신주 가격보다 30% 넘게 비싼 값이었습니다. 하이브는 이와 함께 이수만과 특수관계인이 가진 해외 법인(DREAM MAKER Entertainment)과 에스엠브랜드마케팅 지분도 사기로 했습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3m",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3l",
+              "text": "하이브는 2월 22일 대금을 치르고 최대주주가 됐습니다. 공시를 보면 인수자금 4,228억 원 중 1,028억 원은 자기자금, 3,200억 원은 종속회사에서 빌린 돈이었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3o",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3n",
+              "text": "2. 하이브 공개매수: 12만 원에 1%도 모이지 않았다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3q",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3p",
+              "text": "하이브의 공개매수는 시장가격이 공개매수 가격을 넘어서면서 목표의 약 4%만 모였습니다. 하이브는 지분 계약 다음 날인 2월 10일 공개매수를 공고했습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k3r",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k3s",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3u",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3t",
+                      "text": "날짜",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3w",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3v",
+                      "text": "사건",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3x",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3y",
+                      "text": "2023-02-10",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k41",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k40",
+                      "text": "하이브 공개매수 공고: 주당 120,000원, 최대 5,951,826주 (발행주식의 25%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k42",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k44",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k43",
+                      "text": "2023-02-20",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k48",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k45",
+                      "text": "SM 이사회, 공개매수에 ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k46",
+                      "text": "반대",
+                      "marks": [
+                        "strong"
+                      ]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k47",
+                      "text": " 의견표명서 제출",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k49",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4a",
+                      "text": "2023-02-22",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4c",
+                      "text": "하이브, 이수만 지분 인수 종결 → 최대주주(14.8%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4e",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4f",
+                      "text": "2023-03-01",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4h",
+                      "text": "공개매수 기간 종료",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4j",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4k",
+                      "text": "2023-03-06",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4m",
+                      "text": "결과: 233,817주 응모, 전량 매수",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k4r",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4o",
+              "text": "공개매수를 받는 회사는 찬성·반대 의견을 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k4p",
+              "text": "의견표명서",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k4q",
+              "text": "로 공시할 수 있습니다. SM 이사회는 이 공개매수가 \"회사와 사전 협의 없이 최대주주와의 별도 합의에 따라 일방적으로 진행\"됐다며 반대했고, 사업 전략에 따라 기업가치가 공개매수 가격을 \"훨씬 상회\"할 것이라고 적었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k4t",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4s",
+              "text": "하이브의 가격 12만 원은 공고 전날 종가 98,500원보다 21.8% 높았습니다. 그런데 카카오 공개매수신고서에 적힌 3월 6일 종가는 130,100원으로, 하이브 가격보다 1만 원 넘게 높았습니다. 시장에서 더 비싸게 팔 수 있으니 응모가 들어오지 않은 것입니다. 하이브는 최대 25%를 원했지만 약 1%(0.98%)를 더하는 데 그쳤습니다. 목표 수량을 모두 샀다면 약 7,142억 원이 필요했지만, 실제로 쓴 돈은 약 281억 원이었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k4v",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4u",
+              "text": "3. 가처분과 카카오 공개매수: 신주 대신 15만 원",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k4x",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4w",
+              "text": "법원이 신주 발행을 막자, 카카오는 지분을 얻는 방법을 신주 인수에서 공개매수로 바꿨습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k4y",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k4z",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k51",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k50",
+                      "text": "날짜",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k53",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k52",
+                      "text": "사건",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k54",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k56",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k55",
+                      "text": "2023-03-03",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k58",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k57",
+                      "text": "서울동부지방법원, 이수만의 신청을 받아들여 SM의 카카오 대상 신주·전환사채 발행 금지 결정",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k59",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5a",
+                      "text": "2023-03-06",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5c",
+                      "text": "SM, 카카오와의 신주·전환사채 계약 해제 공시",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5e",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5f",
+                      "text": "2023-03-07",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5h",
+                      "text": "카카오·카카오엔터테인먼트 공개매수 공고: 주당 150,000원, 8,333,641주 (약 35%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5j",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5k",
+                      "text": "2023-03-13",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5p",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5m",
+                      "text": "하이브, SM 주식 보유목적을 \"경영권 영향\"에서 ",
+                      "marks": []
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k5n",
+                      "text": "\"단순투자\"",
+                      "marks": [
+                        "strong"
+                      ]
+                    },
+                    {
+                      "_type": "span",
+                      "_key": "k5o",
+                      "text": "로 바꿔 보고",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5q",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5r",
+                      "text": "2023-03-26",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5u",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5t",
+                      "text": "카카오 공개매수 기간 종료",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5w",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5v",
+              "text": "카카오는 신고서에서 공개매수를 하는 이유를 이렇게 설명했습니다. 2월 7일 SM과 사업협력계약을 맺고 그 일환으로 신주와 전환사채를 사기로 했는데, 법원이 발행을 막아 협력의 불확실성이 커졌으니 공개매수로 \"안정적 지분\"을 확보하겠다는 것입니다. 신주로 얻으려던 지분 약 9%가 막히자, 그보다 훨씬 큰 35%를 시장에서 사는 쪽으로 방향을 바꾼 셈입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5y",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5x",
+              "text": "카카오는 두 회사가 절반씩, 최대 1조 2,500억 원을 모두 자기자금으로 사겠다고 신고했습니다. 가격 15만 원은 공고 전날 종가 130,100원보다 15.3% 높았습니다. 목적란에는 \"M&A\"에 표시했습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k62",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5z",
+              "text": "공개매수 기간 중 하이브가 보유목적을 단순투자로 바꾼 것도 눈에 띕니다. ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k60",
+              "text": "보유목적",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k61",
+              "text": "은 5% 이상 주주가 경영에 영향을 주려는지 밝히는 항목입니다. 단순투자로 바꿨다는 것은 경영권 경쟁에서 물러난다는 뜻으로 읽을 수 있습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k64",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k63",
+              "text": "4. 결과: 하이브도 카카오에 주식을 팔았다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k66",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k65",
+              "text": "카카오 공개매수에는 목표의 두 배가 넘는 주식이 몰렸고, 그중에는 하이브의 주식도 있었습니다. 카카오는 응모한 18,880,227주 가운데 8,333,641주를 같은 비율(약 44%)로 나눠 샀습니다. 응모 주식 18,880,227주는 SM 의결권 있는 주식 전체(23,810,401주)의 약 79%에 해당합니다. 그만큼 많은 주식이 15만 원에 팔리기를 원했다는 뜻입니다. 하이브의 4월 3일 대량보유 보고서에는 3월 28일 \"공개매수청약\"으로 1,658,426주를 주당 15만 원에 팔았다고 적혀 있습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "image",
+          "_key": "k67",
+          "asset": {
+            "_ref": "media:kakao-hybe-sm-2023.ko.sm-share-flow-1905c1b9.png"
+          },
+          "alt": "이수만이 하이브에 SM 주식 14.8%를 주당 12만 원에 팔았다. 이후 하이브와 일반 주주가 카카오 공개매수에 응모해 카카오가 주당 15만 원에 833만 주를 샀고, 하이브는 그중 약 166만 주를 팔았다.",
+          "caption": "그림에 없는 하이브 공개매수(2월)에는 일반 주주 233,817주가 응모했습니다. 카카오 쪽은 카카오와 카카오엔터테인먼트가 절반씩 샀고, 하이브는 남은 2,098,811주(8.81%)를 단순투자 목적으로 보유했습니다."
+        },
+        {
+          "_type": "block",
+          "_key": "k69",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k68",
+              "text": "결과를 지분표로 정리하면 이렇습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k6a",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k6b",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6c",
+                      "text": "주주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6e",
+                      "text": "2월 초",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6g",
+                      "text": "하이브 공개매수 후 (3월 6일)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6i",
+                      "text": "카카오 공개매수 후 (3월 28일)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6k",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6m",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6l",
+                      "text": "이수만",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6n",
+                      "text": "4,392,368주 (18.4%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6p",
+                      "text": "868,948주 (3.6%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6r",
+                      "text": "868,948주 (하이브와 공동보유 3월 31일 해소)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6t",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6u",
+                      "text": "하이브",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6w",
+                      "text": "0",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6y",
+                      "text": "3,757,237주 (15.78%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k71",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k70",
+                      "text": "2,098,811주 (8.81%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k72",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k74",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k73",
+                      "text": "카카오·카카오엔터",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k76",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k75",
+                      "text": "(확인 안 함)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k78",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k77",
+                      "text": "1,167,400주 (4.90%, 3월 7일 기준)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7a",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k79",
+                      "text": "9,501,041주 (39.87%)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k7c",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7b",
+              "text": "몇 가지 읽을거리가 있습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k7h",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7d",
+              "text": "하이브는 아마 전부 응모했다.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7e",
+              "text": " 하이브가 보유한 3,757,237주에 안분비율 0.4414를 곱하면 약 1,658,438주로, 실제 매도 수량 1,658,426주와 거의 같습니다. 보유 주식 전부를 응모하고 안분된 만큼 팔린 것으로 보이지만, 이는 숫자를 맞춰 본 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7f",
+              "text": "추정",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7g",
+              "text": "입니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k7k",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7i",
+              "text": "하이브의 숫자.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7j",
+              "text": " 하이브는 주당 12만 원에 약 375만 주를 사서, 그중 약 166만 주를 15만 원에 팔았습니다. 판 주식만 놓고 단순 계산하면 주당 3만 원, 약 500억 원의 차익입니다(세금·비용 제외).",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k7n",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7l",
+              "text": "주총은 이사회 쪽으로.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7m",
+              "text": " 3월 31일 정기주주총회에서 SM 이사회가 추천한 후보들이 선임됐습니다. 하이브가 제안했던 이사 후보들은 \"취임의사 철회\"로 안건에서 빠졌습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k7p",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7o",
+              "text": "5. 경영권 분쟁을 공시로 따라가는 법",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k7r",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7q",
+              "text": "경영권 분쟁은 여러 회사가 각자 공시를 내기 때문에, 대상 회사 이름으로 모아 보는 것이 가장 빠릅니다. DART에서 \"에스엠\"으로 검색하면 SM이 낸 공시뿐 아니라 하이브·카카오·국민연금공단이 SM 주식에 대해 낸 공개매수신고서와 대량보유 보고서가 함께 나옵니다. 이번 사건에서는 다음 순서로 읽으면 흐름이 잡힙니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k7s",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k7t",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k7v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7u",
+                      "text": "순서",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7w",
+                      "text": "공시",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k7z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k7y",
+                      "text": "무엇을 보나",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k80",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k82",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k81",
+                      "text": "1",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k84",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k83",
+                      "text": "주요사항보고서(유상증자·전환사채)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k86",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k85",
+                      "text": "누구에게 몇 주를 얼마에 발행하나, 납입일",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k87",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k89",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k88",
+                      "text": "2",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8a",
+                      "text": "최대주주변경수반 주식양수도계약",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8c",
+                      "text": "가격, 수량, 종결 조건, 풋옵션 같은 부속 약정",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k8e",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k8g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8f",
+                      "text": "3",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8h",
+                      "text": "공개매수신고서·의견표명서",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8k",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8j",
+                      "text": "가격과 산정 근거, 대상 회사 이사회의 찬반",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k8l",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k8n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8m",
+                      "text": "4",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8p",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8o",
+                      "text": "소송등의판결ㆍ결정",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8r",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8q",
+                      "text": "가처분 결과와 그에 따른 계약 해제",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k8s",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k8u",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8t",
+                      "text": "5",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8w",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8v",
+                      "text": "대량보유상황보고서·최대주주변경",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k8y",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k8x",
+                      "text": "실제로 누가 몇 주를 갖게 됐나, 보유목적 변경",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k94",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k8z",
+              "text": "특히 대량보유 보고서의 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k90",
+              "text": "보유목적",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k91",
+              "text": "과 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k92",
+              "text": "변동사유",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k93",
+              "text": " 칸은 보도보다 정확한 기록입니다. 하이브가 경영권 경쟁에서 물러나고 카카오 공개매수에 응모했다는 사실도 결국 이 두 칸에서 확인됩니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k96",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k95",
+              "text": "정리",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k98",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k97",
+              "text": "2월 7일 카카오는 SM 신주·전환사채 인수 계약을, 2월 9일 하이브는 최대주주 지분 14.8% 인수 계약을 맺었습니다. 하이브는 이어 주당 12만 원 공개매수를 했지만 시장가격이 더 높아져 0.98%만 더했습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k9a",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k99",
+              "text": "3월 3일 법원이 카카오 대상 신주 발행을 막자, 카카오는 주당 15만 원 공개매수로 약 35%를 사들여 지분 약 40%의 최대주주가 됐습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k9c",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k9b",
+              "text": "하이브는 보유목적을 단순투자로 바꾸고 카카오 공개매수에 응모해 약 166만 주를 팔았습니다. 남은 지분은 8.81%입니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k9e",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k9d",
+              "text": "공시: 금융감독원 전자공시시스템(DART, 에스엠엔터테인먼트·하이브·카카오).",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    },
+    "taxonomies": {
+      "category": [
+        "deals"
+      ],
+      "tag": [
+        "m-a",
+        "dart",
+        "tender-offer",
+        "control-contest",
+        "sm-entertainment",
+        "kakao",
+        "hybe"
+      ]
+    },
+    "media": [
+      {
+        "placeholder": "media:kakao-hybe-sm-2023.ko.sm-share-flow-1905c1b9.png",
+        "file": "kakao-hybe-sm-2023.ko.sm-share-flow-1905c1b9.png",
+        "alt": "이수만이 하이브에 SM 주식 14.8%를 주당 12만 원에 팔았다. 이후 하이브와 일반 주주가 카카오 공개매수에 응모해 카카오가 주당 15만 원에 833만 주를 샀고, 하이브는 그중 약 166만 주를 팔았다.",
+        "width": 1360,
+        "height": 722,
+        "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAYAAAC8XK78AAADnElEQVR4AcRU3W8bRRD/zd6X7fPHGWI3gpI0KU2Q2ry0DQIhBVIhIcH/iOAFwV8AQsAL8EIxUFH60Lp2wajEjsFnO/66890xs44tN0pUVUrV1c3t7uzObz52ZlTygocCjziO4fs+BoMBz11N/X4fnU4HvV4f3e6MFwQBxuMxS5zfpw0Q4INmC9WHD/HHvXv4/ocfUan8ivv3H6Ber+P2zxV95rMhB83m+WlnJG2A4zjYuvI6dq5dxdtvvYmPPvwAe3vvYHf3BnZ2ruLW/nu4eeM6yqUS1tfWMByOMBqNIVEKwpBhZh+/JiSaZ1GSxEiSZHb5+K8NEIHJeIDx6IifoYv2YRP/tlsYHPU0L5gMF4JRFKFWr6FaraLyy2/wO/4xFDCdhmxApGk0HKLr+zg66iOOppoXR/Hi7nyhDQASViCHCUJ+ZwFvtloaUM7iOII802QygRiwubGBy5c3sXvzOvL5HITf7fXQ5XwxTQtCEpnHB020Wm2QMjSPFLHeUyLAXP1JeEbjAHmvqIWm06nmExFs24Y8lVAmk4GQ67pIpVKan8/lkOO9YAgFYQSvUIRpOQgZR3ga7MRPyV6Rgu2kGcjFhfIq3tjaxvaVLRSLK7DtDCw7jacNImJl5uJaufQyyuUVrL32Chw2Xg6IiCchno4/bQApBdO0YVpnEIeV6ElBnDIMwwQRLUg8lycjmvOUPlsWVcub816L8jt3fsfHn3yKL7/6Gt98+x1qtToODw91Tom+52qA4siuX1rH+7f2sb29xSV9DTY/R8TVME/FZzZAOuFPtyv47PMvuEk9QqPxtzhyKklnleRc496xuXGJ86uMixdfxerqhUVeaAMkVDHXt5Rbkztdo9HgUNW4JftcvzGXntSxlClgWRYDlbD/7h6y2SwnqqeVS5Y/bk/wZ3NGd6ttPPirg7vVFh4djDX/n/8Croi571oMajYBxDVKpEBECMIpdwaCYRiQMIKH1PpwNNI1X/AKyHLZOSmHTwDh+90eev0BLFOBEENRwmtDr6NpwGvFPNL3l39qvpl3yGKxCM/zUGSSmhfPiGEcx0Ymndb17xUKyLH3El6JgvCLbFQu53JDS3TUiAium4XjpCBNTHDmupZnbYB4KeGPohDElhfyLnc4l70Hhz/UoEoZy3KnrsueBdsE3LSFlZfyKK94mmQt/IyjYJ6A0QYQEUyudd0LpB+cIMNkVDx9WBz+kmfjLMplDHaQngD6HwAA//82BGg9AAAABklEQVQDAPXAL8FoCtHwAAAAAElFTkSuQmCC"
+      }
+    ],
+    "featuredImage": {
+      "file": "kakao-hybe-sm-2023.ko.cover-3e73dcff.jpg",
+      "alt": "카카오와 하이브의 SM엔터테인먼트 공개매수 경쟁 (2023): 공시로 본 7주 — 12만 원 vs 15만 원: 하이브와 카카오의 SM 공개매수 가격",
+      "width": 2400,
+      "height": 1260,
+      "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAYAAAC8XK78AAAEnUlEQVR4AZRUa09cVRRd587AUGZ42QFaa63GBKJteVShQACLgKWIpVCrtok1xkQ/+lOMn/xg00T7zVeaiA19QKm8KyAG02oLfWA1QKUlw5R53bnHtc/MFBpKk97cNefss/dea599zh1rc1GTFviLm7X/5RaD/FcOaP/Ot3T+rjaDgt3turDkkC4s7dBbyjqJdxIoP6K3CMo4lnGttFMXlnQQh7TkpPKFy0/O/CS/0aKe6FqAhjxac3QcmSZA26zR0joOrR1o+hOIM03D7XITLkaIz4aJYZwjccyhg2vkJZeiwRnzGEtbEzRgaVOAcTGYBZhk2iQCYQQZrGVOUseRYuKGzpPuQVpaOnnIssaXKJhr5BIOgSYHaGuCyXzpp7ZlnKAwDa5CUyjdbSEvJwt52T7kZmWa8ZkcHwo258LnzUC2LxNZPg/clo1wKACPxwVPehq25OchJ8uL3GwvthVuhuT483Ig8KS5DDfMo6kmnXBgwaFBONyZw13QQtFLz6Pmtd3Y31CFpvpKtL5Rjbeb69BCu7m+Am/uq0Td3lJUlBUj17cJBxr24t2DjWjfX4+6ylK0NdXi+JFWSMzr1WVobazBC9u3UpTs1BAtTU3RtqRdoDjLS7SS8z/+vI6e/hGc/rkXXWf70HXuEs72DuAMx6GRCfT0DeHCxUGMXP4NdjSK3r5hdHVfRHdPP4a5dubcLzj1XRf6GXtpaAw/dJ3HX9M3oMmt5SgMeIwshgUkWqEdGzBwEI/G8CAYxIOVIFbCK9hTUozy3cX4+IMOfHSsHZ1tjdha4Mdhjp99ehSHDzbhaGcL9tXsQW1VKWq560Z26r/FRcwv3EUgEEA8Jvw8amqIluZd0DxuC3I92RwQsuBouc28aFJtnKMdx42bs+gbGMWJb77H519+jfPc/fzdBUxdvYZT3/6EwdEJDHK30qmBkXEMDo9h8vcr0JIvEC7uNsHNIqgleqJtmTshRaSQdGpzMR3IEc3cvIXAcgBzc/MILi9j9u9/EA6HMT1zG4FAELdn72By6orxz80tmF2PT06ZXJBHuAQQ7pSOjBRPFMDJI2/SKRU+BJN1EjE7ikgkhMX7i7h3/x6LCCAWi5JCP4TE0oDJx8bPYwvQckmSOXn5O1D43E5UNX+CopJGVDQcx46iamT6/NhEbC+qgS+3AGW176G87n3srGhDRmYOXq0/hvxtRUmWjYd1BSiV2j4bxkJWgktIz/DC4Tlu3bELS4t3kJaRCeVyobLhQzz7YglcrnR4s/2w+M/o8MxtO8x4h0fAPpAjJa/UKndqbV0B4lBqNTC8soTZ66MYvXACY70nMX9rDP9Oj8KJLGOo+wuM936FUHABE30ncfXXHzF7bQB2LIKpy6exODcjdAZKrXKaheTPYwtI+tYNEX6S0WgEsWgYMTsGJ+6YnXKrZrT5qcndkESbMQ67JvMnYcMClFJQSj2Sa8dtc/sj0ShisRiiRCgUhtjyVUSkOK6tTVJKreNZ69+wgFSQUgkCpRJjat3tdsPr9cHny4JlrdIopUyIUuqJwiaIP6uZNJ7mjfOyhUIhhEIrpv1Pk7s29n8AAAD//19H2s8AAAAGSURBVAMAG2CsqKMSqO8AAAAASUVORK5CYII="
+    }
+  },
+  {
     "source": "content/posts/naver-poshmark-2022/ko.mdx",
     "slug": "naver-poshmark-2022",
     "locale": "ko",
