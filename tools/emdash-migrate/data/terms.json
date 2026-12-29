@@ -17,6 +17,13 @@
   ],
   "tag": [
     {
+      "slug": "cheil-industries",
+      "label": {
+        "ko": "제일모직",
+        "en": "Cheil Industries"
+      }
+    },
+    {
       "slug": "control-contest",
       "label": {
         "ko": "경영권분쟁",
@@ -80,6 +87,20 @@
       }
     },
     {
+      "slug": "merger",
+      "label": {
+        "ko": "합병",
+        "en": "merger"
+      }
+    },
+    {
+      "slug": "merger-ratio",
+      "label": {
+        "ko": "합병비율",
+        "en": "merger ratio"
+      }
+    },
+    {
       "slug": "minority-investment",
       "label": {
         "ko": "소수지분투자",
@@ -119,6 +140,13 @@
       "label": {
         "ko": "역삼각합병",
         "en": "reverse triangular merger"
+      }
+    },
+    {
+      "slug": "samsung-c-t",
+      "label": {
+        "ko": "삼성물산",
+        "en": "Samsung C&T"
       }
     },
     {

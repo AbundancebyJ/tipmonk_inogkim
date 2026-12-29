@@ -2437,6 +2437,1941 @@
     }
   },
   {
+    "source": "content/posts/merger-ratio-basics/ko.mdx",
+    "slug": "merger-ratio-basics",
+    "locale": "ko",
+    "translationOf": null,
+    "originalStatus": "draft",
+    "date": "2026-12-29",
+    "publishedAt": null,
+    "data": {
+      "title": "합병비율과 기준주가: 상장사 합병가액은 어떻게 정해지나",
+      "excerpt": "상장사끼리 합병할 때 합병비율이 협상이 아니라 법에서 정한 기준주가 공식으로 정해지는 과정을, 2015년 제일모직·삼성물산 합병 주요사항보고서의 실제 숫자로 따라가며 정리합니다.",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k0",
+              "text": "2015년 5월, 제일모직과 삼성물산이 합병하기로 하면서 삼성물산 주식 1주는 제일모직 주식 0.3500885주로 바뀌게 됐습니다. 이 소수점 일곱 자리 숫자는 두 회사가 협상해서 정한 값이 아닙니다. 법에서 정한 공식에 지난 한 달의 주가를 넣어 계산한 값입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "text": "한 줄 요약",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "text": "상장사끼리 합병하면 각 회사의 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k5",
+              "text": "합병가액",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k6",
+              "text": "은 이사회 결의 전날을 기준으로 한 최근 1개월·1주일 평균주가와 최근일 종가를 평균한 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7",
+              "text": "기준주가",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k8",
+              "text": "로 정하고, 두 합병가액의 비가 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k9",
+              "text": "합병비율",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "ka",
+              "text": "이 됩니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kd",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kc",
+              "text": "1. 합병비율이란: 사라지는 회사 1주에 존속회사 주식 몇 주",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kl",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ke",
+              "text": "합병비율은 합병으로 사라지는 회사의 주식 1주를 남는 회사의 주식 몇 주로 바꿔 주는지를 나타냅니다. 합병에서 남는 회사를 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "kf",
+              "text": "존속회사",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "kg",
+              "text": "(합병회사), 사라지는 회사를 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "kh",
+              "text": "소멸회사",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "ki",
+              "text": "(피합병회사)라고 합니다. 존속회사는 소멸회사 주주에게 새 주식, 즉 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "kj",
+              "text": "합병신주",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "kk",
+              "text": "를 발행해 줍니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kn",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "km",
+              "text": "제일모직·삼성물산 합병에서는 이름과 달리 제일모직이 존속회사였습니다. 삼성물산은 2015년 9월 1일 합병기일에 사라지고, 삼성물산 주주는 1주당 제일모직 주식 0.3500885주를 받았습니다. 합병 뒤 존속회사는 상호를 삼성물산으로 바꿨기 때문에, 지금 DART에서는 두 회사가 모두 \"삼성물산\"으로 검색됩니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "image",
+          "_key": "ko",
+          "asset": {
+            "_ref": "media:merger-ratio-basics.ko.merger-ratio-21d28050.png"
+          },
+          "alt": "삼성물산이 제일모직에 흡수합병되어 사라지고, 제일모직은 삼성물산 주주에게 1주당 0.35주의 합병신주를 발행한다. 비율은 두 회사의 기준주가 55,767원과 159,294원의 비다.",
+          "caption": "합병비율 0.3500885 = 삼성물산 기준주가 55,767원 ÷ 제일모직 기준주가 159,294원"
+        },
+        {
+          "_type": "block",
+          "_key": "kq",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kp",
+              "text": "2. 상장사의 합병가액은 기준주가로 정한다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "ks",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kr",
+              "text": "두 회사가 모두 상장사라면 합병가액은 주가로 계산하고, 그 계산법은 자본시장법 시행령에 정해져 있습니다. 주요사항보고서는 시행령 제176조의5 제1항 제1호에 따라 이렇게 계산했다고 적었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kw",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kt",
+              "text": "이사회 결의일 전날(2015년 5월 25일)을 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "ku",
+              "text": "기산일",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "kv",
+              "text": "로 잡습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k14",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "kx",
+              "text": "기산일부터 거슬러 올라가 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "ky",
+              "text": "최근 1개월 거래량 가중평균종가",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "kz",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k10",
+              "text": "최근 1주일 거래량 가중평균종가",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k11",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k12",
+              "text": "최근일 종가",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k13",
+              "text": "를 구합니다. 가중평균은 매일 종가에 거래량을 곱해 더한 뒤 전체 거래량으로 나눈 값입니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k18",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k15",
+              "text": "세 값을 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k16",
+              "text": "산술평균",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k17",
+              "text": "한 것이 기준주가이고, 이것이 1주당 합병가액이 됩니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "table",
+          "_key": "k19",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k1a",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1b",
+                      "text": "구분",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1d",
+                      "text": "제일모직 (존속회사)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1f",
+                      "text": "삼성물산 (소멸회사)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k1h",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1i",
+                      "text": "A. 1개월 가중평균종가 (04-26~05-25)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1k",
+                      "text": "153,704원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1m",
+                      "text": "56,953원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k1o",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1p",
+                      "text": "B. 1주일 가중평균종가 (05-19~05-25)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1r",
+                      "text": "160,678원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1u",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1t",
+                      "text": "55,047원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k1v",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1w",
+                      "text": "C. 최근일 종가 (05-22)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1y",
+                      "text": "163,500원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k21",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k20",
+                      "text": "55,300원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k22",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k24",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k23",
+                      "text": "기준주가 = (A+B+C) ÷ 3",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k26",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k25",
+                      "text": "159,294원",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k28",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k27",
+                      "text": "55,767원",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k29",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2a",
+                      "text": "합병비율",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2c",
+                      "text": "1",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2e",
+                      "text": "0.3500885",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k2h",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2g",
+              "text": "가중평균이 무엇인지 보고서의 산출내역으로 보면 이렇습니다. 제일모직의 5월 22일 종가는 163,500원, 거래량은 271,203주였고, 1주일 평균에는 이날 거래대금 약 443억 원이 그대로 들어갑니다. 거래가 많았던 날의 가격이 평균에 더 크게 반영되는 셈입니다. 보고서에는 1개월치 일별 종가와 거래량이 모두 실려 있어서, 누구나 계산을 다시 해 볼 수 있습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k2l",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2i",
+              "text": "이 공식이 재는 것은 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k2j",
+              "text": "시장가격",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k2k",
+              "text": "이지 회사가 가진 자산이나 앞으로 벌 이익이 아닙니다. 그래서 두 회사의 주가가 각자의 가치를 제대로 반영하고 있느냐에 따라, 같은 공식으로 나온 비율을 두고도 공정하다는 평가와 불리하다는 평가가 엇갈릴 수 있습니다. 외부평가기관도 이 합병에서는 \"비율이 법령의 산정방법대로 계산됐는지\"를 검토했다고 적었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k2n",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2m",
+              "text": "계열회사끼리 합병할 때는 이렇게 구한 값에서 10% 범위 안에서 할인하거나 할증할 수 있습니다. 이 합병에서는 그 조정을 하지 않았다고 보고서에 적혀 있습니다. 반대로 비상장 회사가 끼면 주가가 없으니 자산가치와 수익가치로 따로 계산합니다. 보고서의 합병가액 표에 \"자산가치·수익가치\" 칸이 있지만 이 합병에서는 비어 있는 이유입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k2p",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2o",
+              "text": "우선주는 따로 평가했습니다. 존속회사인 제일모직에는 우선주가 없어서, 외부평가기관(삼정회계법인)이 삼성물산 우선주의 합병비율을 평가했고 결과는 보통주와 같은 1 : 0.3500885였습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k2r",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2q",
+              "text": "3. 계산 기간이 숫자를 바꾼다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k2t",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2s",
+              "text": "공식은 정해져 있지만, 어느 날 이사회를 여느냐에 따라 합병비율은 달라집니다. 기준주가에 들어가는 세 값만 따로 써서 비율을 내 보면 차이가 꽤 납니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k2u",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k2v",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2w",
+                      "text": "무엇으로 계산하나",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2y",
+                      "text": "삼성물산",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k31",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k30",
+                      "text": "제일모직",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k33",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k32",
+                      "text": "비율 (계산)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k34",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k36",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k35",
+                      "text": "최근일 종가만",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k38",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k37",
+                      "text": "55,300원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3a",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k39",
+                      "text": "163,500원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3b",
+                      "text": "0.3382",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3d",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3e",
+                      "text": "1주일 가중평균만",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3g",
+                      "text": "55,047원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3i",
+                      "text": "160,678원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3k",
+                      "text": "0.3426",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3m",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3n",
+                      "text": "1개월 가중평균만",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3p",
+                      "text": "56,953원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3r",
+                      "text": "153,704원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3u",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3t",
+                      "text": "0.3705",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3v",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3w",
+                      "text": "실제 공식 (세 값의 평균)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3y",
+                      "text": "55,767원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k41",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k40",
+                      "text": "159,294원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k43",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k42",
+                      "text": "0.3501",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k45",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k44",
+              "text": "1개월 평균만 썼다면 비율은 0.37로, 실제보다 약 6% 높았을 것입니다. 이 기간에 제일모직 주가는 오르고 삼성물산 주가는 내려서, 최근 값일수록 삼성물산 주주에게 불리한 비율이 나왔습니다. 위 표의 앞 세 줄은 공시 숫자로 계산해 본 가상의 비율이고 실제로 쓰인 값은 아닙니다. 다만 공식이 정해져 있어도, 이사회 날짜를 언제로 잡느냐가 결과에 영향을 준다는 점은 분명합니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k47",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k46",
+              "text": "4. 비율에 반대하면: 주주총회와 주식매수청구권",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k49",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k48",
+              "text": "합병비율이 마음에 들지 않는 주주가 할 수 있는 일은 두 가지입니다. 주주총회에서 반대표를 던지거나, 회사에 자기 주식을 사 달라고 청구하는 것입니다. 이 합병의 일정은 이랬습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k4a",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k4b",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4c",
+                      "text": "날짜",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4e",
+                      "text": "단계",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4g",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4h",
+                      "text": "2015-05-26",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4k",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4j",
+                      "text": "이사회 결의, 합병계약 체결, 주요사항보고서 제출",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4l",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4m",
+                      "text": "2015-07-02 ~ 07-16",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4p",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4o",
+                      "text": "합병 반대 의사 통지 접수",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4q",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4r",
+                      "text": "2015-07-17",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4u",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4t",
+                      "text": "임시주주총회: 삼성물산·제일모직 모두 합병계약 승인",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4v",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4w",
+                      "text": "2015-07-17 ~ 08-06",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4y",
+                      "text": "주식매수청구권 행사 기간",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k50",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k52",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k51",
+                      "text": "2015-09-01",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k54",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k53",
+                      "text": "합병기일",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k59",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k55",
+              "text": "주식매수청구권",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k56",
+              "text": "은 합병에 반대한 주주가 회사에 정해진 가격으로 주식을 사 달라고 요구할 수 있는 권리입니다. 이 가격도 공식이 있습니다. 기준주가와 비슷하지만, 최근일 종가 대신 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k57",
+              "text": "최근 2개월 가중평균",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k58",
+              "text": "을 넣어 2개월·1개월·1주일 평균을 산술평균합니다. 삼성물산 보통주는 57,234원, 제일모직은 156,493원이었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5b",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5a",
+              "text": "매수 예정가격이 기준주가와 다르다는 점도 눈여겨볼 만합니다. 삼성물산의 경우 합병가액은 55,767원인데 매수 예정가격은 57,234원으로 약 1,500원 높았습니다. 2개월 평균(59,703원)이 들어가면서, 주가가 더 높았던 3~4월의 가격이 반영됐기 때문입니다. 회사가 제시한 가격에 주주가 동의하지 않으면 법원에 가격 결정을 청구할 수 있다고 보고서에 적혀 있습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5d",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5c",
+              "text": "결과는 대조적이었습니다. 삼성물산에서는 11,710,730주에 대해 매수청구가 들어와 회사가 약 6,703억 원을 내줘야 했습니다. 제일모직에서는 단 1주였습니다. 삼성물산의 매수대금 지급 예정일은 8월 27일, 제일모직은 9월 4일이었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5f",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5e",
+              "text": "5. 합병 공시 읽는 순서",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k5j",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k5g",
+              "text": "상장사 합병은 존속회사와 소멸회사가 각각 같은 내용의 공시를 냅니다. 합병으로 새 주식을 발행하는 존속회사는 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k5h",
+              "text": "증권신고서(합병)",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k5i",
+              "text": "도 냅니다. 제일모직도 이사회 당일 주요사항보고서와 함께 증권신고서를 제출했고, 여기에는 합병의 위험요소와 합병 후 회사의 모습이 더 자세히 실립니다. 다음 순서로 보면 숫자의 출처가 보입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k5k",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k5l",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5m",
+                      "text": "순서",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5p",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5o",
+                      "text": "공시",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5r",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5q",
+                      "text": "무엇을 보나",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5s",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5u",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5t",
+                      "text": "1",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5w",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5v",
+                      "text": "주요사항보고서(합병결정) 제1절",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5y",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5x",
+                      "text": "누가 존속하고 누가 소멸하나, 일정",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5z",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k61",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k60",
+                      "text": "2",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k63",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k62",
+                      "text": "같은 보고서 제4절 \"합병 비율 및 산출근거\"",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k65",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k64",
+                      "text": "기준주가의 세 값, 할인·할증 여부, 합병비율",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k66",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k68",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k67",
+                      "text": "3",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6a",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k69",
+                      "text": "같은 보고서의 외부평가 의견",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6b",
+                      "text": "우선주·비상장사 평가, 공식대로 계산했는지",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6d",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6e",
+                      "text": "4",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6g",
+                      "text": "주식매수청구권 항목",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6i",
+                      "text": "매수 예정가격과 산정 기간, 청구 기간",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6k",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6m",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6l",
+                      "text": "5",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6n",
+                      "text": "주주총회 결과, 매수청구 결과 안내공시",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6p",
+                      "text": "승인 여부, 실제로 청구된 주식 수와 금액",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6s",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6r",
+              "text": "정리",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6u",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6t",
+              "text": "합병비율은 소멸회사 1주에 존속회사 주식 몇 주를 주는지이고, 두 회사의 1주당 합병가액의 비로 정해집니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k6w",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6v",
+              "text": "상장사끼리의 합병가액은 이사회 결의 전날 기준 1개월·1주일 가중평균종가와 최근일 종가를 평균한 기준주가입니다. 제일모직 159,294원, 삼성물산 55,767원에서 1 : 0.3500885가 나왔습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k6y",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6x",
+              "text": "공식이 정해져 있어도 계산 기간에 따라 비율이 달라지고, 반대하는 주주는 주식매수청구권을 쓸 수 있습니다. 삼성물산에서는 약 1,171만 주가 청구됐습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k7i",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k70",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20150526000677",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k73",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20150526000622",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k76",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20150717800522",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k79",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20150717800543",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k7c",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20150807800016",
+              "blank": true
+            },
+            {
+              "_type": "link",
+              "_key": "k7f",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20150807800014",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6z",
+              "text": "공시: 금융감독원 전자공시시스템(DART). ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k71",
+              "text": "제일모직 주요사항보고서(합병결정) (2015-05-26)",
+              "marks": [
+                "k70"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k72",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k74",
+              "text": "삼성물산 주요사항보고서(합병결정) (2015-05-26)",
+              "marks": [
+                "k73"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k75",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k77",
+              "text": "삼성물산 임시주주총회결과 (2015-07-17)",
+              "marks": [
+                "k76"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k78",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7a",
+              "text": "제일모직 임시주주총회결과 (2015-07-17)",
+              "marks": [
+                "k79"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7b",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7d",
+              "text": "삼성물산 주식매수청구권 행사결과 (2015-08-07)",
+              "marks": [
+                "k7c"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7e",
+              "text": ", ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7g",
+              "text": "제일모직 주식매수청구권 행사결과 (2015-08-07)",
+              "marks": [
+                "k7f"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k7h",
+              "text": ".",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    },
+    "taxonomies": {
+      "category": [
+        "concepts"
+      ],
+      "tag": [
+        "m-a",
+        "dart",
+        "merger",
+        "merger-ratio",
+        "samsung-c-t",
+        "cheil-industries"
+      ]
+    },
+    "media": [
+      {
+        "placeholder": "media:merger-ratio-basics.ko.merger-ratio-21d28050.png",
+        "file": "merger-ratio-basics.ko.merger-ratio-21d28050.png",
+        "alt": "삼성물산이 제일모직에 흡수합병되어 사라지고, 제일모직은 삼성물산 주주에게 1주당 0.35주의 합병신주를 발행한다. 비율은 두 회사의 기준주가 55,767원과 159,294원의 비다.",
+        "width": 1360,
+        "height": 778,
+        "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAYAAAA6yNxSAAADcElEQVR4AcSV328bRRDHP+e788VOYidO7CKc4DzQRn2gEtCgxnHoIwIUwQMSCPUNKP8aaeClAZQ0oFIE4oGUNiB+SE0KEgLyy0784+K7+O7M7NoJIJFIlep2dd/dvZndne/NzM7F2o+5xZAWRRHVapX9/X1BlVarRb1ep1Kp4Lounu/rUclqtZp+9zyPZrNJTa3b29Nz+RY57cEeTUAZ/Orrb1hc/IT5awtsbNzn5s1bXFv4iBsrn3N/41furn3Pd3fu8sH8Aqvf3mZ19TbLN1ZYXv6MpaUV7t1bR33Ig5kHTcBxHF55+SWuXHmbq++9w+TkOebmXuX9q+/y+mtznD8/SXH6EpdfnNX6UqlIsTjNTLHI7GyRt958gwsXnsE0TVRTngjDNsEJiKK2WqahCURRiO+Jq72GjB14Mlfwu2MQHKIOVrsiHbIajUYDt+FSkRAc6ZS+XAvYEZTrAf+H3WpA0w/V0o4H1OaoHdIWIlvbWyx+/Cnz8x/yxa0vaXpNojAQhIRhRBCEgoA9MWrbNkbMYPOvTS1TOt8/pH4QSDjA9wOWl5ZYvH5dj5ub23IGBJGgY79DQFPpdpnhYaamLlIqzfD8c88SFyNKFclXq6RTUEay2SzpdJrsaJZCoYDn+ToRd3bLtIJAbdEhmSldZuqFaS5OXSKTGdHyf3c6BGCAxKUtRgzDYCidYiQzRKLPQbV2u60PGxjoZ3Bw4FTkn3yCwaSD2wxp+pEca+MkUsTsBOIcDrwQV2B10qXjAZU8fckUif40SUEqnSE9NEL/gJAQuZLZ8T4MQ4gqRqfAMAxywzbjOZuxrM34mTgpx6eQ6yOftciPWhRElnA6DLoegFgsJjBPhGEYp5j9r8qUvOiLmxwhRsTa2h1+/GGNP//4nbgVO97wz+xY1JtJLjdKIpEQL8JPP/+CKnLK0iMhUN7bZyyfZ2KiwJlcjonCU6RSKWW/kwN69hC7QEp588CVW9FBbiQt168l4aWLtk5qZbInHoikniSS/Wxt77K+/hs75Qqu67GzWxECFo6TRK3pGQF1sIK6Xabct8PDAPegqd2uZEp3hJ54QGeaWBgfG+Pc2bPyb3laitAwQ+k0lmWJRp7u76AnBEzTQuWBgtR3bPlJJZz4sSyU0h4zTWEhOaH7h9wpN1tSwk+EZYuTDG31bwAAAP//oLkPPQAAAAZJREFUAwDF3C7DeggjKAAAAABJRU5ErkJggg=="
+      }
+    ],
+    "featuredImage": {
+      "file": "merger-ratio-basics.ko.cover-56a83139.jpg",
+      "alt": "합병비율과 기준주가: 상장사 합병가액은 어떻게 정해지나 — 1 : 0.35: 삼성물산 1주당 제일모직 주식 (2015)",
+      "width": 2400,
+      "height": 1260,
+      "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAYAAAC8XK78AAAD2UlEQVR4AYxVXW9UVRRd+/bOtEzHltIZW8n0ResH8lUlwcQHSSw1EBBppfpiYnwz8U8ZTXjRB2ITjGJqoqlibCJKQjSGkjbwQJh+QMrc+bj3bNY+d24hw7T0Ztacs/fZe6117jmdBsOvnFRD6dUpLR045VF+/bSWDp7R8qGzHs8f/kBHjpzXkaPTOjoxQ1xI8casjhomOE4wd3RGR45ME+fVerJ+4yqRs9zm91rUM90AUNijytE5m6Zg7HOMVBOoOijXU2QxR0fYuovha1jnrI45tjJHXnIJA84oRx7GSjBAoN6AX2IxDfhmxiQC4QVZrDYnqWsLBoGgr7eX6EPYE8BMZms2V+shF9hnsBiMlaAXfkxZwU46gvMJfkGtgSKwMQNj9WBt2wQoIAHb/QZA7nTNC1gf62FjBsae20TYo9S0OIBT1ikcCxzJ1RZJrnSqCV8v86WhAVReKKO8bxClvQMYGujnvIi+0BGK4p4QY1zfy/xIeQiDxQJK+wboiv0JjRmXcXruxGspdUEE9rpAEbDAYDt1aueZMKQdNp88cRwfn5vC55/OYPbsu/jkw1P44rML+OjcJPOTePPQy5g+fQLvvfMWzky+jfEXK5h9fwr2KN+AaTjjpI62dcDNGmiADq2IlwgePA7v2gyYkRhXF69hfuEP/Di/gK++mcO3c1dw+cov+PLiJXz3/c9c/xu/s+bqn9dw+adfsfjXdcz9MI8kaXIT5KAwyAluxjSUOsq5UjeAeJ/84m6ZcOaU7pRNdgTWtLS0gn//u4ml5dvoy+cRiOAG40KhF3er95DPhfj/5jJqUYRWq4UCL+fKyh1Yr3F4LnKm3M5rgcdh2gEj2GQLtkAoLwkI//rouFGPsL6+ho2NdayuVnGf4/2NDdRrNaytMb+e5lerVUTRQ2pz5xT1HMZDgLxbOn7jQGoAHY+0YxvbaLaaqNfr6MkXEO4ZRitOUK4cRi7fy/EgSvtfQ0+ugDhuETE6hbDN09WA2kXp1kAzcdxAq1lDwD/BykvHUBk/jrHxYxgdO4DB4f3YEsbunqcMiFCl3dtpJAxD9IhD3HiAfD7E9YWvcXd5Ef/8dhE3Fi/hQfUWcrlcu5svnBt5kkPkMXdW9JQBWxB5XGgEGWzXBl5tY+fFTnjWDkls561wFBRJe63HuDKIpPkszsauBrLFzrHRaGBzcxN1jhHvQ60Wwe5Fs9mEweZW09m3U7ytARGBiOzUu6s1EdmRZ1sDGbtISiCSjlk+5H3o7y+iWHzOX8gsLyJ+KiI7Cvsifj3TAGu6fhL+n4j4wxNFNTj+qnUt2kXyEQAAAP//PoabIwAAAAZJREFUAwCqH6aoo55G9wAAAABJRU5ErkJggg=="
+    }
+  },
+  {
     "source": "content/posts/naver-poshmark-2022/ko.mdx",
     "slug": "naver-poshmark-2022",
     "locale": "ko",
