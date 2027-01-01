@@ -1,5 +1,1947 @@
 [
   {
+    "source": "content/posts/doosan-bobcat-robotics-2024/ko.mdx",
+    "slug": "doosan-bobcat-robotics-2024",
+    "locale": "ko",
+    "translationOf": null,
+    "originalStatus": "draft",
+    "date": "2027-01-01",
+    "publishedAt": null,
+    "data": {
+      "title": "두산밥캣·두산로보틱스 합병 추진과 철회 (2024): 비율 논란을 공시로 읽기",
+      "excerpt": "2024년 두산그룹이 두산밥캣을 두산로보틱스 아래로 옮기려던 분할합병과 포괄적 주식교환을, 7월 발표부터 8월 주식교환 철회, 10월 비율 수정, 12월 분할합병 철회까지 DART 공시의 숫자로 따라갑니다.",
+      "content": [
+        {
+          "_type": "block",
+          "_key": "k1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k0",
+              "text": "2024년 7월 11일, 두산그룹은 북미·유럽에서 건설장비를 파는 두산밥캣을 두산로보틱스 아래로 옮기겠다고 발표했습니다. 두산밥캣 주식 1주를 두산로보틱스 주식 0.63주로 바꾸는 계획이었습니다. 다섯 달 뒤 계획은 전부 철회됐고, 그 사이 공시에는 비율이 한 번 크게 바뀐 기록이 남았습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2",
+              "text": "한 줄 요약",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k9",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4",
+              "text": "두산은 에너빌리티의 투자부문을 떼어 로보틱스에 합치는 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k5",
+              "text": "분할합병",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k6",
+              "text": "과, 밥캣 소액주주 주식을 로보틱스 주식으로 바꾸는 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k7",
+              "text": "포괄적 주식교환",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k8",
+              "text": "을 동시에 추진했습니다. 밥캣 주주에게 불리하다는 비판 속에 8월 주식교환을 먼저 접었고, 10월 비율을 고친 분할합병도 12월 주가 급락으로 철회했습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "kb",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ka",
+              "text": "계획과 결과 요약",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "kc",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "kd",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kf",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ke",
+                      "text": "항목",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kh",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kg",
+                      "text": "내용",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "ki",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kk",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kj",
+                      "text": "당사회사",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "km",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kl",
+                      "text": "두산에너빌리티, 두산로보틱스, 두산밥캣 (모두 (주)두산 계열)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kn",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kp",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ko",
+                      "text": "① 분할합병",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kr",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kq",
+                      "text": "에너빌리티 투자사업부문 분할 → 로보틱스가 흡수합병. 에너빌리티 주주가 로보틱스 신주를 받음",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "ks",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "ku",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kt",
+                      "text": "② 주식교환",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "kw",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "kv",
+                      "text": "밥캣 주주 1주당 로보틱스 0.6317462주, 밥캣 상장폐지 예정",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "kx",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "kz",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "ky",
+                      "text": "기준주가 (7월)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k11",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k10",
+                      "text": "로보틱스 80,114원, 밥캣 50,612원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k12",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k14",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k13",
+                      "text": "분할합병비율",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k16",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k15",
+                      "text": "7월 1 : 0.0315651 → 10월 1 : 0.0432962",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k17",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k19",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k18",
+                      "text": "매수예정가격",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1a",
+                      "text": "로보틱스 80,472원, 에너빌리티 20,890원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k1c",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k1e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1d",
+                      "text": "결과",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k1g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k1f",
+                      "text": "주식교환 2024-08-29 철회, 분할합병 2024-12-10 철회",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k1i",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1h",
+              "text": "관련 공시",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k1l",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1j",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240711000265",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1k",
+              "text": "DART · 두산로보틱스 주요사항보고서(회사합병결정) (2024-07-11)",
+              "marks": [
+                "k1j"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1o",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1m",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240711000269",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1n",
+              "text": "DART · 두산로보틱스 주요사항보고서(주식교환결정) (2024-07-11)",
+              "marks": [
+                "k1m"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1r",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1p",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240829800429",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1q",
+              "text": "DART · 두산밥캣 포괄적 주식교환 계약 해제 (2024-08-29)",
+              "marks": [
+                "k1p"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1u",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1s",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240829001379",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1t",
+              "text": "DART · 두산로보틱스 철회신고서: 주식교환 (2024-08-29)",
+              "marks": [
+                "k1s"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k1x",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1v",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241021000160",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1w",
+              "text": "DART · 두산로보틱스 [기재정정] 회사합병결정: 비율 변경 (2024-10-21)",
+              "marks": [
+                "k1v"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k20",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "k1y",
+              "href": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241210000324",
+              "blank": true
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k1z",
+              "text": "DART · 두산로보틱스 철회신고서: 분할합병 (2024-12-10)",
+              "marks": [
+                "k1y"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k22",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k21",
+              "text": "1. 구조: 분할합병과 주식교환을 한꺼번에",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k24",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k23",
+              "text": "처음 계획은 두 단계를 한 번에 밟아 두산밥캣을 두산로보틱스의 100% 자회사로 만드는 것이었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k29",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k25",
+              "text": "분할합병",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k26",
+              "text": ": 두산에너빌리티에서 두산밥캣 주식을 가진 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k27",
+              "text": "투자사업부문",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k28",
+              "text": "을 떼어 내, 그 부분을 두산로보틱스가 흡수합병합니다. 에너빌리티 주주는 갖고 있던 주식 비율대로 로보틱스 신주를 받습니다. 이로써 밥캣의 최대주주가 에너빌리티에서 로보틱스로 바뀝니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k2e",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2a",
+              "text": "포괄적 주식교환",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k2b",
+              "text": ": 남은 밥캣 주주의 주식을 모두 로보틱스에 넘기고, 그 대가로 로보틱스 신주를 줍니다. ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k2c",
+              "text": "포괄적 주식교환",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k2d",
+              "text": "은 한 회사의 주식을 전부 다른 회사 주식으로 바꿔 100% 자회사로 만드는 방법입니다. 끝나면 밥캣은 상장폐지됩니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k2g",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2f",
+              "text": "세 회사 모두 (주)두산의 계열사여서, 보고서는 \"실질적인 경영권 변동은 없다\"고 적었습니다. (주)두산은 로보틱스 지분 68.19%, 에너빌리티 지분 30.39%를 갖고 있었습니다. 처음 일정은 9월 25일 임시주총, 10월 29일 분할합병기일, 11월 25일 신주 상장이었습니다. 발표대로라면 석 달 반 만에 끝날 계획이었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "image",
+          "_key": "k2h",
+          "asset": {
+            "_ref": "media:doosan-bobcat-robotics-2024.ko.doosan-plan-76934068.png"
+          },
+          "alt": "두산에너빌리티의 투자사업부문이 분할되어 두산로보틱스에 합병되고, 두산밥캣 주주는 1주당 0.63주의 로보틱스 주식을 받아 밥캣이 로보틱스의 100% 자회사가 되는 계획. 주식교환은 8월, 분할합병은 12월에 철회됐다.",
+          "caption": "두 단계 모두 철회되어, 실제로는 아무것도 바뀌지 않았습니다."
+        },
+        {
+          "_type": "block",
+          "_key": "k2j",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2i",
+              "text": "2. 주식교환 비율: 기준주가 공식이 만든 0.63",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k2l",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k2k",
+              "text": "밥캣과 로보틱스의 교환비율은 상장사 합병과 같은 기준주가 공식으로 계산됐습니다. 두 회사 모두 상장사라서 이사회 전날(7월 10일)을 기산일로 1개월·1주일 가중평균종가와 최근일 종가를 평균했습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k2m",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k2n",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2p",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2o",
+                      "text": "구분",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2r",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2q",
+                      "text": "두산로보틱스 (완전모회사)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2t",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2s",
+                      "text": "두산밥캣 (완전자회사)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k2u",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k2w",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2v",
+                      "text": "1개월 가중평균종가",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k2y",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2x",
+                      "text": "82,859원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k30",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k2z",
+                      "text": "50,543원 (배당락 후 06-27부터)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k31",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k33",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k32",
+                      "text": "1주일 가중평균종가",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k35",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k34",
+                      "text": "77,482원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k37",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k36",
+                      "text": "50,292원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k38",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3a",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k39",
+                      "text": "최근일 종가 (07-10)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3b",
+                      "text": "80,000원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3d",
+                      "text": "51,000원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3f",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3h",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3g",
+                      "text": "기준주가 (교환가액)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3i",
+                      "text": "80,114원",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3k",
+                      "text": "50,612원",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k3m",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k3o",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3n",
+                      "text": "교환비율",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3p",
+                      "text": "1",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k3s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k3r",
+                      "text": "0.6317462",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3w",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3t",
+              "text": "계열사 간 거래라 10% 범위에서 할인·할증을 할 수 있었지만, 두 회사는 적용하지 않기로 했습니다. 상장사끼리의 주식교환이라 외부평가도 의무가 아니었습니다. 7월 10일 종가로 따지면 밥캣 100주(510만 원어치)가 로보틱스 약 63.17주(약 505만 원어치)로 바뀌는 셈이어서, 시장가격으로는 거의 같은 값입니다. 공식은 법대로였지만 결과를 두고 비판이 컸습니다. 같은 보고서에 적힌 로보틱스의 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k3u",
+              "text": "자산가치",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k3v",
+              "text": "는 1주당 6,737원으로 기준주가의 10분의 1도 되지 않았습니다. 주가만으로 비율을 정하면, 시장이 높게 평가한 회사의 주주가 유리해진다는 점이 그대로 드러난 셈입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k3y",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3x",
+              "text": "3. 8월: 주식교환을 먼저 접다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k42",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k3z",
+              "text": "주식교환은 발표 7주 만인 8월 29일 철회됐습니다. 두산밥캣과 두산로보틱스는 같은 날 계약을 서면 합의로 해제했고, 로보틱스는 주식교환 증권신고서에 대해 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k40",
+              "text": "철회신고서",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k41",
+              "text": "를 냈습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k43",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k44",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k46",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k45",
+                      "text": "날짜",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k48",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k47",
+                      "text": "단계",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k49",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4a",
+                      "text": "2024-07-11",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4c",
+                      "text": "이사회 결의, 분할합병·주식교환 발표",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4e",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4f",
+                      "text": "2024-07-15",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4h",
+                      "text": "증권신고서(합병·주식교환) 제출",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4j",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4k",
+                      "text": "2024-08-06, 08-16",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4m",
+                      "text": "증권신고서 기재정정",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4o",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4p",
+                      "text": "2024-08-29",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4r",
+                      "text": "주식교환 계약 해제, 철회신고서 제출",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k4t",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k4v",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4u",
+                      "text": "2024-09-25",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k4x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k4w",
+                      "text": "예정됐던 임시주총 (이후 분할합병 일정은 다시 연기)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k4z",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k4y",
+              "text": "해제 공시는 이유를 이렇게 적었습니다. 주주 설득과 시장 소통에 노력했지만 \"여전히 주주 및 시장의 부정적 의견이 강한 상황\"이고, 기관투자자의 우려 등을 고려해 \"현 시점에서는 추진하지 않는 것이 적절\"하다는 것입니다. 시너지가 있다는 입장은 그대로 두고, 주주 반대를 이유로 물러선 것입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k52",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k50",
+              "text": "철회신고서",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k51",
+              "text": "는 증권신고서를 낸 회사가 그 신고를 거둬들일 때 내는 서류입니다. 주식교환으로 새 주식을 발행하려면 증권신고서가 필요했기 때문에, 계약을 해제하면서 신고서도 함께 철회한 것입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k54",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k53",
+              "text": "4. 10월: 분할합병 비율을 다시 계산하다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k58",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k55",
+              "text": "남은 분할합병은 10월 21일 변경계약으로 비율이 크게 바뀌었고, 에너빌리티 주주가 받을 로보틱스 주식은 약 37% 늘었습니다. 분할합병비율은 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k56",
+              "text": "분할비율 × 합병비율",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k57",
+              "text": "로 계산하는데, 두 숫자가 모두 바뀌었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "table",
+          "_key": "k59",
+          "hasHeaderRow": true,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "k5a",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5c",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5b",
+                      "text": "항목",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5e",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5d",
+                      "text": "7월",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5g",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5f",
+                      "text": "10월",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": true
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5h",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5j",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5i",
+                      "text": "분할비율 (에너빌리티 중 투자부문 몫)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5l",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5k",
+                      "text": "0.2474030 (순자산 장부가 기준)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5n",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5m",
+                      "text": "0.1157542 (7월 10일 주가 기준)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5o",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5q",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5p",
+                      "text": "투자부문 1주당 합병가액 (본질가치)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5s",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5r",
+                      "text": "10,221원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5u",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5t",
+                      "text": "29,965원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k5v",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k5x",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5w",
+                      "text": "└ 자산가치 / 수익가치",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k5z",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k5y",
+                      "text": "10,219원 / 10,223원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k61",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k60",
+                      "text": "21,841원 / 35,382원",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k62",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k64",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k63",
+                      "text": "합병비율 (÷ 로보틱스 80,114원)",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k66",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k65",
+                      "text": "0.1275856",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k68",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k67",
+                      "text": "0.3740353",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k69",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6b",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6a",
+                      "text": "분할합병비율",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6d",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6c",
+                      "text": "0.0315651",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6f",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6e",
+                      "text": "0.0432962",
+                      "marks": [
+                        "strong"
+                      ]
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "k6g",
+              "cells": [
+                {
+                  "_type": "tableCell",
+                  "_key": "k6i",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6h",
+                      "text": "로보틱스 신주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6k",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6j",
+                      "text": "20,219,376주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                },
+                {
+                  "_type": "tableCell",
+                  "_key": "k6m",
+                  "content": [
+                    {
+                      "_type": "span",
+                      "_key": "k6l",
+                      "text": "27,733,863주",
+                      "marks": []
+                    }
+                  ],
+                  "markDefs": [],
+                  "isHeader": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6q",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6n",
+              "text": "투자부문은 상장돼 있지 않아 주가가 없습니다. 그래서 자산가치와 수익가치를 1 : 1.5로 가중평균한 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k6o",
+              "text": "본질가치",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k6p",
+              "text": "로 합병가액을 정했습니다. 10월 변경에서는 투자부문의 핵심 자산인 밥캣 주식을 주가로 평가하면서 분할비율 계산법이 바뀌었고, 투자부문 1주당 가치도 세 배 가까이 올랐습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6s",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6r",
+              "text": "분할비율은 에너빌리티라는 회사 전체 중 떼어 내는 투자부문이 몇 %를 차지하느냐는 숫자입니다. 7월에는 장부에 적힌 순자산으로, 10월에는 밥캣 주식의 시장가격으로 쟀습니다. 어느 잣대를 쓰느냐에 따라 투자부문의 몫이 24.7%에서 11.6%로 줄었고, 대신 그 1주가 갖는 가치는 커졌습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6u",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6t",
+              "text": "에너빌리티 주주 입장에서 보면 100주당 받을 로보틱스 주식이 약 3.16주에서 약 4.33주로 늘어난 것입니다. 주총은 12월 12일, 합병기일은 2025년 1월 31일로 다시 잡혔습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k6w",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6v",
+              "text": "5. 12월: 주식매수청구 가격이 발목을 잡다",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k70",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k6x",
+              "text": "분할합병은 주총 이틀 전인 12월 10일 철회됐고, 이유는 주가와 ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k6y",
+              "text": "주식매수청구가격",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k6z",
+              "text": "의 차이였습니다. 주식매수청구가격은 합병에 반대하는 주주가 회사에 주식을 팔 수 있는 가격입니다. 이 가격은 발표 당시 주가로 정해져 있었습니다. 에너빌리티는 20,890원, 로보틱스는 80,472원이었습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k72",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k71",
+              "text": "계약에는 빠져나갈 문이 있었습니다. 반대 주주에게 줄 매수대금이 에너빌리티 6,000억 원, 로보틱스 5,000억 원을 넘으면, 각 회사가 진행 여부를 다시 정하고 계약을 해제할 수 있었습니다. 철회신고서는 주총을 앞두고 \"예상하지 못했던 외부 이슈\"로 주가가 단기간에 급격히 떨어졌다고 적었습니다. 그 결과 주가와 매수청구가격의 차이가 크게 벌어져, 대량 매수청구로 거래를 끝낼 수 있을지 불확실해졌다는 것입니다. 주가가 매수청구가격보다 한참 낮으면 주주는 시장에 파는 대신 회사에 파는 편이 낫기 때문입니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k74",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k73",
+              "text": "해제 기준을 주식 수로 바꿔 보면, 에너빌리티는 약 2,872만 주(6,000억 원 ÷ 20,890원), 로보틱스는 약 621만 주(5,000억 원 ÷ 80,472원)에 매수청구가 들어오면 문턱을 넘습니다. 매수청구가격은 발표 당시 주가로 고정돼 있으니, 주가가 떨어질수록 이 문턱을 넘을 가능성이 커지는 구조였습니다.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k76",
+          "style": "h2",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k75",
+              "text": "정리",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k78",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k77",
+              "text": "두산은 에너빌리티 투자부문을 로보틱스에 합치는 분할합병과, 밥캣 주식 1주를 로보틱스 0.6317462주로 바꾸는 주식교환으로 밥캣을 로보틱스의 100% 자회사로 만들려 했습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k7a",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k79",
+              "text": "교환비율은 기준주가 공식(로보틱스 80,114원, 밥캣 50,612원)대로 나왔지만, 밥캣 주주에게 불리하다는 비판 속에 주식교환은 8월 29일 철회됐습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k7c",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7b",
+              "text": "분할합병은 10월 비율을 0.0316에서 0.0433으로 고쳤지만, 12월 주가가 매수청구가격 아래로 크게 떨어지자 12월 10일 철회됐습니다.",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "k7e",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k7d",
+              "text": "공시: 금융감독원 전자공시시스템(DART, 두산로보틱스·두산밥캣·두산에너빌리티).",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    },
+    "taxonomies": {
+      "category": [
+        "deals"
+      ],
+      "tag": [
+        "m-a",
+        "dart",
+        "merger-ratio",
+        "split-off-merger",
+        "share-swap",
+        "doosan"
+      ]
+    },
+    "media": [
+      {
+        "placeholder": "media:doosan-bobcat-robotics-2024.ko.doosan-plan-76934068.png",
+        "file": "doosan-bobcat-robotics-2024.ko.doosan-plan-76934068.png",
+        "alt": "두산에너빌리티의 투자사업부문이 분할되어 두산로보틱스에 합병되고, 두산밥캣 주주는 1주당 0.63주의 로보틱스 주식을 받아 밥캣이 로보틱스의 100% 자회사가 되는 계획. 주식교환은 8월, 분할합병은 12월에 철회됐다.",
+        "width": 1360,
+        "height": 722,
+        "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAYAAAC8XK78AAAD80lEQVR4AcRUW28bVRD+zl59I3Zsx3ZKpV4oFTQNuVAQJA2QktcIeEL9p6EVEmkIKmlctaBKqWPFcd0koolj48vueu1dM2eMHRzS21NX59s5M2fOzDfnpnTf8aeAPt/30Ww2GZZloVaroV6vsy6l4zisV6pVVKt/w3XbaJC/hNNqsV+lUiG7S9HerjGBdruNR4//wO8bm1j/7T62t/NY+eku65vZh3hWes79e2tr+PPJE+zu7mJr6yke05zsZha53DZWVu5gb2//7bKTNxMwDB1ffP4ZvlqYx+I3C5iamsQP3y+TPoeFm3P44PJF3Fr8Gt8tL2Nhfg5Xr36IG5/OYn7uS8yTPjMzjdu3f8SlSxfRdDwc19so19whSJuEReOUd9CYgNwCRVFQPj5G9uEjrK6tY2Mji40HWRQKRXIW8LwOyde3nX0HDu3E01yBVvMBVlfX8ev6fWzldthebXhDQZgAILglEwmq/hPcmJ3F5OQEZqanuSrQJ6QPydc3wS7pzDiuTVzH9ckpfPTxBDKk88Cp378EQBX6NNQFul1Ytg3bdlgXFM/3h1nTwJnN8zzoGqhSHw3LRa3hoGG3SbYYjutT+O7QXCYgl58yo0u3QVMVJOMxaJpKwVS2CSGgqCpe9bValLDewIW0iUhQwXgqivfTMeiKh3MkJaQ9FiGG/wmkyL4QghLq0HSDoWo6Oh2f+2wjXaEzIn1PQybO7xRhmgZGY1EETRWpmM5Ix01cu5KGISz4ThmefQTfs+lKNwZXlgmcDir1o3IZv6zew527P0MeUmnrQyaVtuNKFUIRuHL5Qn/of9LzfNiWgxeHR7y1gjzkVpHgdiYB13WpogBdw5tY+nYR/epdeoDqjSZN7DKpQqGAfD5P5+fVZ0TXNYwlk0jEEwiHw4jRShmGQXGAAQHXddByLIZPVy4+GkG77RBaZOsdSoWqfS8SJnIm6AWnF7OOZ8USDg8POZj8SbttNajqHjoUIzpCSaMRGIZKZDvSbQAm4FHCTrsF226gWCzg4OA5SqUitnM5OGTrdBzQmYSmaYOJuq7zI7W0dAupVGpgl8mDoQgkdnZL2Nv/C/sHL2CYQYTILg/7wJk6TIAkNyEEPL+L3kVRSAq2y1/PJnsnkIQk+lskR4Q4mRMIBNChM6DpBoQ4sUu/PgYE5LgMNjaWRHw0TlUlIfsqX7+zJ/eDDEsqgN4SuRXjmQzOnz+HTDrFBKQNGI7FBBRFhW6EYBCi0VGMjMSQSKSQTIzBDIQJIehUBd7gMwMh3mePttUwNAQDJm2dMrAJwSnR/1gTQpCTTiRMSmRCLplM2JOka3IJ2bU/76VSFqPRu/EyqLyiJ9P/AQAA//9zG9P/AAAABklEQVQDAJk1RsEeyvieAAAAAElFTkSuQmCC"
+      }
+    ],
+    "featuredImage": {
+      "file": "doosan-bobcat-robotics-2024.ko.cover-1742faae.jpg",
+      "alt": "두산밥캣·두산로보틱스 합병 추진과 철회 (2024): 비율 논란을 공시로 읽기 — 1 : 0.63: 밥캣 1주당 로보틱스 주식 (철회됨)",
+      "width": 2400,
+      "height": 1260,
+      "thumb": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAYAAAC8XK78AAAEZElEQVR4AZRU7U+bVRw994G+bKXKskI7UIhDmAiDzmWR7YM63TLQhQ2yGTUaE40mGuMHo4lf/OD/ssRoMsVNiYAiWWVlEHmZjsxp3JANGKzEtbQdlD7X87vtAwhsy5qc597f2/md+9Jrba85pAWBXYd1oLbZoOTJFh2oe0mX1B81KN19TAcbjutgY5sOhduJEznsOalDe17WoTDHMH2N7TrY0EYc11Lj1AtXgJwleX7Ti/2krwVoyE9rjrYt0xxoGx8trbPQ2oZmPIcsvYDb5YbL5eJcM7YMk8M8W/JYwwB95CWXosEZ25GHtiZowGKpE2IyBZhippIIhGnIZC1zktq2iKEA2m42dxcWkEdIs3BiOcFkJpdwCDQ5mMApe7Aji7h0DYseTmy62FS+JAabiF9Q7Pfh0R0lqCwPoqqyHDsrdqD6sXL4fR5se8iD5UyadhkqHwlhe7EfZcEAKpjr83rgyosTHuHUwg35URxEtE0BNg1C1NtcIS1oqtVUr7NZEm5H0956ND1Vh8a6x9HwRBUaaquwr3EXjh7aj4MHwmh5vgkHmHPkuacZ24lmjvv31VN0KXSWjYRLOLlU2R2bC9TsCcISh6hjV+4K2zNoaznPLAq5gqmZWXT/1I9fBobRHx3GhV/H8GNfFIMcv+r4AdHBUXxztgffdfXh285e/HzuAr443YnzAyOYvD4NpYSWxyOc5NYUkuslx5jlHeC2aIG9DBjwOIzqLGqrK/HhO6/i80/fQ7i+GidaX0B4dw1kR15pb8G2h/1467VWnDx2GG+/3oa2Fw/io/ffQGvzs/jkgzfx2cfvml3TbAxygjshPTT7aM6lrwUqBLdGIA5blMpRsGh27hYGhkbQey6K38f/wKkvz2D04jgmb0wjcn4I1yYmMTsXQ29kAL9duoypmZvo+L4Hkf5BdPdGcPpMF2KxeWhyyU7nuLnAfD/pbcmVkMkK8kHNSzI1PYPOnj58fbYLf12dQGx+Hv/ejuMG/YJgaQDdPI7LV64iOjRKjFDoFfxNYZHoEIaGx3Dtn0ky8h6QTxa50scsHLyERsG6j8rbMjogjSZJJrOEO4uLBomFBJKpJJYyi8QSMssZZuVX6NTJmKfbbMjtwLqIlouyzueYhd5ieP1lWFhIIlT1DOLxJKoajiBYuRfeohKY2vs0dbhk3CBAqdVqQyZZa3AnFcdCfA6WVcBmNkIV9XC5t6K0rAb+4tCaTG44F7KWQyn1v7gYGwSIU6nVRCFwIDGdXcJi6jaU0vjzYg9mr4/j0mAHhiOncHNijP5crdRIvgOlcn7HdsZNBTjB9aNlWdiyxQuPxw2fbytfOsDlssDnAl6PC0VFPhQUFOBBftbdkpVSK6txcrJ8GeOJBFKpFM8+gURiAclk0iAeT+BWLIZMJuOkm1GpjTwmkP/cVUA+bkQolSNRSjluvpKF3IUirtrP+7BKo5QyOUopU2uMe3xWK++RtFlIdiOdTiOdTvGBk7/eZln39/0HAAD//9FKViMAAAAGSURBVAMA0OiGqIITR/gAAAAASUVORK5CYII="
+    }
+  },
+  {
     "source": "content/posts/kakao-hybe-sm-2023/ko.mdx",
     "slug": "kakao-hybe-sm-2023",
     "locale": "ko",

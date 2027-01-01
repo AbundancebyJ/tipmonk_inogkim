@@ -45,6 +45,13 @@
       }
     },
     {
+      "slug": "doosan",
+      "label": {
+        "ko": "두산",
+        "en": "Doosan"
+      }
+    },
+    {
       "slug": "drag-along",
       "label": {
         "ko": "드래그얼롱",
@@ -164,6 +171,13 @@
       }
     },
     {
+      "slug": "share-swap",
+      "label": {
+        "ko": "주식교환",
+        "en": "share swap"
+      }
+    },
+    {
       "slug": "shareholders-agreement",
       "label": {
         "ko": "주주간계약",
@@ -175,6 +189,13 @@
       "label": {
         "ko": "SM엔터테인먼트",
         "en": "SM Entertainment"
+      }
+    },
+    {
+      "slug": "split-off-merger",
+      "label": {
+        "ko": "분할합병",
+        "en": "split-off merger"
       }
     },
     {
